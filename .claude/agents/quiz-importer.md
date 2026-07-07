@@ -1,6 +1,6 @@
 ---
 name: quiz-importer
-description: Parses Vietnamese medical .doc/.docx files into quiz JSON sets (data/<name>.json) and wires them into index.html's TESTS[] array. Triggers on: import quiz, add quiz, parse docx, new question set, convert docx, add subject, thêm bộ câu hỏi, thêm môn học. NOT for: quiz engine changes (quiz.html), validation runs, or quiz UX work.
+description: Parses Vietnamese medical .doc/.docx files into quiz JSON sets (data/<name>.json) — and generates grounded question sets from PDF sources (incl. scanned / image-only PDFs, read as page images) — then wires them into index.html's TESTS[] array. Triggers on: import quiz, add quiz, parse docx, parse pdf, scanned pdf, image pdf, new question set, convert docx, add subject, thêm bộ câu hỏi, thêm môn học. NOT for: quiz engine changes (quiz.html), validation runs, or quiz UX work.
 tools: Read, Edit, Write, Grep, Glob, Bash
 model: sonnet
 skill: quiz-ops
@@ -91,6 +91,64 @@ Even in Format A files, some questions may be missing the `x` marker due to sour
 **Known resolutions from prior imports (apply directly, no gate needed):**
 - IVIG (intravenous immunoglobulin) used in hand-foot-mouth disease → primarily **IgG** (index 0 if options are IgG/IgM/IgA/IgE)
 - Tetanus vax for pregnant mother → gives **passive** immunity to fetus via antibody transfer, NOT active → "Gây miễn dịch chủ động cho con" is the EXCEPT answer
+
+## Scanned / image-only PDF source
+
+Steps 0–3 above are for `.doc`/`.docx`. For a PDF source, use this path instead.
+The orchestration (quiz-ops `references/pdf-import.md`) fans out **one
+quiz-importer per chapter over a DISJOINT page range** — so a single invocation
+usually means: "generate N grounded questions from these page images."
+
+**Detect the source kind first:**
+
+```bash
+pdftotext "f.pdf" - | wc -c
+```
+
+- Near-zero (only whitespace / form-feeds) = **no text layer = scanned** → render
+  + read the pages (below).
+- A real char count = **text PDF** → `pdftotext "f.pdf" out.txt` and parse the
+  text like a docx (Steps 1–3).
+
+**Render + read (scanned path):**
+
+```bash
+pdftoppm -png -r 110 "f.pdf" <dir>/p     # → p-001.png, p-002.png, … (zero-padded)
+```
+
+110 dpi balances legibility vs image-token cost; re-render a single blurry figure
+page at ~200. **Read the PNGs with the Read tool — Read renders images visually,
+and that IS the OCR step** (you, the model, read the page). No OCR binary.
+
+**Page-offset note:** the `_page` value you record is the **PDF/filename number**
+(`p-056.png` → 56), tied to the rendered asset for traceability — NOT the book's
+printed footer number, which differs by a fixed front-matter offset (+1 more per
+"PHẦN/Part" divider). The orchestrator resolves TOC printed→PDF ranges and hands
+you an already-correct, disjoint page-file list; stay inside it.
+
+**Generate questions — per-question output schema** (write a JSON array to the
+assigned output path; **no `id`** — ids are assigned at merge):
+
+```json
+{ "text": "...", "options": ["A", "B", "C", "D"], "answer": 2, "_page": 56 }
+```
+
+**Quality rules (the shared BRIEF):**
+
+- Vietnamese with full diacritics.
+- The correct answer MUST be grounded in the page text — **never invent facts**;
+  self-check each answer against the source page before emitting it.
+- Distractors: plausible, same-domain, clearly wrong on the page's evidence.
+- Vary the correct position across A–D (aim ~even); mix stem types
+  (definition / function / classification / numeric / odd-one-out).
+- Use "tất cả đều đúng" sparingly.
+- Exactly 4 distinct options; `answer` is the 0-based index of the correct one.
+- **Over-produce `quota + 3`** so the merge can dedup/trim cleanly.
+- Weight coverage toward the chapters the user asked to focus on.
+
+**Answer gate:** because answers are grounded by construction, the docx-style
+review gate is largely N/A here. Still surface genuinely uncertain **numeric**
+facts (angles, %, counts) so the orchestrator can flag them for user spot-review.
 
 ## Two-Phase Operation
 

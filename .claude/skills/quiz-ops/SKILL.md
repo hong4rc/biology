@@ -1,6 +1,6 @@
 ---
 name: quiz-ops
-description: Orchestrates all quiz app work: importing new question sets from .doc/.docx files, modifying the quiz engine (quiz.html), and validating quiz data. Triggers on: add quiz, import quiz, new question set, thêm bộ câu hỏi, parse docx, add subject, fix quiz, update quiz engine, improve UX, modify quiz.html, quiz bug, validate, check quizzes, kiểm tra, run again, re-run, update again. NOT for: general web development outside this project, or non-quiz static site work.
+description: Orchestrates all quiz app work: importing new question sets from .doc/.docx and PDF (incl. scanned / image-only) files, modifying the quiz engine (quiz.html), and validating quiz data. Triggers on: add quiz, import quiz, new question set, thêm bộ câu hỏi, parse docx, parse pdf, pdf, scanned pdf, image pdf, add subject, split into sets, chia đề, tách bộ, N đề, fix quiz, update quiz engine, improve UX, modify quiz.html, quiz bug, validate, check quizzes, kiểm tra, run again, re-run, update again. NOT for: general web development outside this project, or non-quiz static site work.
 ---
 
 # quiz-ops · Quiz App Orchestrator
@@ -27,7 +27,8 @@ Classify the request and pick the right flow:
 
 | Request | Flow | Gate? |
 |---|---|---|
-| Add / import a quiz set | Import flow (Phase 2) | Yes |
+| Add / import a quiz set (.doc/.docx) | Import flow (Phase 2) | Yes |
+| Import from a PDF / scanned PDF, or split a set into N | Import flow — PDF path (Phase 2) | Numeric spot-check only |
 | Fix / update quiz.html / UX | Engine flow (Phase 3) | No |
 | Validate / check data | Validate flow (Phase 4) | No |
 
@@ -55,6 +56,31 @@ Source .docx files typically carry no answer key — correct answers must be fil
 
 **Presenting the gate:** Show each TODO question with its text and options. Ask the user to confirm or correct by replying with something like "Q3→B, Q7→C" (letter) or "Q3→1, Q7→2" (0-based index). Convert letters to 0-based before passing to Phase B.
 
+### PDF sources (text or scanned / image-only)
+
+Full playbook + concrete commands: `references/pdf-import.md`. The flow:
+
+1. **Detect** — `pdftotext "f.pdf" - | wc -c`. Near-zero = no text layer =
+   **scanned** → render+read path. Real char count = **text PDF** → `pdftotext`,
+   hand to the docx parse flow above.
+2. **Render (scanned)** — `pdftoppm -png -r 110 "f.pdf" <dir>/p` → `p-001.png…`;
+   Read the PNGs with the Read tool — that IS the OCR step.
+3. **Map + page-offset gotcha** — TOC = *printed* numbers; PDF page ≠ printed
+   (front matter = constant offset, each Part divider = +1 more). Verify footers,
+   fix DISJOINT PDF page ranges per chapter (disjoint → no dupes).
+4. **Fan out (parallel)** — one `quiz-importer` per chapter with its range +
+   shared BRIEF + target count + output path; each over-produces `quota+3`.
+5. **Merge → dedup → trim** — Node script: validate (4 distinct options, answer
+   0–3), dedup by normalized text, trim to quota, report usable-vs-quota.
+6. **Split into N (optional)** — round-robin each chapter across N sets (question
+   `i` → set `i mod N`); if every quota is a multiple of N each set is a
+   **balanced mock exam** (identical chapter mix), NOT one-per-set.
+7. **Wire + validate** — one `TESTS[]` per set (`icon` = valid **Material Icons
+   Round** name, distinct accents; `?data=`/filename/`storageKey` agree), then
+   `node test/validate-quizzes.mjs` must PASS.
+
+**Gate for PDF:** answers are grounded in the source by construction, so the docx-style review gate is largely N/A — only flag uncertain **numeric** facts (angles, %, counts) for user spot-review.
+
 ## Phase 3: Engine Flow
 
 ```
@@ -76,12 +102,15 @@ Source .docx files typically carry no answer key — correct answers must be fil
 
 ## Execution Mode
 
-**Subagent** — all phases are sequential and data-dependent. Each agent is spawned with the `Agent` tool after the previous step completes (or after the gate). No parallel execution.
+**Subagent** — most phases are sequential and data-dependent: each agent is spawned with the `Agent` tool after the previous step completes (or after the gate).
+
+**Exception — PDF fan-out is parallel.** In the PDF import path (Phase 2), question generation is both parallelizable and context-heavy, so spawn one `quiz-importer` per chapter concurrently, each on a DISJOINT page range. The merge/dedup/trim, split, and wire+validate steps that follow are sequential again.
 
 ## Data Passing
 
 - Draft files: `_workspace/<name>_draft.json` (intermediate, not committed)
-- Final quiz files: `data/<name>.json`
+- PDF renders + per-chapter output: `_workspace/p-*.png`, `_workspace/<chapter>.json` (intermediate)
+- Final quiz files: `data/<name>.json` (one per set when split into N)
 - Validator results: relayed directly from the agent's return
 
 ## Error Handling
@@ -89,6 +118,8 @@ Source .docx files typically carry no answer key — correct answers must be fil
 | Error | Action |
 |---|---|
 | quiz-importer cannot parse .docx | Stop; report error; ask user to verify file path |
+| PDF page ranges overlap across subagents | Duplicate questions — merge dedup catches most; re-fix DISJOINT ranges |
+| Invalid `icon` name in a new TESTS[] entry | Renders as raw text — use a real Material Icons Round name |
 | quiz-validator FAIL after import | Relay failures with fix suggestions; do NOT mark import complete |
 | quiz-engine change breaks validation | Relay failures; recommend reverting the change |
 | Question count < 10 after parse | Warn before proceeding; likely a parse failure |
