@@ -1,0 +1,666 @@
+{
+  "title": "Vận Động Học & Sinh Cơ Học — Đề 5 (60 câu)",
+  "storageKey": "vandonghoc5_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Trong ví dụ phân tích vận động học của hoạt động đứng lên từ ghế, các cử động thành phần bao gồm những gì?",
+      "options": [
+        "Duỗi hông, duỗi gối, và gập lòng bàn chân",
+        "Gập hông, gập gối, và duỗi cổ chân",
+        "Xoay hông, dang gối, và khép cổ chân",
+        "Sấp cổ tay, ngửa cổ tay, và gập khuỷu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "text": "So với khớp vai, khuỷu và cổ tay được mô tả tương đối như thế nào?",
+      "options": [
+        "Khuỷu là xa, cổ tay là gần",
+        "Cả khuỷu và cổ tay đều là gần",
+        "Khuỷu là gần, cổ tay là xa",
+        "Cả khuỷu và cổ tay đều là xa"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 3,
+      "text": "Đặc điểm cơ bản của chuyển động thẳng là gì?",
+      "options": [
+        "Các điểm khác nhau của cơ thể di chuyển với khoảng cách khác nhau trong cùng thời gian",
+        "Chỉ xảy ra khi có ít nhất một khớp bất động hoàn toàn",
+        "Tất cả những điểm của cơ thể hay vật thể di chuyển cùng một khoảng cách với một khoảng thời gian giống nhau",
+        "Luôn đi theo đường thẳng, không bao giờ theo đường cong"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "text": "Gập (flexion) là cử động trong đó điều gì xảy ra với góc tương đối của khớp?",
+      "options": [
+        "Góc tương đối gia tăng để trở lại vị trí zero",
+        "Góc tương đối không thay đổi",
+        "Góc tương đối tạo bởi hai phân đoạn liền kề giảm đi",
+        "Góc tương đối vượt quá tầm hoạt động bình thường"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "text": "Vận động hình học (Kinematics) là lĩnh vực liên quan đến điều gì?",
+      "options": [
+        "Các đặc điểm của chuyển động theo bối cảnh không gian và thời gian mà không quan tâm đến lực tạo ra chuyển động",
+        "Những lực gây ra chuyển động của cơ thể",
+        "Cấu trúc mô liên kết của khớp",
+        "Nguyên nhân sinh lý học của cử động cơ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "text": "Cử động đưa chi thể trở lại đường giữa cơ thể, như đưa cánh tay trở lại sát vào thân, được gọi là gì?",
+      "options": [
+        "Duỗi (extension)",
+        "Khép (adduction)",
+        "Dang (abduction)",
+        "Nghiêng ngoài (eversion)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "text": "Thế cân bằng, trong hoạt động tĩnh, được định nghĩa là gì?",
+      "options": [
+        "Trạng thái cơ thể hoàn toàn không chịu bất kỳ lực nào",
+        "Trạng thái chuyển động với gia tốc không đổi",
+        "Trạng thái chỉ xảy ra khi cơ thể nằm ngang trên mặt đất",
+        "Trạng thái thăng bằng không có gia tốc vì các lực làm vật bắt đầu di động, tăng tốc, hay giảm tốc đã bị trung hòa bởi những lực đối nghịch"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 8,
+      "text": "Chuyển động của xương vai đi lên, như khi nhún vai, được gọi là gì?",
+      "options": [
+        "Kéo ra trước (protraction)",
+        "Hạ (depression)",
+        "Nâng (elevation)",
+        "Xoay lên (upward rotation)"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "text": "Mặt phẳng ngang/chân trời (transverse/horizontal plane) chia cơ thể thành hai nửa nào, và tương ứng với trục nào?",
+      "options": [
+        "Trên và dưới; trục đứng dọc (longitudinal axis)",
+        "Trước và sau; trục trước-sau",
+        "Phải và trái; trục trong-ngoài",
+        "Trên và dưới; trục trước-sau"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "text": "'Sấp' (pronation) của cẳng tay là cử động trong đó gan bàn tay xoay để hướng mặt về đâu?",
+      "options": [
+        "Ra sau",
+        "Ra trước",
+        "Vào trong",
+        "Lên trên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 11,
+      "text": "Sáu độ tự do của một vật thể rắn không bị ràng buộc bao gồm những chuyển động nào?",
+      "options": [
+        "Sáu động tác quay quanh một trục duy nhất",
+        "Ba chuyển động tịnh tiến tương ứng ba trục chính, và ba động tác quay xảy ra quanh ba trục đó",
+        "Sáu chuyển động tịnh tiến theo sáu hướng khác nhau",
+        "Bốn chuyển động tịnh tiến và hai động tác quay"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "text": "'Quay vòng' (circumduction) được mô tả là sự phối hợp của những cử động cơ bản nào?",
+      "options": [
+        "Sấp, ngửa, và xoay",
+        "Nghiêng trong và nghiêng ngoài",
+        "Gập lòng và gập lưng",
+        "Gập, khép, duỗi, và dang"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 13,
+      "text": "Trong hệ đòn bẩy của xương, điểm cố định hay trục cố định để đòn bẩy xoay quanh được gọi là gì?",
+      "options": [
+        "Điểm bám",
+        "Hành xương",
+        "Điểm tựa (fulcrum)",
+        "Đĩa sụn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 14,
+      "text": "Lực ép được xem là nguồn gây nên cơn đau, sự mềm hóa và hủy hoại sụn nằm ở vị trí nào?",
+      "options": [
+        "Sụn nằm dưới xương bánh chè",
+        "Dây chằng bánh chè",
+        "Sụn ở khớp khuỷu",
+        "Sụn ở khớp cổ tay"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 15,
+      "text": "Muối khoáng trong mô xương cung cấp cho xương đặc tính nào?",
+      "options": [
+        "Chịu kéo và mềm dẻo",
+        "Khả năng tạo máu",
+        "Tính đàn hồi cao",
+        "Chịu nén và sự rắn chắc"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 16,
+      "text": "Gãy xương do lực xén thường thấy ở vị trí nào trên cơ thể?",
+      "options": [
+        "Xương cánh tay",
+        "Lồi cầu xương đùi và mâm chày",
+        "Xương cột sống cổ",
+        "Xương chậu"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 17,
+      "text": "Xương vỏ cấu thành khoảng bao nhiêu phần trăm của bộ xương?",
+      "options": [
+        "80%",
+        "50%",
+        "60%",
+        "70%"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 18,
+      "text": "Sụn sợi (fibrocartilage) đóng vai trò như thế nào giữa sụn hyaline và các mô liên kết khác?",
+      "options": [
+        "Là một vật ngăn cách hoàn toàn hai loại mô",
+        "Không có liên hệ gì với sụn hyaline",
+        "Là một vật trung gian giữa sụn hyaline và các mô liên kết khác",
+        "Là lớp bảo vệ ngoài cùng của xương"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "text": "Xương xốp (cancellous bone) có độ xốp lớn hơn bao nhiêu?",
+      "options": [
+        "15%",
+        "70%",
+        "30%",
+        "50%"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "text": "Dây chằng chéo của khớp gối, nằm ở trong ổ khớp, là ví dụ của loại dây chằng nào?",
+      "options": [
+        "Dây chằng bao khớp",
+        "Dây chằng ngoại bao khớp",
+        "Dây chằng bên-mác",
+        "Dây chằng nội bao khớp (intracapsular ligament)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "text": "Phần xương dài rộng dần khi tiến về hai đầu, nằm giữa thân xương và đầu xương, được gọi là gì?",
+      "options": [
+        "Thân xương (diaphysis)",
+        "Màng ngoài xương",
+        "Hành xương (metaphysis)",
+        "Xương xốp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "text": "Màng hoạt dịch (synovial membrane) nằm ở đâu trong cấu trúc khớp động?",
+      "options": [
+        "Mặt trong của bao khớp",
+        "Mặt ngoài của bao khớp",
+        "Giữa hai lớp sụn khớp",
+        "Trong ống tủy xương"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 23,
+      "text": "Xương vừng (sesamoid bone) là một loại xương ngắn đặc biệt, nằm ở đâu?",
+      "options": [
+        "Trong tủy sống",
+        "Trong khoang tủy xương dài",
+        "Trong đĩa sụn",
+        "Trong gân hay bao khớp"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 24,
+      "text": "Khớp phẳng thường thấy ở đâu trên cơ thể?",
+      "options": [
+        "Khớp gối và khớp khuỷu",
+        "Các xương cổ chân và cổ tay",
+        "Khớp vai và khớp hông",
+        "Khớp cổ-bàn ngón cái"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 25,
+      "text": "Sự tăng trưởng chiều dài của xương dài (qua đĩa đầu xương) thường hoàn tất vào khoảng độ tuổi nào?",
+      "options": [
+        "25 tuổi",
+        "15 tuổi",
+        "18 tuổi",
+        "40 tuổi"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 26,
+      "text": "Khớp lồi cầu hay khớp dạng ellipse (Condylar joint) có đặc điểm cử động gọi là gì?",
+      "options": [
+        "Đơn trục",
+        "Vô trục",
+        "Song trục",
+        "Tam trục (ba mặt phẳng)"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 27,
+      "text": "Trong bệnh loãng xương (osteoporosis), điều gì xảy ra?",
+      "options": [
+        "Sự lắng đọng xương vượt quá sự tái hấp thụ",
+        "Sự tái hấp thụ xương vượt quá sự lắng đọng xương",
+        "Xương ngừng hoàn toàn quá trình tái tạo",
+        "Collagen được tổng hợp quá mức"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 28,
+      "text": "Cơ vân bao gồm hai loại cơ nào sau đây?",
+      "options": [
+        "Cơ trơn và cơ tim",
+        "Cơ xương và cơ tim",
+        "Cơ xương và cơ trơn",
+        "Cơ trơn và cơ vân"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 29,
+      "text": "Cánh tay đòn mô men (moment arm) của một cơ được định nghĩa là gì?",
+      "options": [
+        "Chiều dài toàn bộ của cơ từ nguyên ủy đến bám tận",
+        "Đoạn thẳng góc ngắn nhất từ trục xoay của khớp đến đường tác động của lực cơ",
+        "Khoảng cách từ khớp đến trọng tâm của chi thể",
+        "Góc tạo bởi gân cơ và trục dài của xương"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 30,
+      "text": "Tính đàn hồi của cơ được xác định chủ yếu bởi yếu tố nào?",
+      "options": [
+        "Số lượng ty thể trong sợi cơ",
+        "Bản thân sợi cơ",
+        "Mô liên kết trong cơ",
+        "Hệ thần kinh trung ương"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 31,
+      "text": "Theo văn bản, sự mất khối lượng cơ do lão hóa (sarcopenia) bắt đầu xảy ra chậm rãi tăng tiến vào khoảng tuổi nào?",
+      "options": [
+        "18 tuổi",
+        "50 tuổi",
+        "30 tuổi",
+        "70 tuổi"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 32,
+      "text": "Theo tài liệu, có hai cách sắp xếp sợi cơ chính nào?",
+      "options": [
+        "Song song và dạng vòng",
+        "Lông chim và dạng tia",
+        "Song song và dạng xoắn",
+        "Song song và dạng hình lông chim"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 33,
+      "text": "Vai trò của cơ ổn định (stabilizer) trong cử động khớp là gì?",
+      "options": [
+        "Trực tiếp tạo ra chuyển động chính của khớp",
+        "Kháng lại hoàn toàn chuyển động chính",
+        "Bổ sung lực cho cơ chủ vận để thực hiện cùng chuyển động",
+        "Tác động ở một phân đoạn để một cử động đặc hiệu ở khớp kế cận có thể xảy ra"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 34,
+      "text": "Cơ vòng (circular), như cơ vòng miệng, có chức năng đặc trưng nào?",
+      "options": [
+        "Truyền tải lực đến xương trên diện tích nhỏ",
+        "Trải rộng lực trên một diện tích lớn",
+        "Tạo tầm rút ngắn lớn nhất trong các loại cơ",
+        "Khép các lỗ tự nhiên của cơ thể khi co"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 35,
+      "text": "Co cơ đẳng trương ly tâm (eccentric) xảy ra khi nào?",
+      "options": [
+        "Khi cơ là đối tượng của một mô men quay ngoại lai lớn hơn mô men quay do chính nó tạo ra, khiến cơ dài ra",
+        "Khi mô men quay do cơ tạo ra lớn hơn mô men quay ngoại lai, khiến cơ ngắn lại",
+        "Khi cơ giữ nguyên chiều dài để duy trì một tư thế",
+        "Khi cơ băng qua từ hai khớp trở lên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 36,
+      "text": "Mỗi cơ chứa một tổ hợp sợi cơ thuộc hai nhóm chính nào?",
+      "options": [
+        "Sợi đỏ và sợi trắng đơn thuần",
+        "Sợi oxy hóa và sợi collagen",
+        "Sợi co chậm (loại I) và sợi co nhanh (loại II)",
+        "Sợi hướng tâm và sợi ly tâm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 37,
+      "text": "Cơ hai-khớp tiết kiệm năng lượng bằng cách nào theo văn bản?",
+      "options": [
+        "Chỉ hoạt động ở một khớp duy nhất trong mọi cử động",
+        "Tạo ra công dương (positive work) ở một khớp và công âm (negative work) ở khớp kế cận",
+        "Luôn co đẳng trường để không tiêu tốn năng lượng",
+        "Giảm chiều dài cơ vĩnh viễn sau mỗi lần co"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 38,
+      "text": "Sợi cơ (fiber) là gì theo tài liệu?",
+      "options": [
+        "Là bao mô sợi bọc quanh toàn bộ cơ",
+        "Là chất dẫn truyền thần kinh tại synapse",
+        "Là mô liên kết chứa sợi collagen của gân",
+        "Là những tế bào của cơ xương, nơi lực được tạo ra"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 39,
+      "text": "Bài tập được xem là hình thức tập luyện phổ thông nhất, trong đó một phân đoạn di động qua suốt tầm vận động với một lực đề kháng cụ thể, được gọi là gì?",
+      "options": [
+        "Tập luyện đẳng trường",
+        "Bài tập chuỗi động mở",
+        "Tập luyện đẳng trương",
+        "Bài tập chuỗi động đóng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 40,
+      "text": "Điện thế màng của cơ ở trạng thái nghỉ là bao nhiêu?",
+      "options": [
+        "-50mV ở mặt trong so với -70mV ở mặt ngoài",
+        "-70mV ở mặt trong so với -95mV ở mặt ngoài",
+        "+40mV ở mặt trong so với -95mV ở mặt ngoài",
+        "-95mV ở mặt trong so với -70mV ở mặt ngoài"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 41,
+      "text": "Mặc dầu bản thân sợi cơ có thể là nơi bị tổn thương, theo văn bản nguồn gốc của cơn đau cơ ngay sau khi tập luyện chủ yếu là từ đâu?",
+      "options": [
+        "Hệ thần kinh trung ương",
+        "Dịch khớp",
+        "Mạch máu lớn nuôi cơ",
+        "Mô liên kết của hệ thống trong cơ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 42,
+      "text": "Theo tài liệu, cơ có thể gắn vào xương bằng bao nhiêu cách chính?",
+      "options": [
+        "Hai cách",
+        "Ba cách",
+        "Bốn cách",
+        "Năm cách"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 43,
+      "text": "Dây thần kinh đi vào tủy sống ở phía lưng (dorsal) được gọi là loại tế bào thần kinh nào?",
+      "options": [
+        "Tế bào thần kinh cảm giác (sensory neurons)",
+        "Tế bào thần kinh vận động (motoneurons)",
+        "Tế bào Schwann",
+        "Tế bào thần kinh đệm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 44,
+      "text": "Tế bào nào chịu trách nhiệm tạo ra bao myelin bọc quanh sợi trục của neuron vận động?",
+      "options": [
+        "Tế bào thần kinh đệm",
+        "Tế bào Schwann",
+        "Tế bào cảm giác",
+        "Tế bào cơ vân"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 45,
+      "text": "Tỷ lệ phân bố thần kinh (innervation ratio) ở các cơ vận nhãn (cơ mắt) theo giáo trình là bao nhiêu?",
+      "options": [
+        "1:1600",
+        "1:1000",
+        "1:10",
+        "1:500"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 46,
+      "text": "Tổ hợp vận động (motor pool) được định nghĩa là gì?",
+      "options": [
+        "Toàn bộ hệ thần kinh trung ương",
+        "Một sợi cơ đơn lẻ",
+        "Tập hợp các hạch rễ sau",
+        "Nhóm những neuron ở tủy sống cùng chi phối một cơ đơn lẻ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 47,
+      "text": "Ở những cơ nhỏ, tất cả các đơn vị vận động thường được huy động và kích hoạt khi lực cơ đạt khoảng bao nhiêu phần trăm mức co cơ tự ý tối đa?",
+      "options": [
+        "30-50%",
+        "80-100%",
+        "10-20%",
+        "60-70%"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 48,
+      "text": "Theo giáo trình, khởi động làm nóng trong khoảng thời gian ngắn nào cũng ảnh hưởng đến xung thần kinh đi vào cơ do gia tăng hoạt động của đơn vị vận động?",
+      "options": [
+        "30-40 phút",
+        "5-10 phút",
+        "1-2 phút",
+        "60 phút"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 49,
+      "text": "Khớp ức-đòn được giữ vững chủ yếu bởi dây chằng nào?",
+      "options": [
+        "Dây chằng liên xương đòn",
+        "Dây chằng ức-đòn",
+        "Dây chằng sườn-đòn",
+        "Dây chằng quạ-đòn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 50,
+      "text": "Cơ nào có tiết diện ngang nhỏ nhất trong nhóm cơ gập khuỷu nhưng lại có lợi thế cơ học tốt nhất?",
+      "options": [
+        "Cơ cánh tay-quay",
+        "Cơ cánh tay",
+        "Cơ nhị đầu cánh tay",
+        "Cơ sấp tròn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 51,
+      "text": "Khi cánh tay dang hay gập đạt hết tầm 180 độ, tỷ lệ chuyển động giữa khớp ổ chảo-cánh tay và xương vai trên lồng ngực trở thành bao nhiêu?",
+      "options": [
+        "5:4",
+        "3:1",
+        "4:3",
+        "2:1"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 52,
+      "text": "Khớp quay-cổ tay (radiocarpal joint) là khớp bầu dục, cho phép cử động của cổ tay xảy ra chủ yếu ở mấy mặt phẳng?",
+      "options": [
+        "Một mặt phẳng",
+        "Hai mặt phẳng",
+        "Ba mặt phẳng",
+        "Bốn mặt phẳng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 53,
+      "text": "Cơ delta đóng góp khoảng bao nhiêu phần trăm lực để nâng cánh tay trong cử động dang hay gập vai?",
+      "options": [
+        "50%",
+        "25%",
+        "75%",
+        "100%"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 54,
+      "text": "Khớp cùng-chậu (sacroiliac joint) ở nữ giới trở nên lỏng lẻo và di động nhiều nhất trong giai đoạn nào?",
+      "options": [
+        "Chu kỳ kinh nguyệt",
+        "Tuổi dậy thì",
+        "Giai đoạn thai nghén",
+        "Thời kỳ mãn kinh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 55,
+      "text": "Trong ba cơ tạo thành điểm bám 'chân ngỗng' (pes anserinus: cơ may, cơ thon, cơ bán gân), cơ nào là cơ gập hiệu quả nhất, đóng góp 47% lực gập của nhóm này?",
+      "options": [
+        "Cơ may",
+        "Cơ thon",
+        "Cơ bán màng",
+        "Cơ bán gân"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 56,
+      "text": "Dây chằng nào của khớp hông mạnh nhất, hỗ trợ mặt trước khớp trong tư thế đứng và có khả năng nâng đỡ hầu hết trọng lượng cơ thể?",
+      "options": [
+        "Dây chằng mu-đùi (pubofemoral)",
+        "Dây chằng ngồi-đùi (ischiofemoral)",
+        "Dây chằng tròn",
+        "Dây chằng chậu-đùi (iliofemoral)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 57,
+      "text": "Phía ngoài khớp cổ chân rất dễ bị tổn thương, chiếm khoảng bao nhiêu phần trăm các trường hợp bong gân cổ chân?",
+      "options": [
+        "47%",
+        "85%",
+        "65%",
+        "95%"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 58,
+      "text": "Tư thế tròn vai làm gia tăng độ cong lồi ra sau ở vùng ngực được gọi là gì, và thường phối hợp với rối loạn nào?",
+      "options": [
+        "Gù (kyphosis) ngực; thường phối hợp với chứng loãng xương",
+        "Ưỡn (lordosis) ngực; thường phối hợp với vẹo cột sống",
+        "Lưng phẳng (flat back); thường phối hợp với gãy xương cùng",
+        "Vẹo cột sống (scoliosis); thường phối hợp với thoái hóa dĩa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 59,
+      "text": "Vì sao đoạn sống thắt lưng có độ ưỡn (lồi ra trước) rõ rệt?",
+      "options": [
+        "Vì mỏm gai vùng thắt lưng dài và chồng lên nhau",
+        "Vì dĩa liên đốt sống vùng thắt lưng dày ở phần trước hơn phần sau",
+        "Vì khớp mỏm vùng thắt lưng nằm trong mặt phẳng ngang",
+        "Vì thân đốt sống thắt lưng nhỏ hơn các vùng khác"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 60,
+      "text": "Tiêu đốt sống (spondylolysis), một dạng gãy mềm ở phần liên khớp, nếu xảy ra ở cả hai bên có thể dẫn đến tình trạng nào?",
+      "options": [
+        "Vẹo cột sống",
+        "Thoái hóa dĩa toàn bộ",
+        "Trượt đốt sống (spondylolisthesis)",
+        "Bệnh Scheuermann"
+      ],
+      "answer": 2
+    }
+  ]
+}
