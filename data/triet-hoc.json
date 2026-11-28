@@ -341,7 +341,7 @@
         "Con người hoàn toàn có khả năng nhận thức được thế giới.",
         "Cả ba đáp án trên."
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "id": 32,
@@ -627,7 +627,7 @@
         "Phép biện chứng là khoa học về những quy luật phổ biến của sự vận động và sự phát triển của tự nhiên, của xã hội loài người và của tư duy.",
         "Cả ba đáp án trên"
       ],
-      "answer": 2
+      "answer": 3
     },
     {
       "id": 58,
@@ -770,7 +770,7 @@
         "Là mối liên hệ khách quan tồn tại bên ngoài ý thức của con người.",
         "Cả b và c."
       ],
-      "answer": 2
+      "answer": 3
     },
     {
       "id": 71,
@@ -836,7 +836,10 @@
         "Quan điểm tòan diện.",
         "Tất cả các đáp án đều đúng."
       ],
-      "answer": 1
+      "answer": [
+        1,
+        2
+      ]
     },
     {
       "id": 77,
@@ -1282,7 +1285,7 @@
       "id": 117,
       "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
       "options": [
-        "Nhận thức cảm tính gắn liền với thực tiễn",
+        "Nhận thức cảm tính đã phản ánh được bản chất của sự vật",
         "Nhận thức cảm tính chưa phân biệt được cái bản chất với cái không bản chất.",
         "Nhận thức cảm tính chưa phản ánh đầy đủ và sâu sắc sự vật",
         "Nhận thức cảm tính chưa thấy được bản chất, đặc tính chung nhất của sự vật"
@@ -1749,7 +1752,10 @@
         "Tính cảm ứng",
         "Các phản xạ"
       ],
-      "answer": 3
+      "answer": [
+        2,
+        3
+      ]
     },
     {
       "id": 160,
@@ -2695,7 +2701,10 @@
         "Nhằm thúc đẩy sự phát triển kinh tế",
         "Nhằm phát triển quan hệ sản xuất"
       ],
-      "answer": 0
+      "answer": [
+        0,
+        2
+      ]
     },
     {
       "id": 246,
@@ -2882,7 +2891,10 @@
         "Cải cách xã hội của lực lượng xã hội tiến bộ và trong hoàn cảnh nhất định trở thành bộ phận hợp thành của cách mạng xã hội",
         "Cải cách xã hội không có ảnh hưởng gì tới cách mạng xã hội"
       ],
-      "answer": 2
+      "answer": [
+        1,
+        2
+      ]
     },
     {
       "id": 263,
@@ -2893,7 +2905,10 @@
         "Từ bỏ đấu tranh giai cấp và cách mạng xã hội",
         "Tiến hành hoạt động đấu tranh kinh tế"
       ],
-      "answer": 0
+      "answer": [
+        0,
+        2
+      ]
     },
     {
       "id": 264,
@@ -2970,7 +2985,7 @@
         "Người lao động.",
         "Công nhân và nông dân."
       ],
-      "answer": 3
+      "answer": 2
     },
     {
       "id": 271,
