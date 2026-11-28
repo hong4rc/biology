@@ -48,7 +48,13 @@ for (const file of files) {
     if (typeof q.text !== 'string' || !q.text.trim()) { fail(`${tag}: missing/empty "text"`); badQ++; }
     if (!Array.isArray(q.options) || q.options.length < 2) { fail(`${tag}: needs >= 2 options`); badQ++; continue; }
     if (q.options.some((o) => typeof o !== 'string' || !o.trim())) { fail(`${tag}: has empty option`); badQ++; }
-    if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) {
+    const inRange = (n) => Number.isInteger(n) && n >= 0 && n < q.options.length;
+    if (Array.isArray(q.answer)) {
+      // multi-select: 2+ distinct, in-range integers
+      if (q.answer.length < 2) { fail(`${tag}: array "answer" needs >= 2 entries (use an integer for single-answer)`); badQ++; }
+      else if (!q.answer.every(inRange)) { fail(`${tag}: "answer" [${q.answer}] has non-integer/out-of-range entry (0..${q.options.length - 1})`); badQ++; }
+      else if (new Set(q.answer).size !== q.answer.length) { fail(`${tag}: "answer" [${q.answer}] has duplicates`); badQ++; }
+    } else if (!inRange(q.answer)) {
       fail(`${tag}: "answer" (${q.answer}) out of range 0..${q.options.length - 1}`); badQ++;
     }
   }

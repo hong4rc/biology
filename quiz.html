@@ -74,8 +74,17 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .option.correct .opt-letter{background:var(--success);color:#fff;border-radius:50%}
 .option.wrong{border-color:var(--error);background:var(--error-light)}
 .option.wrong .opt-letter{background:var(--error);color:#fff;border-radius:50%}
+.option.selected{border-color:var(--primary);background:var(--primary-light)}
+.option.selected .opt-letter{background:var(--primary);color:#fff}
+.option.missed{border-color:var(--success);background:var(--surface);box-shadow:inset 0 0 0 1px var(--success)}
+.option.missed .opt-letter{background:var(--success-light);color:var(--success-dark);box-shadow:inset 0 0 0 1.5px var(--success)}
+.q-multi{display:inline-flex;align-items:center;gap:3px;background:var(--primary-light);color:var(--primary-dark);font-size:11px;font-weight:600;padding:3px 8px;border-radius:20px;border:1px solid #c7d2fe}
+.q-multi .material-icons-round{font-size:13px}
+.btn-submit{margin-top:14px;width:100%;height:44px;border:none;border-radius:12px;background:var(--primary);color:#fff;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;box-shadow:0 3px 10px rgba(67,97,238,.3);transition:all .2s}
+.btn-submit:hover:not(:disabled){background:var(--primary-dark)}
+.btn-submit:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}
 .option.disabled{cursor:default}
-.option.disabled:not(.correct):not(.wrong){opacity:.55}
+.option.disabled:not(.correct):not(.wrong):not(.missed){opacity:.55}
 
 /* ── Sticky bottom nav ── */
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--surface);border-top:1px solid var(--border);padding:10px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
@@ -317,6 +326,26 @@ function fmt(text) {
     .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ⁺⁻]+/g,     m => '<sup>' + [...m].map(c => SUP_MAP[c]??c).join('') + '</sup>');
 }
 
+// ── Answer helpers (single source of truth for right/wrong) ──
+// q.answer is an integer (single) or an array of 2+ integers (multi-select).
+// A stored answer is a number (single / legacy) or a sorted array (multi).
+function answerSet(q) { return Array.isArray(q.answer) ? q.answer : [q.answer]; }
+function isMulti(q) { return Array.isArray(q.answer); }
+function givenSet(given) { return Array.isArray(given) ? given : [given]; }
+function isCorrect(q, given) {
+  if (given === undefined || given === null) return false;
+  const want = new Set(answerSet(q)), got = new Set(givenSet(given));
+  return want.size === got.size && [...want].every(x => got.has(x));
+}
+// Letters for a set of ORIGINAL option indices, in the question's display order, e.g. "A, C".
+function letterList(qi, set) {
+  const perm = getOptOrder(qi);
+  return [...new Set(set)]
+    .map(oi => { const d = perm.indexOf(oi); return d >= 0 ? d : oi; })
+    .sort((a, b) => a - b).map(d => letters[d]).join(', ');
+}
+let pending = {};          // qi -> array of toggled ORIGINAL option indices (multi, not yet submitted; not persisted)
+
 // Build the question-display order. Identity when shuffle is off,
 // a Fisher–Yates permutation of question indices when on.
 function buildOrder(shuffle) {
@@ -450,7 +479,7 @@ function setFilter(f) {
 
 function questionFilterClass(qi) {
   if (answers[qi] === undefined) return 'unanswered';
-  return answers[qi] === questions[qi].answer ? 'correct' : 'wrong';
+  return isCorrect(questions[qi], answers[qi]) ? 'correct' : 'wrong';
 }
 
 function render() {
@@ -461,13 +490,18 @@ function render() {
 
   // optPerm[displayPos] = originalOptionIndex; display iterates over positions 0..N-1
   const optPerm = getOptOrder(qi);
+  const multi = isMulti(q);
+  const sel = pending[qi] || [];
   const optionsHtml = optPerm.map((origOi, displayPos) => {
     const opt = q.options[origOi];
     let cls = answered ? 'disabled' : '';
-    // After answering: highlight the correct original option wherever it ended up displayed
-    if (answered && origOi === q.answer) cls += ' correct';
-    // Highlight the user's chosen original option as wrong if it wasn't the correct one
-    if (answered && answers[qi] === origOi && origOi !== q.answer) cls += ' wrong';
+    if (answered) {
+      // correct+chosen = green, chosen but not correct = red, correct but not chosen = green outline
+      const isAns = answerSet(q).includes(origOi), isGiven = givenSet(answers[qi]).includes(origOi);
+      if (isAns && isGiven) cls += ' correct';
+      else if (isGiven) cls += ' wrong';
+      else if (isAns) cls += multi ? ' missed' : ' correct';
+    } else if (multi && sel.includes(origOi)) cls += ' selected';
     return `<div class="option ${cls}" onclick="pick(${origOi})">
       <div class="opt-letter">${letters[displayPos]}</div>
       <div class="opt-text">${fmt(opt)}</div>
@@ -478,6 +512,7 @@ function render() {
     <div class="card">
       <div class="q-meta">
         <span class="q-num">Câu ${current + 1}</span>
+        ${multi ? '<span class="q-multi"><span class="material-icons-round">checklist</span>Chọn nhiều đáp án</span>' : ''}
         ${q.uncertain ? '<span class="q-warn"><span class="material-icons-round">warning_amber</span>Chưa chắc</span>' : ''}
         <button class="btn-flag ${flags[qi] ? 'on' : ''}" onclick="toggleFlag()" title="Đánh dấu để xem lại">
           <span class="material-icons-round">${flags[qi] ? 'bookmark' : 'bookmark_border'}</span>
@@ -485,12 +520,13 @@ function render() {
       </div>
       <div class="q-text">${fmt(q.text)}</div>
       <div class="options">${optionsHtml}</div>
+      ${multi && !answered ? `<button class="btn-submit" id="btn-submit" onclick="submitMulti()" ${sel.length ? '' : 'disabled'}>Kiểm tra</button>` : ''}
     </div>`;
 
   const answeredCount = Object.keys(answers).length;
   let correct = 0, wrong = 0;
   for (const k in answers) {
-    if (answers[k] === questions[k].answer) correct++; else wrong++;
+    if (isCorrect(questions[k], answers[k])) correct++; else wrong++;
   }
 
   const pct = Math.round((answeredCount / questions.length) * 100);
@@ -520,7 +556,7 @@ function renderGrid() {
     else if (activeFilter === 'flagged') hidden = !flags[qi];
     else hidden = fc !== activeFilter;
     let cls = '';
-    if (answers[qi] !== undefined) cls = answers[qi] === questions[qi].answer ? 'ok' : 'no';
+    if (answers[qi] !== undefined) cls = isCorrect(questions[qi], answers[qi]) ? 'ok' : 'no';
     if (p === current) cls += ' cur';
     if (flags[qi]) cls += ' flag';
     if (hidden) cls += ' hidden';
@@ -532,14 +568,35 @@ function pick(oi) {
   // oi is always the ORIGINAL option index (from onclick="pick(${origOi})" in render())
   const qi = order[current];
   if (answers[qi] !== undefined) return;
+  if (isMulti(questions[qi])) {
+    // multi-select: toggle only; answer is judged on submitMulti()
+    const sel = pending[qi] || (pending[qi] = []);
+    const k = sel.indexOf(oi);
+    if (k >= 0) sel.splice(k, 1); else sel.push(oi);
+    render();
+    return;
+  }
   answers[qi] = oi;
   render();
-  const isCorrect = oi === questions[qi].answer;
-  // Correct-answer letter shown to user reflects DISPLAY position, not original index
-  const optPerm = getOptOrder(qi);
-  const correctDisplayPos = optPerm.indexOf(questions[qi].answer);
-  const correctLetter = letters[correctDisplayPos >= 0 ? correctDisplayPos : questions[qi].answer];
-  toast(isCorrect ? 'Chính xác!' : `Sai! Đáp án: ${correctLetter}`, isCorrect ? 'check_circle' : 'cancel');
+  finishAnswer(qi);
+}
+
+function submitMulti() {
+  const qi = order[current];
+  const sel = pending[qi] || [];
+  if (answers[qi] !== undefined || !isMulti(questions[qi]) || sel.length === 0) return;
+  answers[qi] = [...sel].sort((a, b) => a - b);   // stored as sorted array of original option indices
+  delete pending[qi];
+  render();
+  finishAnswer(qi);
+}
+
+// Shared tail of pick()/submitMulti(): feedback toast, completion check, auto-advance.
+function finishAnswer(qi) {
+  const q = questions[qi];
+  const ok = isCorrect(q, answers[qi]);
+  // Letters shown reflect DISPLAY position, not original index
+  toast(ok ? 'Chính xác!' : `Sai! Đáp án: ${letterList(qi, answerSet(q))}`, ok ? 'check_circle' : 'cancel');
 
   if (Object.keys(answers).length === questions.length) { showDone(); return; }
   if (autoAdvance) scheduleAdvance();
@@ -571,7 +628,7 @@ function searchQuestion(val) {
   if (!val) { renderGrid(); return; }
   document.getElementById('grid').innerHTML = order.map((qi, p) => {
     if ((p + 1) !== n) return `<button class="hidden"></button>`;
-    let cls = answers[qi] !== undefined ? (answers[qi] === questions[qi].answer ? 'ok' : 'no') : '';
+    let cls = answers[qi] !== undefined ? (isCorrect(questions[qi], answers[qi]) ? 'ok' : 'no') : '';
     if (p === current) cls += ' cur';
     if (flags[qi]) cls += ' flag';
     return `<button class="${cls.trim()}" onclick="jumpTo(${p})">${p + 1}</button>`;
@@ -591,20 +648,15 @@ function exportJSON() {
     exportedAt: new Date().toISOString(),
     totalQuestions: questions.length,
     answered: Object.keys(answers).length,
-    correct: Object.keys(answers).filter(k => answers[k] === questions[k].answer).length,
+    correct: Object.keys(answers).filter(k => isCorrect(questions[k], answers[k])).length,
     shuffled: shuffleEnabled,
     results: questions.map((q, i) => {
-      // Compute display position of each original option index for this question
-      const perm = getOptOrder(i);   // safe to call even after session ends
-      const selOrigIdx = answers[i];
-      const selDisplayPos = selOrigIdx !== undefined ? perm.indexOf(selOrigIdx) : -1;
-      const corrDisplayPos = perm.indexOf(q.answer);
       return {
         position: order.indexOf(i) + 1,   // slot shown in the app (Câu N), reflects shuffle
         question: q.id, text: q.text,
-        selected: selOrigIdx !== undefined ? letters[selDisplayPos >= 0 ? selDisplayPos : selOrigIdx] : null,
-        correct: letters[corrDisplayPos >= 0 ? corrDisplayPos : q.answer],
-        isCorrect: answers[i] === q.answer,
+        selected: answers[i] !== undefined ? letterList(i, givenSet(answers[i])) : null,   // "A" or "A, C"
+        correct: letterList(i, answerSet(q)),
+        isCorrect: isCorrect(q, answers[i]),
         ...(q.uncertain ? {uncertain: true} : {})
       };
     })
@@ -618,7 +670,7 @@ function exportJSON() {
 }
 
 function showModal(action) {
-  const wrongCount = Object.keys(answers).filter(k => answers[k] !== questions[k].answer).length;
+  const wrongCount = Object.keys(answers).filter(k => !isCorrect(questions[k], answers[k])).length;
   const titles = {restart:'Làm lại bài thi?', reset:'Xóa toàn bộ dữ liệu?', 'retry-wrong':'Thử lại câu sai?'};
   const descs = {
     restart: 'Tất cả câu trả lời sẽ bị xóa. Bạn sẽ bắt đầu lại từ đầu.',
@@ -630,12 +682,12 @@ function showModal(action) {
   document.getElementById('modal').classList.add('show');
   document.getElementById('modal-confirm').onclick = () => {
     if (action === 'retry-wrong') {
-      const wrongKeys = Object.keys(answers).filter(k => answers[k] !== questions[k].answer);
-      wrongKeys.forEach(k => { delete answers[k]; });
+      const wrongKeys = Object.keys(answers).filter(k => !isCorrect(questions[k], answers[k]));
+      wrongKeys.forEach(k => { delete answers[k]; delete pending[k]; });
       const p = order.findIndex(qi => wrongKeys.includes(String(qi)));  // first wrong in display order
       if (p >= 0) current = p;
     } else {
-      answers = {}; current = 0; optionOrder = {};
+      answers = {}; pending = {}; current = 0; optionOrder = {};
       if (action === 'reset') {
         flags = {}; localStorage.removeItem(STORAGE_KEY);
       }
@@ -650,7 +702,7 @@ function hideModal() { document.getElementById('modal').classList.remove('show')
 function showDone() {
   const total = questions.length;
   let correct = 0;
-  for (const k in answers) if (answers[k] === questions[k].answer) correct++;
+  for (const k in answers) if (isCorrect(questions[k], answers[k])) correct++;
   const wrong = total - correct;
   document.getElementById('done-score').textContent = `${correct} / ${total}`;
   document.getElementById('done-pct').textContent = Math.round((correct / total) * 100) + '% chính xác';
@@ -665,13 +717,13 @@ function hideDone() { document.getElementById('done-modal').classList.remove('sh
 function reviewWrong() {
   hideDone();
   setFilter('wrong');
-  const p = order.findIndex(qi => answers[qi] !== undefined && answers[qi] !== questions[qi].answer);
+  const p = order.findIndex(qi => answers[qi] !== undefined && !isCorrect(questions[qi], answers[qi]));
   if (p >= 0) { current = p; render(); }
 }
 
 function restartFromDone() {
   hideDone();
-  answers = {}; current = 0;
+  answers = {}; pending = {}; current = 0;
   // When restarting, clear cached option permutations so each question gets a fresh shuffle
   optionOrder = {};
   render();
@@ -683,6 +735,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 's' || e.key === 'S') toggleShuffle();
   if (e.key === 'ArrowRight') go(1);
   if (e.key === 'ArrowLeft') go(-1);
+  if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') submitMulti();   // no-op unless a multi question has a selection
   const n = parseInt(e.key);
   if (n >= 1 && n <= (questions[order[current]]?.options.length || 0)) {
     // n-1 is the display position; convert to original option index via the permutation
