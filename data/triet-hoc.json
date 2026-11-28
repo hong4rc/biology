@@ -1,0 +1,2998 @@
+{
+  "title": "Triết Học Mác – Lênin",
+  "storageKey": "triethoc_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Hệ thống triết học nào quan niệm triết học là “yêu mến sự thông thái”?",
+      "options": [
+        "Triết học Trung Quốc Cổ đại",
+        "Triết học Ấn Độ cổ đại",
+        "Triết học Hy Lạp cổ đại",
+        "Triết học cổ điển Đức"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "text": "Hệ thống triết học nào quan niệm triết học là “chiêm ngưỡng”, hàm ý là tri thức dựa trên lý trí, là con đường suy nghĩ để dẫn dắt con người đến với lẽ phải.",
+      "options": [
+        "Triết học Trung Quốc Cổ đại",
+        "Triết học Ấn Độ cổ đại",
+        "Triết học Hy Lạp cổ đại",
+        "Triết học cổ điển Đức"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "text": "Hệ thống triết học nào quan niệm: “Triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy”",
+      "options": [
+        "Triết học Trung Quốc Cổ đại",
+        "Triết học Ấn Độ cổ đại",
+        "Triết học Mác – Lênin",
+        "Triết học cổ điển Đức"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "text": "Điền thuật ngữ chính xác vào chỗ trống: “Triết học là hệ thống quan điểm ………về thế giới và vị trí con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy”",
+      "options": [
+        "Lý luận chung nhất",
+        "Lý luận",
+        "Thực tiễn",
+        "Kinh nghiệm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "text": "Triết học bao gồm quan điểm chung nhất, những sự lý giải có luận chứng cho các câu hỏi chung của con người nên triết học bao gồm toàn bộ tri thức của nhân loại. Kết luận trên ứng với triết học thời kỳ nào ?",
+      "options": [
+        "Triết học cổ đại.",
+        "Triết học Phục Hưng.",
+        "Triết học Trung cổ Tây Âu.",
+        "Triết học Mác – Lênin."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "text": "Triết học ra đời từ mấy nguồn gốc?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 7,
+      "text": "Nguồn gốc ra đời của triết học?",
+      "options": [
+        "Nguồn gốc nhận thức và nguồn gốc xã hội.",
+        "Nguồn gốc nhận thức, nguồn gốc xã hội và nguồn gốc giai cấp.",
+        "Nguồn gốc tự nhiên, nguồn gốc xã hội và nguồn gốc tư duy.",
+        "Nguồn gốc tự nhiên và nguồn gốc tư duy."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "text": "Trong xã hội có giai cấp, triết học:",
+      "options": [
+        "Có tính giai cấp.",
+        "Không có tính giai cấp.",
+        "Chỉ triết học phương Tây mới có tính giai cấp.",
+        "Tùy từng học thuyết cụ thể."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 9,
+      "text": "Triết học tự nhiên đã được những thành tựu rực rỡ trong nền triết học nào?",
+      "options": [
+        "Triết học Trung Quốc Cổ đại",
+        "Triết học Ấn Độ cổ đại",
+        "Triết học Hy Lạp cổ đại",
+        "Triết học cổ điển Đức"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 10,
+      "text": "Điền thuật ngữ chính xác vào chỗ trống: “Triết học Mác xác định đối tượng nghiên cứu của mình là tiếp tục giải quyết mối quan hệ giữa tồn tại và tư duy, giữa vật chất và ý thức trên lập trường duy vật triệt để và nghiên cứu những ………..của tự nhiên, xã hội và tư duy”",
+      "options": [
+        "Quy luật chung nhất",
+        "Quy luật đặc thù",
+        "Quy luật",
+        "Quy luật khoa học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 11,
+      "text": "Thế giới quan bao gồm những thành phần chủ yếu nào?",
+      "options": [
+        "Tri thức",
+        "Niềm tin",
+        "Lý tưởng",
+        "Tất cả đáp án của câu này đều đúng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "text": "Thành phần nào sau đây thuộc về thế giới quan?",
+      "options": [
+        "Kinh tế",
+        "Xã hội",
+        "Chính trị",
+        "Tri thức"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 13,
+      "text": "Thế giới quan bao gồm những hình thức cơ bản nào?",
+      "options": [
+        "Thế giới quan tôn giáo",
+        "Thế giới quan thần thoại",
+        "Thế giới quan triết học",
+        "Tất cả đáp án của câu này đều đúng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 14,
+      "text": "Nội dung cơ bản của thế giới quan bao gồm:",
+      "options": [
+        "Vũ trụ quan (triết học về giới tự nhiên).",
+        "Xã hội quan (triết học về xã hội).",
+        "Nhân sinh quan.",
+        "Cả a, b, c"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "text": "Hạt nhân chủ yếu của thế giới quan là gì?",
+      "options": [
+        "Các quan điểm xã hội – chính trị.",
+        "Các quan điểm triết học.",
+        "Các quan điểm mỹ học.",
+        "Cả a, b, c."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 16,
+      "text": "Thế giới quan có ý nghĩa trên những phương diện nào?",
+      "options": [
+        "Trên phương diện lý luận",
+        "Trên phương diện thực tiễn",
+        "Cả a và b",
+        "Tất cả đáp án đều sai"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 17,
+      "text": "Thế giới quan khoa học dựa trên lập trường triết học nào?",
+      "options": [
+        "Chủ nghĩa duy tâm chủ quan.",
+        "Chủ nghĩa duy tâm khác quan.",
+        "Chủ nghĩa duy vật.",
+        "Nhị nguyên luận."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 18,
+      "text": "Vấn đề cơ bản của triết học là:",
+      "options": [
+        "Quan hệ giữa tư duy với tồn tại và khả năng nhận thức của con người",
+        "Quan hệ giữa vật chất với ý thức, tinh thần với tự nhiên và con người có khả năng nhận thức được thế giới không?",
+        "Quan hệ giữa vật chất với ý thức; tinh thần với tự nhiên; tư duy với tồn tại và con người có khả năng nhận thức được thế giới không?",
+        "Khả năng nhận thức của con người"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "text": "Mặt thứ nhất vấn đề cơ bản của triết học là gì?",
+      "options": [
+        "Vấn đề mối quan hệ giữa Trời và Đất",
+        "Vấn đề mối quan hệ giữa vật chất và ý thức",
+        "Vấn đề hiện sinh của con người.",
+        "Tất cả các đáp án trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "text": "Mặt thứ hai vấn đề cơ bản của triết học là gì?",
+      "options": [
+        "Khả năng nhận thức của con người",
+        "Khả năng cải tạo thế giới",
+        "Khả năng quan sát của con người",
+        "Tất cả các phương án trên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 21,
+      "text": "Cơ sở để phân chia các trào lưu triết học thành chủ nghĩa duy vật và chủ nghĩa duy tâm là:",
+      "options": [
+        "Cách giải quyết mặt thứ hai của vấn đề cơ bản của triết học.",
+        "Cách giải quyết vấn đề cơ bản của triết học",
+        "Cách giải quyết mặt thứ nhất của vấn đề cơ bản trong triết học",
+        "Quan điểm lý luận nhận thức"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "text": "Vật chất có trước, ý thức có sau, vật chất quyết định ý thức là quan điểm của:",
+      "options": [
+        "Duy vật",
+        "Duy tâm",
+        "Nhị nguyên",
+        "Siêu hình"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 23,
+      "text": "Ý thức có trước, vật chất có sau, ý thức quyết định ý vật chất là quan điểm của:",
+      "options": [
+        "Duy vật",
+        "Duy tâm",
+        "Nhị nguyên",
+        "Bất khả tri"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 24,
+      "text": "Vật chất và ý thức tồn tại độc lập, chúng không nằm trong quan hệ sản sinh, cũng không nằm trong quan hệ quyết định nhau, đây là quan điểm:",
+      "options": [
+        "Duy vật",
+        "Duy tâm",
+        "Nhị nguyên",
+        "Bất khả tri"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 25,
+      "text": "Tư tưởng nhị nguyên là gì?",
+      "options": [
+        "Thừa nhận thế giới bắt nguồn từ ý thức",
+        "Thừa nhận thế giới vật chất có trước",
+        "Thừa nhận thế giới xuất phát từ cả vật chất và ý thức",
+        "Tất cả các phương án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 26,
+      "text": "Chủ nghĩa duy vật chất phác trong khi thừa nhận tính thứ nhất của vật chất đã:",
+      "options": [
+        "Đồng nhất vật chất với nguyên tử và khối lượng",
+        "Đồng nhất vật chất với một hoặc một số chất cụ thể của vật chất",
+        "Đồng nhất vật chất với vật thể",
+        "Tất cả các đáp án trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 27,
+      "text": "Trong quá trình phát triển, chủ nghĩa duy tâm có mấy hình thức cơ bản?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 28,
+      "text": "Khi cho rằng: “ tồn tại là được tri giác”, đây là quan điểm:",
+      "options": [
+        "Duy tâm chủ quan",
+        "Duy tâm khách quan",
+        "Nhị nguyên",
+        "Chủ nghĩa duy vật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 29,
+      "text": "Nguồn gốc của chủ nghĩa duy tâm?",
+      "options": [
+        "Do hạn chế của nhận thức con người về thế giới.",
+        "Sự phân chia giai cấp và sự tách rời đối lập giữa lao động trí óc và lao động chân tay trong xã hội có giai cấp đối kháng",
+        "Cả a và b",
+        "Tất cả các đáp án trên đều sai"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 30,
+      "text": "Quan điểm của CNDV về mặt thứ nhất của vấn đề cơ bản của triết học?",
+      "options": [
+        "Vật chất có trước, ý thức có sau, vật chất quyết định ý thức.",
+        "Ý thức có trước, sinh ra và quyết định vật chất.",
+        "Không thể xác định vật chất và ý thức cái nào có trước cái nào, cái nào sinh ra cái nào và quyết định cái nào.",
+        "Vật chất và ý thức cùng xuất hiện đồng thời và có sự tác động qua lại ngang nhau."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 31,
+      "text": "Quan điểm của CNDV về mặt thứ hai của vấn đề cơ bản của triết học?",
+      "options": [
+        "Cuộc sống con người sẽ đi về đâu?",
+        "Con người có khả năng nhận thức được thế giới không?",
+        "Con người hoàn toàn có khả năng nhận thức được thế giới.",
+        "Cả ba đáp án trên."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 32,
+      "text": "Theo quan điểm duy vật biện chứng, mọi sự vật, hiện tượng của thế giới đều:",
+      "options": [
+        "Tồn tại trong sự tách rời tuyệt đối.",
+        "Tồn tại trong mối liên hệ phổ biến.",
+        "Không ngừng biến đổi, phát triển.",
+        "Cả b và c"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 33,
+      "text": "Tục ngữ Việt Nam có câu: “Cha mẹ sinh con, trời sinh tính”. Quan điểm trên thuộc lập trường triết học nào?",
+      "options": [
+        "Chủ nghĩa duy vật",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy tâm chủ quan",
+        "Tất cả các đáp án của câu này đều sai"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 34,
+      "text": "Chủ nghĩa duy vật bao gồm những hình thức nào?",
+      "options": [
+        "Chủ nghĩa duy vật cổ đại.",
+        "Chủ nghĩa duy vật siêu hình.",
+        "Chủ nghĩa duy vật biện chứng.",
+        "Tất cả các đáp án trên"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 35,
+      "text": "Trong lịch sử, chủ nghĩa duy tâm có hình thức cơ bản nào?",
+      "options": [
+        "Chủ nghĩa hoài nghi và thuyết bất khả tri",
+        "Chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan.",
+        "Chủ nghĩa duy linh và thần học.",
+        "Chủ nghĩa thực chứng và chủ nghĩa thực dụng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 36,
+      "text": "Khuynh hướng triết học nào mà sự tồn tại, phát triển của nó có nguồn gốc từ sự phát triển của khoa học và thực tiễn, đồng thời thường gắn với lợi ích của giai cấp và lực lượng tiến bộ trong lịch sử, vừa định hướng cho các lực lượng xã hội tiến bộ hoạt động trên nền tảng của những thành tựu ấy?",
+      "options": [
+        "Chủ nghĩa duy vật.",
+        "Chủ nghĩa thực chứng.",
+        "Chủ nghĩa duy lý trí.",
+        "Chủ nghĩa duy tâm vật lý học."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 37,
+      "text": "Hình thức phát triển cao nhất, hoàn bị nhất trong lịch sử phát triển của Chủ nghĩa duy vật là:",
+      "options": [
+        "Chủ nghĩa duy vật cổ đại.",
+        "Chủ nghĩa duy vật siêu hình.",
+        "Chủ nghĩa duy vật biện chứng.",
+        "Chủ nghĩa duy kinh tế"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 38,
+      "text": "Sự khẳng định: mọi sự vật, hiện tượng chỉ là “phức hợp những cảm giác” của cá nhân là quan điểm của trường phái triết học nào?",
+      "options": [
+        "Chủ nghĩa duy tâm chủ quan.",
+        "Chủ nghĩa duy lý trí",
+        "Chủ nghĩa duy vật duy cảm.",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 39,
+      "text": "Thế giới như một cỗ máy cơ giới khổng lồ mà mỗi bộ phận tạo nên nó luôn ở trong trạng thái biệt lập, tĩnh tại; nếu có biến đổi thì đó chỉ là sự tăng, giảm đơn thuần về lượng và do những nguyên nhân bên ngoài gây nên, là quan niệm của khuynh tướng triết học nào?",
+      "options": [
+        "Chủ nghĩa duy vật duy lý.",
+        "Chủ nghĩa duy vật duy cảm",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy vật siêu hình."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 40,
+      "text": "Việc giải quyết mặt thứ 2 vấn đề cơ bản của triết học là căn cứ phân chia các học thuyết triết học thành:",
+      "options": [
+        "Chủ nghĩa duy thực và chủ nghĩa duy danh",
+        "Khả tri luận và bất khả tri luận",
+        "Chủ nghĩa duy vật và khả tri luận",
+        "Chủ nghĩa duy tâm và bất khả tri"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 41,
+      "text": "Khi thừa nhận trong những trường hợp cần thiết thì bên cạnh cái “ hoặc là…hoặc là…” còn có cả cái “ vừa là.. vừa là…” nữa; thừa nhận một chỉnh thể trong lúc vừa là nó vừa không phải là nó; thừa nhận cái khẳng định và cái phủ định vừa loại trừ nhau vừa gắn bó với nhau, đây là:",
+      "options": [
+        "Phương pháp siêu hình",
+        "Phương pháp biện chứng",
+        "Thuyết không thể biết",
+        "Tất cả các đáp án trên."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 42,
+      "text": "Trong các phát biểu dưới đây, phát biểu nào SAI ?",
+      "options": [
+        "Phương pháp biện chứng coi nguyên nhân của mọi biến đổi nằm ngoài đối tượng",
+        "Phương pháp biện chứng nhận thức đối tượng ở trong các mối liên hệ với nhau , ảnh hưởng nhau, ràng buộc nhau",
+        "Phương pháp biện chứng nhận thức đối tượng ở trạng thái vận động biến đổi, nằm trong khuynh hướng phát triển",
+        "Cả a và c"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 43,
+      "text": "Đặc điểm của phép biện chứng duy vật?",
+      "options": [
+        "Là hình thức phát triển cao nhất của lịch sử phép biện chứng",
+        "Có sự thống nhất chặt chẽ giữa phép biện chứng và chủ nghĩa duy vật",
+        "Phép biện chứng duy vật bao quát một lĩnh vực tri thức rộng lớn, nó vừa có tư cách lý luận triết học bao quát, vừa đóng vai trò phương pháp luận triết học cơ bản.",
+        "Cả a b c"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 44,
+      "text": "Đâu là biện chứng với tính cách là khoa học trong số các quan niệm, các hệ thống lý luận dưới đây?",
+      "options": [
+        "Những quan niệm biện chứng ở thời kỳ cổ đại.",
+        "Những quan niệm biện chứng của các nhà duy vật thế kỷ XVII-XVIII.",
+        "Những quan niệm biện chứng của các nhà khoa học tự nhiên thế kỷ XVII-XVIII.",
+        "Phép biện chứng duy vật."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 45,
+      "text": "Thế nào là phép biện chứng duy tâm?",
+      "options": [
+        "Là phép biện chứng được xác lập trên lập trường của chủ nghĩa duy tâm",
+        "Là phép biện chứng của vật chất",
+        "Là phép biện chứng giải thích về nguồn gốc của sự vận động, biến đổi và ý niệm",
+        "Cả a và c đúng."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 46,
+      "text": "Đóng góp và hạn chế của phép biện chứng duy tâm cổ điển Đức?",
+      "options": [
+        "Phép biện chứng duy tâm cổ điển Đức là một hệ thống logic khá vững chắc. Hầu như các nguyên lý quy luật cơ bản của phép biện chứng với tư cách là học thuyết về mối liên hệ phổ biến về sự vận động và phát triển đã được xây dựng trong một hệ thống thống nhất.",
+        "Các luận điểm nguyên lý quy luật của phép biện chứng đã được luận giải ở tầm logic nội tại cực kì sâu sắc",
+        "Phép biện chứng duy tâm cổ điển Đức là một trong các tiền đề lý luận cho sự ra đời của triết học Mác.",
+        "Cả a b c"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 47,
+      "text": "Phương pháp biện chứng và phương pháp siêu hình khác nhau như thế nào?",
+      "options": [
+        "Phương pháp biện chứng xem xét, nghiên cứu các sự vật hiện tượng trong mối liên hệ phổ biến. Còn phương pháp siêu hình xem xét, nghiên cứu sự vật hiện tượng trong trạng thái cô lập tách rời.",
+        "Phương pháp biện chứng xem xét nghiên cứu sự vật hiện tượng trong sự vận động phát triển không ngừng. Phương pháp siêu hình xem xét nghiên cứu sự vật hiện tượng trong sự đứng im bất biến",
+        "Cả a và b đúng.",
+        "Cả a và b đều sai"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 48,
+      "text": "Phương pháp siêu hình thống trị triết học vào thời kì nào?",
+      "options": [
+        "Thế kỉ XV – XVI",
+        "Thế kỉ XVII – XVIII",
+        "Thế kỉ XVIII – XIX",
+        "Thế kỉ XIX – XX"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 49,
+      "text": "Chọn cụm từ đúng điền vào chỗ trống: “Phép siêu hình đẩy lùi được ……… nhưng chính nó lại bị phép biện chứng hiện đại phủ định”.",
+      "options": [
+        "Phép biện chứng duy tâm.",
+        "Phép biện chứng cổ đại.",
+        "Chủ nghĩa duy tâm.",
+        "Chủ nghĩa duy vật."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 50,
+      "text": "Những điều kiện về kinh tế, xã hội dẫn đến sự ra đời của Triết học Mác - Lênin?",
+      "options": [
+        "Sự củng cố và phát triển của PTSX tư bản chủ nghĩa trong điều kiện cách mạng công nghiệp.",
+        "Sự xuất hiện của giai cấp vô sản trên vũ đài lịch sử với tính cách một lực lượng chính trị - xã hội độc lập.",
+        "Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời triết học Mác.",
+        "Các đáp án trên đều đúng."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 51,
+      "text": "Ba phát minh lớn của khoa học tự nhiên làm cơ sở khoa học cho sự ra đời của triết học? Chọn phương án đúng nhất?",
+      "options": [
+        "Thuyết mặt trời là trung tâm của vũ trụ, định luật bảo toàn và chuyển hoá năng lượng, thuýêt tiến hoá",
+        "Định luật bảo toàn và chuyển hoá năng lượng, học thuyết tế bào, học thuyết tiến hoá",
+        "Phát hiện ra nguyên tử, phát hiện ra điện tử, định luật bảo toàn và chuyển hoá năng lượng",
+        "Thuyết tiến hoá, phát hiện ra nguyên tử, học thuyết tế bào"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 52,
+      "text": "Ba phát minh trong khoa học tự nhiên: định luật bảo toàn và chuyển hoá năng lượng, học thuyết tế bào, học thuyết tiến hoá chứng minh thế giới vật chất có tính chất gì?",
+      "options": [
+        "Tính tách rời của thế giới vật chất",
+        "Tính biện chứng của sự vận động và phát triển của thế giới vật chất",
+        "Tính không tồn tại thực của thế giới vật chất",
+        "Tính tĩnh tại của thế giới vật chất"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 53,
+      "text": "Tiền đề lý luận cho sự ra đời của triết học Mác:",
+      "options": [
+        "Triết học cổ điển Đức; Kinh tế chính trị Anh; Chủ nghĩa xã hội Không tưởng Pháp.",
+        "Phong trào khai sáng Pháp; Cơ học cổ điển I.Niu-tơn; lý luận về chủ nghĩa vô chính phủ của Pru- đông.",
+        "Thuyết tương đối (A.Anh-xtanh); Phân tâm học (S.Phơ-rớt); Lôgíc học của Hê-ghen.",
+        "Thuyết tiến hóa (S.Đác-uyn); Học thuyết bảo toàn và chuyển hóa năng lượng (R. Maye); Học thuyết tế bào (M. Sơ-lay-đen và T.Sa-van-sơ)."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 54,
+      "text": "Những cống hiến của V.I.Lênin đối với triết học Mác - Ăngghen?",
+      "options": [
+        "Phê phán, khắc phục và chống lại những quan điểm sai lầm xuất hiện trong thời đại đế quốc chủ nghĩa như: chủ nghĩa xét lại chủ nghĩa Mác; chủ nghĩa duy tâm vật lý học, bệnh ấu trĩ tả khuynh trong triết học, chủ nghĩa giáo điều…",
+        "Hiện thực hóa lý luận chủ nghĩa Mác bằng sự thắng lợi của Cách mạng tháng 10 Nga.",
+        "Bổ sung và hoàn chỉnh về mặt lý luận và thực tiễn những vấn đề như lý luận về cách mạng vô sản trong thời đại đế quốc chủ nghĩa, lý luận về nhà nước chuyên chính vô sản, chính sách kinh tế mới…",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 55,
+      "text": "Phép biện chứng xem xét các sự vật hiện tượng trong thế giới có quan hệ với nhau như thế nào?",
+      "options": [
+        "Có mối liên hệ, tác động qua lại lẫn nhau. Do đó chúng vận động, biến đổi và phát triển không ngừng do những nguyên nhân tự thân tuân theo những quy luật tất yếu khách quan.",
+        "Tồn tại cô lập, tĩnh tại không vận động và phát triển, hoặc nếu có vận động thì chỉ là sự dịch chuyển vị trí trong không gian và thời gian do những nguyên nhân bên ngoài.",
+        "Kết quả sự sáng tạo của một thế lực siêu tự nhiên thần bí. Do đó mọi sự tồn tại và biến đổi của chúng là do những tác động từ những nguyên nhân thần bí trên.",
+        "Là những gì bí ẩn, ngẫu nhiên, hỗn độn, không tuân theo một quy luật nào, và con người không thể nào biệt được mọi sự tồn tại và vận động của chúng."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 56,
+      "text": "Hình thức nào dưới đây được xem là đỉnh cao của phép biện chứng?",
+      "options": [
+        "Phép biện chứng thời cổ đại,",
+        "Thuật ngụy biện trong thời kỳ trung cổ.",
+        "Phép biện chứng duy vật Mác - Lênin.",
+        "Lô gic học của A-ri-xtốt."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 57,
+      "text": "Phép biến chứng duy vật là gì?",
+      "options": [
+        "Phép biện chứng là khoa học về mối liên hệ phổ biến.",
+        "Phép biện chứng, tức là học thuyết về sự phát triển, dưới hình thức hoàn bị nhất, sâu sắc nhất và không phiến diện, học thuyết về tính tương đối của nhận thức của con người, nhận thức này phản ánh vật chất luôn luôn phát triển không ngừng.",
+        "Phép biện chứng là khoa học về những quy luật phổ biến của sự vận động và sự phát triển của tự nhiên, của xã hội loài người và của tư duy.",
+        "Cả ba đáp án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 58,
+      "text": "Biện chứng khách quan là gì?",
+      "options": [
+        "Là những quan niệm biện chứng tiên nghiệm, có trước kinh nghiệm.",
+        "Là những quan niệm biện chứng được rút ra từ ý niệm tuyệt đối độc lập với ý thức con người.",
+        "Là biện chứng của các tồn tại vật chất",
+        "Là biện chứng không thể nhận thức được nó."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 59,
+      "text": "Thế nào là biện chứng khách quan?",
+      "options": [
+        "Là khái niệm dùng để chỉ mối liên hệ biến đổi, phát triển khách quan vốn có của các sự vật hiện tượng",
+        "Là khái niệm dùng để chỉ mối liên hệ vốn có của ý niệm",
+        "Là khái niệm dùng để chỉ ra sự biến đổi không ngừng trong thế giới",
+        "Cả a và c"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 60,
+      "text": "Biện chứng chủ quan là gì?",
+      "options": [
+        "Là biện chứng của tư duy tư biện, thuần tuý.",
+        "Là biện chứng của ý thức.",
+        "Là biện chứng của thực tiễn xã hội.",
+        "Là biện chứng của lý luận."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 61,
+      "text": "Thế nào là biện chứng chủ quan?",
+      "options": [
+        "Là biện chứng của ý thức",
+        "Là biện chứng khách quan được phản ánh vào ý thức",
+        "Là bản chất của biện chứng khách quan",
+        "Cả a và b"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 62,
+      "text": "Biện chứng tự phát là gì?",
+      "options": [
+        "Là biện chứng của bản thân thế giới khách quan.",
+        "Là biện chứng chủ quan thuần tuý.",
+        "Là biện chứng của bản thân thế giới khách quan khi con người chưa nhận thức được.",
+        "Là những yếu tố biện chứng con người đạt được trong quá trình tìm hiểu thế giới nhưng chưa có hệ thống."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 63,
+      "text": "Theo quan niệm của chủ nghĩa duy vật biện chứng giữa biện chứng chủ quan và biện chứng khách quan quan hệ với nhau như thế nào?",
+      "options": [
+        "Biện chứng chủ quan quyết định biện chứng khách quan",
+        "Biện chứng chủ quan hoàn toàn độc lập với biện chứng khách quan",
+        "Biện chứng chủ quan phản ánh biện chứng khách quan",
+        "Biện chứng khách quan là sự thể hiện của biện chứng chủ quan"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 64,
+      "text": "Đặc điểm của chủ nghĩa duy vật biện chứng về không gian và thời gian. Vì sao nói không gian và thời gian là hình thức tồn tại của vật chất? Chọn phương án trả lời đúng nhất về không gian và thời gian:",
+      "options": [
+        "Không gian là hình thức tồn tại của vật chất, còn thời gian là phương thức tồn tại của vật chất.",
+        "Không gian là phương thức tồn tại của vật chất, còn thời gian là hình thức tồn tại của vật chất",
+        "Không gian và thời gian là những hình thức tồn tại cơ bản của vật chất.",
+        "Không gian và thời gian là những phương thức cơ bản của tồn tại vật chất."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 65,
+      "text": "Mọi dạng cụ thể của vật chất đều tồn tại ở một vị trí nhất định, có một quảng tính (chiều cao, chiều rộng, chiều dài) nhất định và tồn tại trong các mối tương quan nhất định (trước hay sau, trên hay dưới, bên phải hay bên trái, v.v…) với những dạng vật chất khác. Những hình thức tồn tại như vậy được gọi là gì?",
+      "options": [
+        "Mối liên hệ",
+        "Không gian.",
+        "Thời gian",
+        "Vận động"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 66,
+      "text": "Trình bày quan điểm của chủ nghĩa duy vật biện chứng về tính thống nhất vật chất của thế giới? Bản chất của thế giới là vật chất, thế giới thống nhất ở tính vật chất. Điều đó thể hiện ở chỗ:",
+      "options": [
+        "Chỉ có một thế giới duy nhất là thế giới vật chất.",
+        "Tất cả mọi sự vật, hiện tượng của thế giới chỉ là những hình thức biếu hiện đa dạng của vật chất với những mối liên hệ vật chất và tuân theo quy luật khách quan.",
+        "Thế giới vật chất tồn tại vĩnh viễn, vô hạn và vô tận.",
+        "Thể hiện ở cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 67,
+      "text": "Theo Ph. Ăngghen, tính thống nhất vật chất của thế giới được chứng minh bởi:",
+      "options": [
+        "Thực tiễn lịch sử.",
+        "Thực tiễn cách mạng.",
+        "Sự phát triển lâu dài của khoa học.",
+        "Sự phát triển lâu dài và khó khăn của triết học và khoa học tự nhiên."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 68,
+      "text": "Xác định quan điểm duy vật biện chứng trong số luận điểm sau:",
+      "options": [
+        "Thế giới thống nhất ở tính tồn tại của nó.",
+        "Thế giới thống nhất ở nguồn gốc tính thần.",
+        "Thế giới thống nhất ở tính vật chất.",
+        "Thế giới thống nhất ở sự suy nghĩ về nó như là cái thống nhất."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 69,
+      "text": "Việc thừa nhận hay không thừa nhận tính thống nhất của thế giới có phải là sự khác nhau căn bản giữa chủ nghĩa duy vật và chủ nghĩa duy tâm hay không?",
+      "options": [
+        "Có.",
+        "Không",
+        "Khác",
+        "Cả a b c"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 70,
+      "text": "Tính khách quan của mối liên hệ?",
+      "options": [
+        "Là mối liên hệ vốn có của thế giới các ý niệm",
+        "Là mối liên hệ vốn có của sự vật hiện tượng. Cơ sở của nó là tính thống nhất vật chất của thế giới.",
+        "Là mối liên hệ khách quan tồn tại bên ngoài ý thức của con người.",
+        "Cả b và c."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 71,
+      "text": "Theo phép biện chứng duy vật, mối liên hệ có ở đâu?",
+      "options": [
+        "Trong tự nhiên",
+        "Trong xã hội",
+        "Trong tư duy",
+        "Tất cả các đáp án đều đúng."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 72,
+      "text": "Đâu là nội dung nguyên lý của phép biện chứng duy vật về mối liên hệ phổ biến của các sự vật và hiện tượng?",
+      "options": [
+        "Các sự vật và hiện tượng trong thế giới tồn tại tách rời nhau, giữa chúng không có sự phụ thuộc, ràng buộc lẫn nhau",
+        "Các sự vật có sự liên hệ tác động nhau nhưng không có sự chuyển hóa lẫn nhau",
+        "Sự vật khác nhau ở vẻ bề ngoài, do chủ quan con người quy định, bản chất sự vật không có gì khác nhau",
+        "Thế giới là một chỉnh thể bao gồm các sự vật, các quá trình tách biệt nhau, vừa có liên hệ qua lại, vừa thâm nhập và chuyển hóa lẫn nhau."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 73,
+      "text": "Đâu là quan niệm của phép biện chứng duy vật về cơ sở các mối liên hệ?",
+      "options": [
+        "Cơ sở sự liên hệ tác động qua lại giữa các sự vật và hiện tượng ở ý thức, cảm giác con người",
+        "Cơ sở sự liên hệ, tác động qua lại giữa các sự vật là ở ý niệm về sự thống nhất thế giới",
+        "Cơ sở sự liên hệ giữa các sự vật là do các lực bên ngoài có tính chất ngẫu nhiên đối với các sự vật",
+        "Sự liên hệ qua lại giữa các sự vật, hiện tượng có cơ sở ở tính thống nhất vật chất của thế giới"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 74,
+      "text": "Theo quan điểm của triết học Mác-Lênin thì cơ sở của mối liên hệ giữa các sự vật hiện tượng là:",
+      "options": [
+        "Do sự qui định của con người nhằm để mô tả những sự gắn kết của các sự vật hiện tượng.",
+        "Tính thống nhất vật chất của thế giới.",
+        "Sự phản ánh của thế giới vật chất.",
+        "Không gian và thời gian."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 75,
+      "text": "Đâu là quan niệm của phép biện chứng duy vật về vai trò của các mối liên hệ đối với sự vận động và phát triển của các sự vật và hiện tượng?",
+      "options": [
+        "Các mối liên hệ có vai trò khác nhau",
+        "Các mối liên hệ có vai trò như nhau",
+        "Các mối liên hệ có vai trò khác nhau tùy theo các điều kiện xác định",
+        "Các mối liên hệ luôn luôn có vai trò khác nhau"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 76,
+      "text": "Từ nguyên lý về “mối liên hệ phổ biến” của “Phép biện chứng duy vật” chúng ta rút ra những nguyên tắc phương pháp luận nào cho họat động lý luận và thực tiễn?",
+      "options": [
+        "Quan điểm phát triển.",
+        "Quan điểm lịch sử - cụ thể.",
+        "Quan điểm tòan diện.",
+        "Tất cả các đáp án đều đúng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 77,
+      "text": "“Gò với núi cũng kể loài cao, bể với ao cũng kể loài thấp”. Quan điểm này thể hiện:",
+      "options": [
+        "Mối quan hệ cái khẳng định và phủ định",
+        "Mối quan hệ giữa lượng và chất",
+        "Sự thống nhất giữa các mặt đối lập",
+        "Mối quan hệ giữa nguyên nhân và kết quả"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 78,
+      "text": "Muốn làm thay đổi chất của sự vật cần phải:",
+      "options": [
+        "Kiên trì tích lũy về lượng đến mức cần thiết",
+        "Tích lũy lượng tương ứng với chất cần thay đổi",
+        "Làm thay đổi cấu trúc của sự vật",
+        "Cả a, b, c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 79,
+      "text": "Điều kiện để những thay đổi về lượng dẫn tới sự thay đổi về chất là:",
+      "options": [
+        "Tới giới hạn điểm nút",
+        "Sự biến đổi cấu trúc của sự vật.",
+        "Sự biến đổi của lượng tương ứng với chất của sự vật.",
+        "Cả a,b,c."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 80,
+      "text": "Ý nghĩa nhận thức của quy luật “lượng- chất”:",
+      "options": [
+        "Hiểu được phương thức cơ bản của sự vận động, phát triển.",
+        "Hiểu được động lực của sự phát triển.",
+        "Hiểu được hình thức có tính chu kỳ của sự phát triển.",
+        "Cả a,b,c."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 81,
+      "text": "Ý nghĩa thực tiễn của việc nghiên cứu quy luật “lượng- chất”:",
+      "options": [
+        "Thực hiện cơ chế - cách thức của sự phát triển.",
+        "Tạo động lực của sự phát triển.",
+        "Thực hiện chu kỳ của sự phát triển.",
+        "Cả a,b,c."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 82,
+      "text": "Bài học có ý nghĩa phương pháp luận trong hoạt động thực tiễn khi tìm hiểu quy luật lượng - chất:",
+      "options": [
+        "Ta phải từng bước tích lũy về lượng để làm biến đổi về chất theo quy luật.",
+        "Bằng hoạt động có ý thức nắm bắt được quy luật khách quan mà ta có thể rút ngắn quá trình tích tụ về lượng để đạt kết qua mong muốn; vận dụng linh hoạt các hình thức bước nhảy trong các tình huống lịch sử cụ thể.",
+        "Muốn duy trì một trạng thái hiện thực nào đó ta cần nắm bắt được giới hạn của độ, không để sự thay đổi của lượng vượt quá ngưỡng của độ.",
+        "Bao gồm cả ba đáp án trên"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 83,
+      "text": "Quy luật nào được V.I.Lênin xác định là hạt nhân vạch ra nguồn gốc, động lực của sự vận động và phát triển của phép biện chứng?",
+      "options": [
+        "Quy luật phủ định của phủ định;",
+        "Quy luật chuyển hoá từ sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại;",
+        "Quy luật về mối liên hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng",
+        "Quy luật thống nhất và đấu tranh của các mặt đối lập"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 84,
+      "text": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về mục đích của nhận thức?",
+      "options": [
+        "Nhận thức để thỏa mãn sự hiểu biết của con người.",
+        "Nhận thức vì ý chí thượng đế.",
+        "Nhận thức vì sự thực hiện quá trình phát triển của ý niệm tuyệt đối.",
+        "Nhận thức nhằm thực hiện nhu cầu thực tiễn."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 85,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, bản chất của nhận thức là:",
+      "options": [
+        "Quá trình phản ánh tích cực sáng tạo thế giới vật chất khách quan bởi con người",
+        "Quá trình phản ánh tinh thần của con người",
+        "Quá trình phản ánh của ý niệm tuyệt đối",
+        "Không có quan niệm nào đúng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 86,
+      "text": "Theo quan điểm Triết học Mác – Lênin, sự phản ánh thế giới khách quan vào đầu óc con người trong quá trình nhận thức là phải như thế nào?",
+      "options": [
+        "Phản ánh thụ động",
+        "Phản ánh máy móc, nguyên xi",
+        "Phản ánh năng động, tích cực, sáng tạo",
+        "Cả 3 phương án trên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 87,
+      "text": "Đâu là cơ sở của mối quan hệ giữa chủ thể nhận thức và khách thể nhận thức?",
+      "options": [
+        "Hoạt động thực tiễn",
+        "Hoạt động chính trị xã hội",
+        "Hoạt động thực nghiệm khoa học",
+        "Hoạt động nghệ thuật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 88,
+      "text": "Theo quan điểm của CNDVBC, luận điểm nào sau đây là sai?",
+      "options": [
+        "Nhận thức kinh nghiệm tự nó không chứng minh được tính tất yếu",
+        "Nhận thức kinh nghiệm tự nó chứng minh được tính tất yếu",
+        "Lý luận không tự phát xuất hiện từ kinh nghiệm",
+        "Tất cả các đáp án trên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 89,
+      "text": "Theo quan điểm của triết học Mác- Lênin, thực tiễn là gì?",
+      "options": [
+        "Thực tiễn là toàn bộ những hoạt động nhằm cải biến tự nhiên và xã hội.",
+        "Thực tiễn là toàn bộ những hoạt động có ý thức của con người nhằm cải biến tự nhiên và xã hội.",
+        "Thực tiễn là toàn bộ những hoạt động vật chất có ý thức của con người nhằm cải biến tự nhiên và xã hội.",
+        "Thực tiễn là toàn bộ những hoạt động vật chất, mang tính lịch sử -xã hội của con người nhằm cải biến tự nhiên và xã hội."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 90,
+      "text": "Hình thức hoạt động thực tiễn cơ bản nhất quy định các hình thức hoạt động khác là hình thức nào sau đây?",
+      "options": [
+        "Hoạt động sản xuất vật chất",
+        "Hoạt động chính trị xã hội",
+        "Hoạt động thực nghiệm khoa học",
+        "Cả ba đáp án đều đúng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 91,
+      "text": "Phép biện chứng trải qua mấy hình thức cơ bản?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 92,
+      "text": "“Phép biện chứng... là môn khoa học về những quy luật phổ biến của sự vận động và sự phát triển của tự nhiên, của xã hội loài người và của tư duy” đây là định nghĩa của:",
+      "options": [
+        "Phép biện chứng duy vật",
+        "Phép biện chứng duy vật chất phác",
+        "Phép biện chứng duy tâm",
+        "Nguyên lý và quy luật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 93,
+      "text": "Nội dung của phép biện chứng duy vật gồm bao nhiêu nguyên lý cơ bản:",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 94,
+      "text": "Nội dung của phép biện chứng duy vật gồm bao nhiêu quy luật cơ bản:",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 95,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, mối liên hệ giữa các sự vật có tính chất gì?",
+      "options": [
+        "Tính khách quan, tính phổ biến, tính đa dạng",
+        "Tính khách quan, đa dạng",
+        "Tính ngẫu nhiên, chủ quan",
+        "Tính khách quan, tính phổ biến, tính kế thừa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 96,
+      "text": "Theo qui luật lượng – chất tính quy định nói lên sự thống nhất hữu cơ giữa các bộ phận cấu thành của sự vật hiện tượng được gọi là gì?",
+      "options": [
+        "Chất",
+        "Lượng",
+        "Độ",
+        "Điểm nút"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 97,
+      "text": "Theo qui luật lượng – chất, giới hạn mà ở đó lượng thay đổi dẫn đến chất thay đổi được gọi là gì?",
+      "options": [
+        "Điểm nút",
+        "Độ",
+        "Bước nhảy",
+        "Điểm mút"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 98,
+      "text": "Sự tự phủ định để đưa sự vật dường như quay lại điểm xuất phát ban đầu trong phép biện chứng được gọi là gì?",
+      "options": [
+        "Phủ định biện chứng",
+        "Phủ định của phủ định",
+        "Chuyển hóa",
+        "Phủ định siêu hình"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 99,
+      "text": "Phủ định biện chứng là :",
+      "options": [
+        "Sự thay thế sự vật này bằng sự vật khác trong quá trình vận động và phát triển",
+        "Sự phủ định có tính khách quan và tính kế thừa",
+        "Sự phủ định có sự tác động của sự vật khác",
+        "Phủ định làm cho sự vật vận động thụt lùi, đi xuống"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 100,
+      "text": "Chất của sự vật là :",
+      "options": [
+        "Bất kỳ thuộc tính nào của sự vật",
+        "Thuộc tính cơ bản của sự vật",
+        "Tổng hợp các thuộc tính cơ bản của sự vật",
+        "Trình độ quy mô của sự vật"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 101,
+      "text": "Toàn bộ các hoạt động vật chất có mục đích, mang tính lịch sử – xã hội của con người nhằm cải tạo tự nhiên và xã hội được gọi là:",
+      "options": [
+        "Lao động",
+        "Sản xuất",
+        "Thực tiễn",
+        "Nhận thức"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 102,
+      "text": "Triết học Mác - Lênin cho rằng chủ thể nhận thức là:",
+      "options": [
+        "Một người",
+        "Động vật có hệ thần kinh trung ương",
+        "Một tập thể",
+        "Con người"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 103,
+      "text": "Triết học Mác - Lênin cho rằng khách thể nhận thức là:",
+      "options": [
+        "Thế giới vật chất",
+        "Thế giới tinh thần",
+        "Hiện thực khách quan",
+        "Hiện thực khách quan nằm trong phạm vi hoạt động của con người"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 104,
+      "text": "Sự phù hợp giữa tri thức với hiện thực khách quan được thực tiễn kiểm nghiệm gọi là:",
+      "options": [
+        "Chân lý",
+        "Tri thức lý luận",
+        "Tri thức kinh nghiệm",
+        "Tri thức thông thường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 105,
+      "text": "Nhận thức cảm tính được thực hiện dưới các hình thức nào?",
+      "options": [
+        "Khái niệm và phán đoán",
+        "Cảm giác, tri giác và biểu tượng",
+        "Cảm giác, tri giác và khái niệm",
+        "Khái niệm, phán đoán và suy lý"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 106,
+      "text": "Mâu thuẫn nào trong số các mâu thuẫn sau đây là mâu thuẫn cơ bản :",
+      "options": [
+        "Mâu thuẫn quy định bản chất của sự vật, tồn tại từ đầu đến cuối trong suốt quá trình tồn tại, phát triển của sự vật. Khi mâu thuẫn này được giải quyết thì làm thay đổi căn bản chất của sự vật",
+        "Mâu thuẫn chỉ đặc trưng cho một phương diện nào đó của sự vật",
+        "Mâu thuẫn nổi lên hàng đầu và chi phối các mâu thuẫn khác trong giai đoạn phát triển nhất định của sự vật",
+        "Mâu thuẫn quy định bản chất của sự vật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 107,
+      "text": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được khái niệm về chân lý: “Chân lý là những…….. (1)………… phù hợp với hiện thực khách quan và được……..(2)………..kiểm nghiệm”",
+      "options": [
+        "(1)- cảm giác của con người; (2) – ý niệm tuyệt đối",
+        "(1) - tri thức ; (2) – thực tiễn.",
+        "(1) - ý kiến; (2) - nhiều người",
+        "(1) - kiến thức; (2) - nhiều người"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 108,
+      "text": "Hình thức nào của tư duy trừu tượng là hình thức liên kết các khái niệm?",
+      "options": [
+        "Phán đoán",
+        "Suy lý",
+        "Tri giác",
+        "Biểu tượng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 109,
+      "text": "Hình thức nào của tư duy trừu tượng là hình thức liên kết các phán đoán?",
+      "options": [
+        "Khái niệm",
+        "Suy lý",
+        "Tri giác",
+        "Biểu tượng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 110,
+      "text": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để có được định nghĩa về phạm trù thực tiễn : “Thực tiễn là toàn bộ những …………… của con người nhằm cải tạo tự nhiên và xã hội”",
+      "options": [
+        "hoạt động",
+        "họat động vật chất",
+        "hoạt động có mục đích",
+        "hoạt động vật chất có mục đích, mang tính lịch sử – xã hội"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 111,
+      "text": "Hình thức hoạt động thực tiễn cơ bản nhất qui định các hình thức hoạt động khác là hình thức nào sau đây:",
+      "options": [
+        "Hoạt động sản xuất vật chất",
+        "Hoạt động chính trị xã hội",
+        "Hoạt động quan sát và thực nghiệm khoa học",
+        "Hoạt động chính trị"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 112,
+      "text": "Nhận thức của con người hình thành và phát triển là từ:",
+      "options": [
+        "Lao động",
+        "Hoạt động xã hội",
+        "Hoạt động nhận thức",
+        "Thực tiễn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 113,
+      "text": "Trình độ nhận thức nào được hình thành từ sự quan sát trực tiếp các sự vật hiện tượng trong giới tự nhiên, xã hội hoặc qua các thí nghiệm khoa học?",
+      "options": [
+        "Nhận thức kinh nghiệm",
+        "Nhận thức lý luận",
+        "Nhận thức thông thường",
+        "Nhận thức khoa học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 114,
+      "text": "Trình độ nhận thức nào gián tiếp trừu tượng, có tính hệ thống trong việc khái quát bản chất, quy luật của các sự vật hiện tượng ?",
+      "options": [
+        "Nhận thức kinh nghiệm",
+        "Nhận thức lý luận",
+        "Nhận thức thông thường",
+        "Nhận thức khoa học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 115,
+      "text": "Sự tác động theo xu hướng nào thì được gọi là sự đấu tranh của các mặt đối lập?",
+      "options": [
+        "Ràng buộc nhau",
+        "Phủ định bài trừ nhau",
+        "Nương tựa nhau",
+        "Chuyển hóa nhau"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 116,
+      "text": "Định lý hình học “Tổng các góc trong của một tam giác bằng 180°” xét đến cùng được rút ra từ đâu?",
+      "options": [
+        "Nhận thức",
+        "Cảm giác",
+        "Suy luận",
+        "Thực tiễn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 117,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+      "options": [
+        "Nhận thức cảm tính gắn liền với thực tiễn",
+        "Nhận thức cảm tính chưa phân biệt được cái bản chất với cái không bản chất.",
+        "Nhận thức cảm tính chưa phản ánh đầy đủ và sâu sắc sự vật",
+        "Nhận thức cảm tính chưa thấy được bản chất, đặc tính chung nhất của sự vật"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 118,
+      "text": "“Tốt gỗ hơn tốt nước sơn” là quan điểm của nhận thức nào?",
+      "options": [
+        "Nhận thức cảm tính",
+        "Nhận thức lý tính",
+        "Nhận thức khoa học",
+        "Nhận thức lý luận"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 119,
+      "text": "Trong lý luận về mâu thuẫn, người ta gọi quá trình đồng hóa và dị hóa trong cơ thể sống là gì?",
+      "options": [
+        "Những sự vật",
+        "Hai yếu tố",
+        "Những thuộc tính",
+        "Hai mặt đối lập"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 120,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, các mối liên hệ có vai trò như thế nào đối với sự tồn tại và phát triển của sự vật?",
+      "options": [
+        "Có vai trò ngang bằng nhau",
+        "Có vai trò khác nhau, cần phải xem xét mọi mối liên hệ",
+        "Có vai trò khác nhau, nên chỉ cần biết một số mối liên hệ",
+        "Có vai trò quan trọng như nhau mọi lúc, mọi nơi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 121,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây sai?",
+      "options": [
+        "Chất là tính qui định vốn có của sự vật",
+        "Chất đồng nhất với thuộc tính",
+        "Chất là tổng hợp hữu cơ các thuộc tính của sự vật nói lên sự vật là cái gì",
+        "Lượng tồn tại khách quan gắn liền với sự vật"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 122,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây sai?",
+      "options": [
+        "Mặt đối lập là những mặt có đặc điểm trái ngược nhau",
+        "Mặt đối lập tồn tại khách quan trong các sự vật",
+        "Mặt đối lập là vốn có của các sự vật, hiện tượng",
+        "Mặt đối lập không nhất thiết phải gắn liền với sự vật"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 123,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, các mối liên hệ có vai trò như thế nào đối với sự tồn tại và phát triển của sự vật?",
+      "options": [
+        "Có vai trò ngang bằng nhau",
+        "Có vai trò khác nhau, cần phải xem xét mọi mối liên hệ",
+        "Có vai trò khác nhau, nên chỉ cần biết một số mối liên hệ",
+        "Có vai trò quan trọng như nhau mọi lúc, mọi nơi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 124,
+      "text": "Kiến trúc thượng tầng là gì?",
+      "options": [
+        "Các quan hệ sản xuất hiện có trong xã hội",
+        "Hệ tư tưởng của giai cấp thống trị",
+        "Cơ sở kinh tế của xã hội",
+        "Những quan điểm, tư tưởng và các thiết chế của xã hội được hình thành trên cơ sở hạ tầng."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 125,
+      "text": "Tư liệu sản xuất bao gồm:",
+      "options": [
+        "Con người và công cụ lao động",
+        "Con người lao động, công cụ lao động và đối tượng lao động.",
+        "Đối tượng lao động và tư liệu lao động",
+        "Công cụ lao động và tư liệu lao động"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 126,
+      "text": "Yếu tố cách mạng nhất trong lực lượng sản xuất:",
+      "options": [
+        "Đối tượng lao động",
+        "Phương tiện lao động",
+        "Công cụ lao động",
+        "Tư liệu lao động"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 127,
+      "text": "Trong mối quan hệ giữa người và người trong quá trình sản xuất, loại quan hệ nào giữ vai trò quyết định các loại quan hệ còn lại:",
+      "options": [
+        "Quan hệ sở hữu về tư liệu sản xuất",
+        "Quan hệ tổ chức quản lý quá trình sản xuất",
+        "Quan hệ phân phối sản phẩm làm ra",
+        "Quan hệ giữa người quản lý và người làm thuê"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 128,
+      "text": "Mặt tự nhiên của phương thức sản xuất là gì?",
+      "options": [
+        "Quan hệ sản xuất",
+        "Kiến trúc thượng tầng",
+        "Cơ sở hạ tầng",
+        "Lực lượng sản xuất"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 129,
+      "text": "Mặt xã hội của phương thức sản xuất là gì?",
+      "options": [
+        "Quan hệ sản xuất",
+        "Kiến trúc thượng tầng",
+        "Cơ sở hạ tầng",
+        "Lực lượng sản xuất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 130,
+      "text": "Mâu thuẫn đối kháng tồn tại ở đâu?",
+      "options": [
+        "Tư duy",
+        "Tự nhiên, xã hội và tư duy",
+        "Tự nhiên",
+        "Xã hội có giai cấp đối kháng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 131,
+      "text": "Cách viết nào sau đây là đúng:",
+      "options": [
+        "Hình thái kinh tế – xã hội",
+        "Hình thái xã hội",
+        "Hình thái kinh tế của xã hội",
+        "Hình thái kinh tế, xã hội"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 132,
+      "text": "Yếu tố giữ vai trò quyết định trong lực lượng sản xuất là:",
+      "options": [
+        "Công cụ lao động",
+        "Người lao động",
+        "Khoa học - công nghệ",
+        "Phương tiện lao động"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 133,
+      "text": "“Trình độ phát triển của công cụ lao động, của khoa học công nghệ, khoa học kỹ thuật, phân công lao động và người lao động”. Đó là khái niệm nào?",
+      "options": [
+        "Tính chất của lực lượng sản xuất",
+        "Cơ sở hạ tầng",
+        "Kiến trúc thượng tầng",
+        "Trình độ của lực lượng sản xuất"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 134,
+      "text": "Cấu trúc của một hình thái kinh tế – xã hội gồm các yếu tố cơ bản hợp thành:",
+      "options": [
+        "Lĩnh vực vật chất và lĩnh vực tinh thần",
+        "Cơ sở hạ tầng và kiến trúc thượng tầng",
+        "Quan hệ sản xuất, lực lượng sản xuất và kiến trúc thượng tầng",
+        "Quan hệ sản xuất, cơ sở hạ tầng và kiến trúc thượng tầng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 135,
+      "text": "Tiêu chuẩn khách quan để phân biệt các chế độ xã hội trong lịch sử?",
+      "options": [
+        "Lực lượng sản xuất",
+        "Quan hệ sản xuất đặc trưng",
+        "Chính trị tư tưởng",
+        "Phương thức sản xuất"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 136,
+      "text": "Các nội dung sau thuộc kiến trúc thượng tầng nước ta hiện nay, ngoại trừ:",
+      "options": [
+        "Chủ nghĩa Mác – Lênin",
+        "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+        "Tư tưởng Hồ Chí Minh",
+        "Thành phần kinh tế nhà nước"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 137,
+      "text": "Trong các nhân tố tất yếu của sản xuất và đời sống, nhân tố giữ vai trò quyết định sự tồn tại và phát triển của xã hội là:",
+      "options": [
+        "Tài nguyên",
+        "Điều kiện dân số",
+        "Khoa học kỹ thuật",
+        "Phương thức sản xuất"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 138,
+      "text": "Đời sống tinh thần của con người, theo quan điểm chủ nghĩa duy vật biện chứng được diễn đạt bằng khái niệm:",
+      "options": [
+        "Tồn tại xã hội",
+        "Đời sống tâm linh",
+        "Đời sống ý thức",
+        "Ý thức xã hội"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 139,
+      "text": "Hệ tư tưởng được biểu hiện cụ thể là:",
+      "options": [
+        "Tình cảm, tâm trạng",
+        "Học thuyết Mác – Lênin",
+        "Thói quen, thái độ",
+        "Ước muốn, động cơ."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 140,
+      "text": "Tâm lý xã hội và hệ tư tưởng là hai cấp độ phản ánh khác nhau của:",
+      "options": [
+        "Tồn tại xã hội",
+        "Ý thức xã hội",
+        "Kiến trúc thượng tầng",
+        "Cơ sở hạ tầng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 141,
+      "text": "Mâu thuẫn đối kháng giữa các giai cấp là do:",
+      "options": [
+        "Sự khác nhau về tư tưởng, lối sống",
+        "Sự đối lập về lợi ích cơ bản – lợi ích kinh tế",
+        "Sự khác nhau giữa giàu và nghèo",
+        "Sự khác nhau về mức thu nhập."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 142,
+      "text": "Cấu trúc của Kiến trúc thượng tầng gồm:",
+      "options": [
+        "Đảng phái ,nhà nước xây dựng trên quan hệ sản xuất nhất định.",
+        "Toàn bộ những quan điểm chính trị, pháp quyền,triết học, đạo đức, tôn giáo, nghệ thuật…",
+        "Những thiết chế xã hội như nhà nước, đảng phái, giáo hội, các đoàn thể xã hội…",
+        "Toàn bộ những quan điểm chính trị, pháp quyền, triết học, đạo đức, tôn giáo, nghệ thuật…Những thiết chế xã hội tương ứng như nhà nước, đảng phái, giáo hội, các đoàn thể…"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 143,
+      "text": "Thiện và ác là cặp phạm trù của hình thái ý thức nào?",
+      "options": [
+        "Chính trị",
+        "Tôn giáo",
+        "Đạo đức",
+        "Pháp quyền"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 144,
+      "text": "“Trời nắng tốt dưa, trời mưa tốt lúa”. Đây là tri thức của con người thể hiện ở cấp độ:",
+      "options": [
+        "Lý luận",
+        "Nghiên cứu",
+        "Kinh nghiệm",
+        "Khoa học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 145,
+      "text": "Quan điểm “Trung với Đảng, hiếu với dân” của Chủ tịch Hồ Chí Minh là thể hiện tính chất nào của ý thức xã hội?",
+      "options": [
+        "Tính bảo thủ",
+        "Tính kế thừa",
+        "Tính lạc hậu",
+        "Tính vượt trước"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 146,
+      "text": "Ý thức xã hội không phụ thuộc vào tồn tại xã hội một cách thụ động mà có tác động tích cực trở lại tồn tại xã hội, đó là sự thể hiện:",
+      "options": [
+        "Tính độc lập tương đối của ý thức xã hội.",
+        "Tính hướng định của ý thức xã hội.",
+        "Tính vượt trước của ý thức xã hội.",
+        "Tính kế thừa của ý thức xã hội."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 147,
+      "text": "“Xây dựng nền kinh tế hàng hóa nhiều thành phần, vận hành theo cơ chế thị trường, có sự quản lý của nhà nước, theo định hướng xã hội chủ nghĩa”. Đảng ta đã vận dụng quy luật:",
+      "options": [
+        "Mối liên hệ biện chứng giữa kiến trúc thượng tầng và cơ sở hạ tầng",
+        "Sự phù hợp của quan hệ sản xuất với tính chất và trình độ của lực lượng sản xuất",
+        "Sự phù hợp của phương thức sản xuất với tính chất và trình độ của quan hệ sản xuất.",
+        "Mối liên hệ biện chứng giữa kiến trúc thượng tầng và phương thức sản xuất"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 148,
+      "text": "Đặc trưng chủ yếu của ý thức tôn giáo?",
+      "options": [
+        "Sự phản kháng đối với bất công xã hội.",
+        "Niềm tin vào sự tồn tại của các đấng siêu nhiên.",
+        "Khát vọng được giải thoát.",
+        "Phản ánh không đúng hiện thực khách quan"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 149,
+      "text": "Cuộc cách mạng vô sản, về cơ bản khác các cuộc cách mạng trước đó trong lịch sử là ở chỗ:",
+      "options": [
+        "Thủ tiêu sự thống trị của giai cấp thống trị phản động",
+        "Thủ tiêu sở hữu tư nhân nói chung",
+        "Thủ tiêu chế độ tư hữu về tư liệu sản xuất",
+        "Thủ tiêu nhà nước tư sản"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 150,
+      "text": "Trong lịch sử loài người, xã hội nào sau đây không có giai cấp, không có nhà nước?",
+      "options": [
+        "Xã hội cộng sản nguyên thủy",
+        "Xã hội phong kiến",
+        "Xã hội chiếm hữu nô lệ",
+        "Xã hội tư bản"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 151,
+      "text": "Định nghĩa của Lênin về vật chất được nêu trong tác phẩm nào?",
+      "options": [
+        "Biện chứng của tự nhiên",
+        "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+        "Bút ký triết học",
+        "Nhà nước và cách mạng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 152,
+      "text": "Đâu là quan niệm về vật chất của triết học Mác - Lênin?",
+      "options": [
+        "Đồng nhất vật chất nói chung với một dạng cụ thể của vật chất",
+        "Không đồng nhất vật chất nói chung với dạng cụ thể của vật chất",
+        "Coi có vật chất chung tồn tại tách rời các dạng cụ thể của vật chất",
+        "Phạm trù triết học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 153,
+      "text": "Định nghĩa về vật chất của Lênin bao quát đặc tính quan trọng nhất của mọi dạng vật chất để phân biệt với ý thức, đó là đặc tính gì?",
+      "options": [
+        "Thực tại khách quan độc lập với ý thức của con người",
+        "Vận động và biến đổi",
+        "Có khối lượng và quảng tính",
+        "Không gian và quảng tính"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 154,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, vật chất với tư cách là phạm trù triết học có đặc tính gì?",
+      "options": [
+        "Vô hạn, vô tận, vĩnh viễn tồn tại, độc lập với ý thức",
+        "Có giới hạn, có sinh ra và có mất đi",
+        "Vô hạn, vô tận, vĩnh viễn tồn tại",
+        "Tồn tại vô thủy, vô chung"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 155,
+      "text": "Đâu là quan niệm về vật chất của chủ nghĩa duy vật biện chứng?",
+      "options": [
+        "Vật chất là cái gây nên cảm giác cho chúng ta",
+        "Cái gì không gây nên cảm giác ở chúng ta thì không phải là vật chất",
+        "Cái không cảm giác được thì không phải là vật chất",
+        "Vật chất là sự phức hợp của cảm giác"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 156,
+      "text": "Quan điểm sau đây thuộc trường phái triết học nào: Cái gì cảm giác được là vật chất?",
+      "options": [
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy tâm chủ quan"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 157,
+      "text": "Khi nói vật chất là cái được cảm giác của chúng ta chép lại, phản ánh lại, về mặt nhận thức luận Lênin muốn khẳng định điều gì?",
+      "options": [
+        "Cảm giác, ý thức của chúng ta có khả năng phản ánh đúng thế giới khách quan",
+        "Cám giác, ý thức của chúng ta không thể phản ánh đúng thế giới vật chất",
+        "Cảm giác, ý thức phụ thuộc thụ động vào thế giới vật chất",
+        "Cảm giác, ý thức là sự phản ánh vào thế giới vật chất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 158,
+      "text": "Hình thức phản ánh đặc trưng của thế giới thực vật và động vật chưa có hệ thần kinh là gì?",
+      "options": [
+        "Phản ánh vật lý, hoá học",
+        "Tính kích thích",
+        "Tính cảm ứng",
+        "Tâm lý động vật"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 159,
+      "text": "Hình thức phản ánh đặc trưng của động vật có hệ thần kinh là gì?",
+      "options": [
+        "Tính kích thích",
+        "Tâm lý động vật",
+        "Tính cảm ứng",
+        "Các phản xạ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 160,
+      "text": ": Đâu là quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc của ý thức?",
+      "options": [
+        "Ý thức ra đời là kết quả quá trình phát triển lâu dài thuộc tính phản ánh của thế giới vật chất",
+        "Ý thức ra đời là kết quả sự tác động lẫn nhau giữa các sự vật vật chất",
+        "Ý thức ra đời là kết quả quá trình tiến hoá của hệ thần kinh",
+        "Ý thức ra đời là kết quả của lực lượng siêu nhiên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 161,
+      "text": "Nguồn gốc xã hội của ý thức là yếu tố nào?",
+      "options": [
+        "Bộ óc con người",
+        "Sự tác động của thế giới bên ngoài vào bộ óc con người",
+        "Lao động và ngôn ngữ của con người",
+        "Bộ óc con người và thế giới khách quan"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 162,
+      "text": "Luận điểm sau đây thuộc lập trường triết học nào: \"Ý thức là hình ảnh chủ quan của thế giới khách quan\".",
+      "options": [
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy vật siêu hình"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 163,
+      "text": "Yếu tố đầu tiên đảm bảo cho sự tồn tại của con người là gì?",
+      "options": [
+        "Làm khoa học",
+        "sáng tạo nghệ thuật",
+        "Lao động",
+        "Làm chính trị"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 164,
+      "text": "Nhân tố nào làm con người tách khỏi thế giới động vật?",
+      "options": [
+        "Hoạt động sinh sản duy trì nòi giống",
+        "Lao động",
+        "Hoạt động tư duy phê phán",
+        "Xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 165,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, quá trình hình thành ý thức là quá trình nào?",
+      "options": [
+        "Tiếp thu sự tác động của thế giới bên ngoài",
+        "Sáng tạo thuần tuý trong tư duy con người",
+        "Hoạt động chủ động cải tạo thế giới và phản ánh sáng tạo thế giới",
+        "Sự sáng tạo của ý niệm tuyệt đối"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 166,
+      "text": "Để phản ánh khái quát hiện thực khách quan và trao đổi tư tưởng con người cần có cái gì?",
+      "options": [
+        "Cộng cụ lao động",
+        "Cơ quan cảm giác",
+        "Ngôn ngữ",
+        "Trí năng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 167,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nguồn gốc trực tiếp và quan trọng nhất quyết định sự ra đời và phát triển của ý thức là gì?",
+      "options": [
+        "Sự tác động của tự nhiên vào bộ óc con người",
+        "Lao động, thực tiễn xã hội",
+        "Bộ não người và hoạt động của nó",
+        "Giao lưu giữa các vùng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 168,
+      "text": "Quan điểm sau đây thuộc lập trường triết học nào: ý thức là thực thể độc lập, là thực tại duy nhất?",
+      "options": [
+        "Chủ nghĩa duy tâm",
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy vật chất phác"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 169,
+      "text": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về bản chất của ý thức?",
+      "options": [
+        "Ý thức là thực thể độc lập",
+        "Ý thức là sự phản ánh hiện thực khách quan vào bộ óc con người",
+        "Ý thức là sự phản ánh sáng tạo hiện thực khách quan vào bộ óc con người",
+        "Ý thức là năng lực của mọi dạng vật chất"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 170,
+      "text": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về bản chất của ý thức?",
+      "options": [
+        "Ý thức là hình ảnh chủ quan của thế giới khách quan",
+        "Ý thức là hình ảnh phản chiếu về thế giới khách quan",
+        "Ý thức là tượng trưng của sự vật",
+        "Ý thức là sự thể hiện của tinh thần tuyệt đối"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 171,
+      "text": "Quan niệm của chủ nghĩa duy vật biện chứng về tính sáng tạo của ý thức là thế nào?",
+      "options": [
+        "Ý thức tạo ra vật chất",
+        "Ý thức tạo ra sự vật trong hiện thực",
+        "Ý thức tạo ra hình ảnh mới về sự vật trong tư duy",
+        "Ý thức tạo ra vật thể"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 172,
+      "text": "Theo quan niệm của chủ nghĩa duy vật biện chứng, trong kết cấu của ý thức yếu tố nào là cơ bản và cốt lõi nhất?",
+      "options": [
+        "Tri thức",
+        "Tình cảm",
+        "Niềm tin",
+        "Ý chí"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 173,
+      "text": "Kết cấu theo chiều dọc của ý thức gồm những yếu tố nào?",
+      "options": [
+        "Tự ý thức, tiềm thức, vô thức",
+        "Tri thức, niềm tin, ý chí",
+        "Cảm giác, khái niệm, phán đoán",
+        "Suy lý, tri giác, biểu tượng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 174,
+      "text": "Đâu là quan điểm của chủ nghĩa duy vật biện chứng về mối quan hệ giữa vật chất và ý thức?",
+      "options": [
+        "Ý thức do vật chất quyết định",
+        "Ý thức tác động đến vật chất",
+        "Ý thức do vật chất quyết định, nhưng có tính độc lập tương đối và tác động đến vật chất thông qua hoạt động thực tiễn",
+        "Ý thức do Thượng đế tạo nên"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 175,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, ý thức tác động đến đời sống hiện thực như thế nào?",
+      "options": [
+        "Ý thức tự nó có thể làm thay đổi được hiện thực",
+        "Ý thức tác động đến hiện thực thông qua hoạt động thực tiễn",
+        "Ý thức tác động đến hiện thực thông qua hoạt động lý luận",
+        "Ý thức tác động đến hiện thực là do lãnh tụ quy định"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 176,
+      "text": "Hoạt động chỉ dựa theo ý muốn chủ quan không dựa vào thực tiễn là lập trường triết học nào?",
+      "options": [
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm",
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật chất phác"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 177,
+      "text": "Phép biện chứng duy vật có mấy nguyên lý cơ bản?",
+      "options": [
+        "Một nguyên lý cơ bản",
+        "Hai nguyên lý cơ bản",
+        "Ba nguyên lý cơ bản",
+        "Bốn nguyên lý cơ bản"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 178,
+      "text": "Nguyên lý cơ bản của phép biện chứng duy vật là nguyên lý nào?",
+      "options": [
+        "Nguyên lý về sự tồn tại khách quan của vật chất",
+        "Nguyên lý về sự vận động và đứng im của các sự vật",
+        "Nguyên lý về mối liên hệ phổ biến và về sự phát triển",
+        "Nguyên lý về tính liên tục và tính gián đoạn của thế giới vật chất"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 179,
+      "text": "Quan điểm của chủ nghĩa duy vật biện chứng trả lời câu hỏi sau đây như thế nào: Các sự vật trong thế giới có liên hệ với nhau không?",
+      "options": [
+        "Các sự vật hoàn toàn biệt lập nhau",
+        "Các sự vật liên hệ nhau chỉ mang tính chất ngẫu nhiên",
+        "Các sự vật vừa khác nhau, vừa liên hệ, ràng buộc nhau một cách khách quan và tất yếu",
+        "Các sự vật liên hệ là do tính chủ quan của con người"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 180,
+      "text": "Theo quan điểm của chủ nghĩa duy tâm chủ quan, mối liên hệ giữa các sự vật do cái gì quyết định?",
+      "options": [
+        "Do lực lượng siêu tự nhiên quyết định",
+        "Do bản tính của thế giới vật chất",
+        "Do cảm giác của con người quyết định",
+        "Do tự nó mà có"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 181,
+      "text": "Theo quan điểm của chủ nghĩa duy tâm khách quan, mối quan hệ giữa các sự vật do cái gì quyết định?",
+      "options": [
+        "Do lực lượng siêu nhiên quyết định",
+        "Do cảm giác, thói quen con người quyết định",
+        "Do bản tính của thế giới vật chất",
+        "Do tự nhiên mà có"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 182,
+      "text": "Quan điểm của chủ nghĩa duy vật biện chứng về nguồn gốc mối liên hệ giữa các sự vật và hiện tượng là từ đâu?",
+      "options": [
+        "Do lực lượng siêu nhiên sinh ra",
+        "Do tính thống nhất vật chất của thế giới",
+        "Do cảm giác thói quen của con người tạo ra",
+        "Do tư duy con người tạo ra rồi đưa vào tự nhiên và xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 183,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, mối liên hệ giữa các sự vật có tính chất gì?",
+      "options": [
+        "Tính ngẫu nhiên, chủ quan",
+        "Tính khách quan, tính phổ biến, tính đa dạng",
+        "Tính khách quan, nhưng không có tính phổ biến và đa dạng",
+        "Do Thượng đế tạo nên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 184,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, một sự vật trong quá trình tồn tại và phát triển có một hay nhiều mối liên hệ?",
+      "options": [
+        "Có một mối liên hệ",
+        "Có một số hữu hạn mối liên hệ",
+        "Có vô vàn các mối liên hệ",
+        "Không có mối liên hệ nào"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 185,
+      "text": "Theo quan niệm của chủ nghĩa duy vật biện chứng, các mối liên hệ có vai trò như thế nào đối với sự tồn tại và phát triển của sự vật?",
+      "options": [
+        "Có vai trò ngang bằng nhau",
+        "Có vai trò khác nhau, nên chỉ cần biết một số mối liên hệ",
+        "Có vai trò khác nhau, cần phải xem xét mọi mối liên hệ",
+        "Không có vai trò gì cả"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 186,
+      "text": "Quan điểm nào cho rằng thế giới vô cơ, thế giới sinh vật và xã hội loài người là 3 lĩnh vực hoàn toàn khác biệt nhau, không quan hệ gì với nhau?",
+      "options": [
+        "Quan điểm siêu hình",
+        "Quan điểm biện chứng duy vật",
+        "Quan điểm duy tâm biện chứng",
+        "Quan điểm duy tâm chủ quan"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 187,
+      "text": "Quan điểm nào cho rằng mối liên hệ giữa các sự vật, hiện tượng trong thế giới là biểu hiện của mối liên hệ giữa các ý niệm?",
+      "options": [
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy tâm chủ quan"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 188,
+      "text": "Đòi hỏi của quan điểm “toàn diện” như thế nào?",
+      "options": [
+        "Chỉ xem xét một mối liên hệ",
+        "Phải xem xét tất cả các mối liên hệ của sự vật",
+        "Phải xem xét tất cả các mối liên hệ đồng thời phân loại được vị trí, vai trò của các mối liên hệ",
+        "Xem xét một phần mối liên hệ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 189,
+      "text": "Cơ sở lý luận của quan điểm “toàn diện” là nguyên lý nào?",
+      "options": [
+        "Nguyên lý về sự phát triển",
+        "Nguyên lý về mối liên hệ phổ biến",
+        "Nguyên lý về sự tồn tại khách quan của thế giới vật chất",
+        "Nguyên lý về lý luận và thực tiễn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 190,
+      "text": "Hãy cho biết quan điểm duy tâm về sự phát triển?",
+      "options": [
+        "Xem xét sự phát triển chỉ là sự tăng, hay giảm đơn thuần về lượng",
+        "Xem sự phát triển bao hàm cả sự thay đổi dần về lượng và sự nhảy vọt về chất",
+        "Xem sự phát triển đi lên bao hàm cả sự thụt lùi tạm thời",
+        "Xem sự phát triển là do ý niệm tạo thành"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 191,
+      "text": "Trong các quan điểm sau đây, đâu là quan điểm siêu hình về sự phát triển?",
+      "options": [
+        "Chất của sự vật không thay đổi gì trong quá trình tồn tại và phát triển của chúng",
+        "Phát triển là sự chuyển hoá từ những thay đổi về lượng thành sự thay đổi về chất",
+        "Phát triển bao hàm sự nảy sinh chất mới và sự phá vỡ chất cũ",
+        "Phát triển là sự phủ định của phủ định"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 192,
+      "text": "Tính quy định nói lên quy mô trình độ phát triển của sự vật được gọi là gì?",
+      "options": [
+        "Chất",
+        "Lượng",
+        "Độ",
+        "Điểm nút"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 193,
+      "text": "Theo nghĩa đen câu ca dao sau: “Một cây làm chẳng nên non Ba cây chụm lại nên hòn núi cao” Thể hiện nội dung quy luật nào của phép biện chứng duy vật:",
+      "options": [
+        "Quy luật mâu thuẫn",
+        "Quy luật phủ định của phủ định",
+        "Quy luật lượng - chất",
+        "Quy luật về mối quan hệ biện chứng giữa nhận thức cảm tính và nhận thức lý tính"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 194,
+      "text": "Trong hoạt động thực tiễn sai lầm của sự chủ quan, nóng vội là do không tôn trọng quy luật nào?",
+      "options": [
+        "Quy luật mâu thuẫn",
+        "Quy luật phủ định của phủ định",
+        "Quy luật lượng - chất",
+        "Quy luật nhân – quả"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 195,
+      "text": "Trong hoạt động thực tiễn sai lầm của trì trệ bảo thủ là do không tôn trọng quy luật nào của phép biện chứng duy vật?",
+      "options": [
+        "Quy luật lượng - chất",
+        "Quy luật phủ định của phủ định",
+        "Quy luật mâu thuẫn",
+        "Quy luật tất nhiên – ngẫu nhiên"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 196,
+      "text": "Trong lý luận về mâu thuẫn, người ta gọi hai cực dương và âm của thanh nam châm là gì?",
+      "options": [
+        "Hai mặt",
+        "Hai thuộc tính",
+        "Hai mặt đối lập",
+        ". Hai yếu tố"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 197,
+      "text": "Trong lý luận về mâu thuẫn, người ta gọi quá trình đồng hoá và dị hoá trong cơ thể sống là gì?",
+      "options": [
+        "Những thuộc tính",
+        "Những sự vật",
+        "Hai yếu tố",
+        "Hai mặt đối lập"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 198,
+      "text": "Trong quy luật mâu thuẫn, tính quy định về chất và tính quy định về lượng được gọi là gì?",
+      "options": [
+        "Hai sự vật",
+        "Hai quá trình",
+        "Hai thuộc tính",
+        "Hai mặt đối lập"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 199,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+      "options": [
+        "Mặt đối lập là những mặt có đặc điểm trái ngược nhau",
+        "Mặt đối lập tồn tại khách quan trong các sự vật",
+        "Mặt đối lập không nhất thiết phải gắn liền với sự vật",
+        "Mặt đối lập là vốn có của các sự vật, hiện tượng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 200,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng các mặt đối lập do đâu mà có?",
+      "options": [
+        "Do ý thức cảm giác của con người tạo ra.",
+        "Do ý niệm tuyệt đối sinh ra",
+        "Vốn có của thế giới vật chất, không do ai sinh ra",
+        "Do con người quyết định"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 201,
+      "text": "Luận điểm sau đây thuộc lập trường triết học nào: \"Sự thống nhất của các mặt đối lập loại trừ sự đấu tranh của các mặt đối lập\"?",
+      "options": [
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm biện chứng",
+        "Chủ nghĩa duy vật cổ đại"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 202,
+      "text": "Lập trường triết học nào cho rằng mâu thuẫn tồn tại là do tư duy, ý thức của con người quyết định?",
+      "options": [
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy vật biện chứng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 203,
+      "text": "Quan điểm triết học nào cho rằng mâu thuẫn và quy luật mâu thuẫn là sự vận động của ý niệm tuyệt đối?",
+      "options": [
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy tâm khách quan.",
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 204,
+      "text": "Quan điểm nào sau đây là của Chủ nghĩa duy vật biện chứng?",
+      "options": [
+        "Mâu thuẫn tồn tại khách quan trong mọi sự vật, hiện tượng, quá trình của tự nhiên, xã hội và tư duy",
+        "Mâu thuẫn chỉ tồn tại trong tư duy",
+        "Mâu thuẫn chỉ tồn tại trong một số hiện tượng",
+        "Mâu thuẫn tồn tại trong ý niệm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 205,
+      "text": "Trong mâu thuẫn biện chứng, các mặt đối lập quan hệ với nhau như thế nào?",
+      "options": [
+        "Chỉ thống nhất với nhau",
+        "Chỉ có mặt đấu tranh với nhau",
+        "Vừa thống nhất vừa đấu tranh với nhau",
+        "Không thống nhất không đấu tranh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 206,
+      "text": "Mâu thuẫn quy định bản chất của sự vật, thay đổi cùng với sự thay đổi căn bản về chất của sự vật, được gọi là mâu thuẫn gì?",
+      "options": [
+        "Mâu thuẫn chủ yếu",
+        "Mâu thuẫn bên trong",
+        "Mâu thuẫn cơ bản",
+        "Mâu thuẫn đối kháng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 207,
+      "text": "Mâu thuẫn nổi lên hàng đầu ở một giai đoạn phát triển nhất định của sự vật, chi phối các mâu thuẫn khác trong giai đoạn đó được gọi là mâu thuẫn gì?",
+      "options": [
+        "Mâu thuẫn cơ bản",
+        "Mâu thuẫn chủ yếu",
+        "Mâu thuẫn thứ yếu",
+        "Mâu thuẫn đối kháng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 208,
+      "text": "Mâu thuẫn đối kháng tồn tại ở đâu?",
+      "options": [
+        "Trong cả tự nhiên, xã hội và tư duy",
+        "Trong mọi xã hội",
+        "Trong xã hội có giai cấp đối kháng",
+        "Tồn tại trong ý niệm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 209,
+      "text": "Trong quy luật phủ định của phủ định, sự thay thế sự vật này bằng sự vật khác (ví dụ: nụ thành hoa, hoa thành quả v.v.) được gọi là gì?",
+      "options": [
+        "Mâu thuẫn",
+        "Phủ định",
+        "Tồn tại",
+        "Vận động"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 210,
+      "text": "Sự tự thay thế sự vật này bằng sự vật khác không phụ thuộc vào ý thức con người trong phép biện chứng duy vật được gọi là gì?",
+      "options": [
+        "Vận động",
+        "Phủ định",
+        "Phủ định biện chứng",
+        "Phủ định của phủ định"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 211,
+      "text": "Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai?",
+      "options": [
+        "Phủ định biện chứng xoá bỏ cái cũ hoàn toàn",
+        "Phủ định biện chứng không đơn giản là xoá bỏ cái cũ",
+        "Phủ định biện chứng loại bỏ những yếu tố không thích hợp của cái cũ",
+        "Phủ định biện chứng giữ lại và cải biến những yếu tố còn thích hợp của cái cũ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 212,
+      "text": "Luận điểm sau đây thuộc lập trường triết học nào: \"Cái mới ra đời trên cơ sở phá huỷ hoàn toàn cái cũ\"?",
+      "options": [
+        "Quan điểm siêu hình",
+        "Quan điểm biện chứng duy vật",
+        "Quan điểm biện chứng duy tâm",
+        "Quan điểm trung dung"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 213,
+      "text": "Luận điểm sau đây thuộc lập trường triết học nào: \"Cái mới ra đời trên cơ sở giữ nguyên cái cũ\"?",
+      "options": [
+        "Quan điểm biện chứng duy vật",
+        "Quan điểm biện chứng duy tâm",
+        "Quan điểm siêu hình, phản biện chứng",
+        "Quan điểm ngụy biện"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 214,
+      "text": "Luận điểm sau đây thuộc lập trường triết học nào: \"Triết học Mác ra đời trên cơ sở phủ định hoàn toàn các hệ thống triết học trong lịch sử\"?",
+      "options": [
+        "Quan điểm duy tâm siêu hình",
+        "Quan điểm biện chứng duy vật",
+        "Quan điểm biện chứng duy tâm",
+        "Quan điểm duy tâm chủ quan"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 215,
+      "text": "Sự tự phủ định để đưa sự vật dường như quay lại điểm xuất phát ban đầu trong phép biện chứng được gọi là gì?",
+      "options": [
+        "Phủ định biện chứng",
+        "Phủ định của phủ định",
+        "Chuyển hoá",
+        "Phủ định siêu hình"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 216,
+      "text": "Con đường phát triển của sự vật mà quy luật phủ định của phủ định vạch ra là con đường nào?",
+      "options": [
+        "Đường thẳng đi lên",
+        "Đường tròn khép kín",
+        "Đường xoáy ốc đi lên",
+        "Đường hình sin"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 217,
+      "text": "Trường phái triết học nào cho rằng nhận thức là sự kết hợp các cảm giác của con người?",
+      "options": [
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy vật siêu hình"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 218,
+      "text": "Luận điểm sau đây thuộc lập trường triết học nào: \"Chúng ta chỉ nhận thức được các cảm giác của chúng ta thôi\"?",
+      "options": [
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 219,
+      "text": "Trường phái triết học nào cho rằng nhận thức là \"sự hồi tưởng\" của linh hồn về thế giới ý niệm?",
+      "options": [
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 220,
+      "text": "Trường phái triết học nào cho rằng nhận thức là sự tự ý thức về mình của ý niệm tuyệt đối?",
+      "options": [
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm chủ quan",
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy vật siêu hình"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 221,
+      "text": "Trường phái triết học nào cho rằng thực tiễn là cơ sở chủ yếu và trực tiếp nhất của nhận thức?",
+      "options": [
+        "Chủ nghĩa duy tâm khách quan",
+        "Chủ nghĩa duy vật siêu hình",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy vật chất phác"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 222,
+      "text": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để có được định nghĩa về phạm trù thực tiễn: \"Thực tiễn là toàn bộ những ........... của con người nhằm cải tạo tự nhiên và xã hội\"?",
+      "options": [
+        "Hoạt động",
+        "Hoạt động vật chất",
+        "Hoạt động có mục đích",
+        "Hoạt động vật chất có mục đích, mang tính lịch sử - xã hội"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 223,
+      "text": "Chủ nghĩa duy vật biện chứng cho rằng tiêu chuẩn của chân lý là gì?",
+      "options": [
+        "Được nhiều người thừa nhận",
+        "Đảm bảo không mâu thuẫn trong suy luận",
+        "Thực tiễn",
+        "Tri giác"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 224,
+      "text": "Giai đoạn nhận thức diễn ra trên cơ sở sự tác động trực tiếp của các sự vật lên các giác quan của con người là?",
+      "options": [
+        "Nhận thức lý tính",
+        "Nhận thức lý luận",
+        "Nhận thức khoa học",
+        "Nhận thức cảm tính"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 225,
+      "text": "Nhận thức cảm tính được thực hiện dưới các hình thức nào?",
+      "options": [
+        "Khái niệm, phán đoán, suy lý",
+        "Cảm giác, tri giác, khái niệm",
+        "Cảm giác, tri giác, biểu tượng",
+        "Phán đoán, suy lý, cảm giác"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 226,
+      "text": "Sự phản ánh trừu tượng, khái quát những đặc điểm chung, bản chất của các sự vật được gọi là giai đoạn nhận thức nào?",
+      "options": [
+        "Nhận thức cảm tính",
+        "Nhận thức lý tính",
+        "Nhận thức kinh nghiệm",
+        "Nhận thức khoa học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 227,
+      "text": "Nhận thức lý tính được thực hiện dưới hình thức nào?",
+      "options": [
+        "Cảm giác, tri giác, biểu tượng",
+        "Khái niệm, phán đoán, suy lý",
+        "Tri giác, biểu tượng, khái niệm",
+        "Khái niệm, cảm giác, biểu tượng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 228,
+      "text": "Khái niệm là hình thức nhận thức của giai đoạn nào?",
+      "options": [
+        "Nhận thức cảm tính",
+        "Nhận thức lý tính",
+        "Nhận thức kinh nghiệm",
+        "Nhận thức khoa học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 229,
+      "text": "Giai đoạn nhận thức nào gắn với thực tiễn?",
+      "options": [
+        "Nhận thức lý luận",
+        "Nhận thức cảm tính",
+        "Nhận thức lý tính",
+        "Nhận thức siêu nghiệm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 230,
+      "text": "Yếu tố nào giữ vai trò quyết định trong tồn tại xã hội?",
+      "options": [
+        "Môi trường tự nhiên",
+        "Điều kiện dân số",
+        "Phương thức sản xuất",
+        "Lực lượng sản xuất"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 231,
+      "text": "Tư liệu sản xuất bao gồm?",
+      "options": [
+        "Con người và công cụ lao động",
+        "Con người lao động, công cụ lao động và đối tượng lao động",
+        "Đối tượng lao động và tư liệu lao động",
+        "Công cụ lao động và tư liệu lao động"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 232,
+      "text": "Tính chất của lực lượng sản xuất là:",
+      "options": [
+        "Tính chất hiện đại và tính chất cá nhân",
+        "Tính chất cá nhân và tính chất xã hội hoá",
+        "Tính chất xã hội hoá và tính chất hiện đại",
+        "Tính chất xã hội và tính chất hiện đại"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 233,
+      "text": "Tiêu chuẩn khách quan để phân biệt các chế độ xã hội trong lịch sử?",
+      "options": [
+        "Quan hệ sản xuất đặc trưng",
+        "Chính trị tư tưởng",
+        "Lực lượng sản xuất",
+        "Phương thức sản xuất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 234,
+      "text": "Yếu tố cách mạng nhất trong lực lượng sản xuất?",
+      "options": [
+        "Người lao động",
+        "Công cụ lao động.",
+        "Phương tiện lao động",
+        "Tư liệu lao động"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 235,
+      "text": "Trong quan hệ sản xuất, quan hệ nào giữ vai trò quyết định?",
+      "options": [
+        "Quan hệ sở hữu tư liệu sản xuất",
+        "Quan hệ tổ chức, quản lý quá trình sản xuất",
+        "Quan hệ phân phối sản phẩm.",
+        "Quan hệ sở hữu tư nhân về tư liệu sản xuất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 236,
+      "text": "Thời đại đồ đồng tương ứng với hình thái kinh tế - xã hội nào?",
+      "options": [
+        "Hình thái kinh tế - xã hội cộng sản nguyên thuỷ",
+        "Hình thái kinh tế - xã hội phong kiến",
+        "Hình thái kinh tế - xã hội chiếm hữu nô lệ",
+        "Hình thái kinh tế - xã hội tư bản chủ nghĩa"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 237,
+      "text": "Bản chất của con người được quyết định bởi:",
+      "options": [
+        "Các mối quan hệ xã hội",
+        "Nỗ lực của mỗi cá nhân",
+        "Giáo dục của gia đình và nhà trường",
+        "Hoàn cảnh xã hội"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 238,
+      "text": "Nền tảng vật chất của toàn bộ lịch sử nhân loại là?",
+      "options": [
+        "Lực lượng sản xuất",
+        "Quan hệ sản xuất",
+        "Của cải vật chất",
+        "Phương thức sản xuất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 239,
+      "text": "Hoạt động tự giác trên quy mô toàn xã hội là đặc trưng cơ bản của nhân tố chủ quan trong xã hội?",
+      "options": [
+        "Cộng sản nguyên thuỷ",
+        "Tư bản chủ nghĩa",
+        "Xã hội chủ nghĩa",
+        "Phong kiến"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 240,
+      "text": "Khuynh hướng của sản xuất là không ngừng biến đổi phát triển. Sự biến đổi đó bao giờ cũng bắt đầu từ?",
+      "options": [
+        "Sự biến đổi, phát triển của cách thức sản xuất",
+        "Sự biến đổi, phát triển của lực lượng sản xuất",
+        "Sự biến đổi, phát triển của kỹ thuật sản xuất",
+        "Sự phát triển của khoa học kỹ thuật"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 241,
+      "text": "Quy luật xã hội nào giữ vai trò quyết định đối với sự vận động, phát triển của xã hội?",
+      "options": [
+        "Quy luật về sự phù hợp của QHSX với tính chất và trình độ phát triển của LLSX",
+        "Quy luật tồn tại xã hội quyết định ý thức xã hội",
+        "Quy luật về mối quan hệ biện chứng giữa CSHT và kiến trúc thượng tầng",
+        "Quy luật về giai cấp và đấu tranh giai cấp"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 242,
+      "text": "Trong sự nghiệp xây dựng chủ nghĩa xã hội ở nước ta, chúng ta cần phải tiến hành?",
+      "options": [
+        "Phát triển lực lượng sản xuất đạt trình độ tiên tiến để tạo cơ sở cho việc xâydựng quan hệ sản xuất mới.",
+        "Chủ động xây dựng quan hệ sản xuất mới để tạo cơ sở thúc đẩy lực lượng sản xuất phát triển",
+        "Kết hợp đồng thời phát triển lực lượng sản xuất với từng bước xây dựng quan hệ sản xuất mới phù hợp",
+        "Củng cố xây dựng kiến trúc thượng tầng mới cho phù hợp với cơ sở hạ tầng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 243,
+      "text": "Thực chất của quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng?",
+      "options": [
+        "Quan hệ giữa đời sống vật chất và đời sống tinh thần của xã hội",
+        "Quan hệ giữa kinh tế và chính trị",
+        "Quan hệ giữa vật chất và tinh thần",
+        "Quan hệ giữa tồn tại xã hội với ý thức xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 244,
+      "text": "Mác viết: “Tôi coi sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên” theo nghĩa?",
+      "options": [
+        "Sự phát triển của các hình thái kinh tế - xã hội cũng giống như sự phát triển của tự nhiên không phụ thuộc chủ quan của con người",
+        "Sự phát triển của các hình thái kinh tế - xã hội tuân theo quy luật khách quan của xã hội",
+        "Sự phát triển của các hình thái kinh tế - xã hội ngoài tuân theo các quy luật chung còn bị chi phối bởi điều kiện lịch sử cụ thể của mỗi quốc gia dân tộc",
+        "Sự phát triển của các hình thái kinh tế - xã hội tuân theo các quy luật chung"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 245,
+      "text": "Chủ trương thực hiện nhất quán cơ cấu kinh tế nhiều thành phần ở nước ta hiện nay là?",
+      "options": [
+        "Sự vận dụng đúng đắn quy luật về sự phù hợp của quan hệ sản xuất với trình độ của lực lượng sản xuất",
+        "Nhằm đáp ứng yêu cầu hội nhập kinh tế thế giới",
+        "Nhằm thúc đẩy sự phát triển kinh tế",
+        "Nhằm phát triển quan hệ sản xuất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 246,
+      "text": "Cấu trúc của một hình thái kinh tế - xã hội gồm các yếu tố cơ bản hợp thành?",
+      "options": [
+        "Lĩnh vực vật chất và lĩnh vực tinh thần",
+        "Cơ sở hạ tầng và kiến trúc thượng tầng",
+        "Quan hệ sản xuất, lực lượng sản xuất và kiến trúc thượng tầng",
+        "Quan hệ sản xuất, cơ sở hạ tầng và kiến trúc thượng tầng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 247,
+      "text": "Trong các hình thức đấu tranh sau của giai cấp vô sản, hình thức nào là hình thức đấu tranh cao nhất?",
+      "options": [
+        "Đấu tranh chính trị",
+        "Đấu tranh kinh tế",
+        "Đấu tranh tư tưởng",
+        "Đấu tranh quân sự"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 248,
+      "text": "Ý thức xã hội không phụ thuộc vào tồn tại xã hội một cách thụ động mà có tác động tích cực trở lại tồn tại xã hội, đó là sự thể hiện:",
+      "options": [
+        "Tính độc lập tương đối của ý thức xã hội",
+        "Tính hướng định của ý thức xã hội",
+        "Tính vượt trước của ý thức xã hội",
+        "Tính kế thừa của ý thức xã hội"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 249,
+      "text": "Lực lượng quyết định sự phát triển của lịch sử là:",
+      "options": [
+        "Nhân dân lao động",
+        "Quần chúng nhân dân",
+        "Vĩ nhân, lãnh tụ",
+        "Các nhà khoa học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 250,
+      "text": "Cơ sở hạ tầng của xã hội là?",
+      "options": [
+        "Đường xá, cầu tàu, bến cảng, bưu điện…",
+        "Tổng hợp các quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội",
+        "Toàn bộ cơ sở vật chất - kỹ thuật của xã hội",
+        "Đời sống vật chất"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 251,
+      "text": "Kiến trúc thượng tầng của xã hội bao gồm?",
+      "options": [
+        "Toàn bộ các quan hệ xã hội",
+        "Toàn bộ các tư tưởng xã hội và các tổ chức tương ứng",
+        "Toàn bộ những quan điểm chính trị, pháp quyền,… và những thiết chế xã hội tương ứng như nhà nước, đảng phái chính trị, … được hình thành trên cơ sở hạ tầng nhất định.",
+        "Toàn bộ ý thức xã hội"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 252,
+      "text": "Xét đến cùng, nhân tố có ý nghĩa quyết định sự thắng lợi của một trật tự xã hội mới là?",
+      "options": [
+        "Năng suất lao động",
+        "Sức mạnh của luật pháp",
+        "Hiệu quả hoạt động của hệ thống chính trị",
+        "Sự điều hành và quản lý xã hội của Nhà nước"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 253,
+      "text": "Trong 3 đặc trưng của giai cấp thì đặc trưng nào giữ vai trò chi phối các đặc trưng khác?",
+      "options": [
+        "Tập đoàn này có thể chiếm đoạt lao động của tập đoàn khác",
+        "Khác nhau về quan hệ sở hữu tư liệu sản xuất xã hội",
+        "Khác nhau về vai trò trong tổ chức lao động xã hội",
+        "Khác nhau về địa vị trong hệ thống tổ chức xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 254,
+      "text": "Nguyên nhân trực tiếp của sự ra đời giai cấp trong xã hội?",
+      "options": [
+        "Do sự phát triển lực lượng sản xuất làm xuất hiện “của dư” tương đối",
+        "Do sự chênh lệch về khả năng giữa các tập đoàn người",
+        "Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất",
+        "Do sự phân hoá giữa giàu và nghèo trong xã hội"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 255,
+      "text": "Đấu tranh giai cấp, xét đến cùng là nhằm?",
+      "options": [
+        "Phát triển sản xuất",
+        "Giải quyết mâu thuẫn giai cấp",
+        "Lật đổ sự áp bức của giai cấp thống trị bóc lột",
+        "Giành lấy chính quyền Nhà nước"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 256,
+      "text": "Mâu thuẫn đối kháng giữa các giai cấp là do?",
+      "options": [
+        "Sự khác nhau về tư tưởng, lối sống",
+        "Sự đối lập về lợi ích cơ bản - lợi ích kinh tế",
+        "Sự khác nhau giữa giàu và nghèo",
+        "Sự khác nhau về mức thu nhập"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 257,
+      "text": "Vai trò của đấu tranh giai cấp trong lịch sử nhân loại?",
+      "options": [
+        "Là động lực cơ bản của sự phát triển xã hội",
+        "Là một động lực quan trọng của sự phát triển xã hội trong các xã hội có giai cấp",
+        "Thay thế các hình thái kinh tế – xã hội từ thấp đến cao",
+        "Lật đổ ách thống trị của giai cấp thống trị"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 258,
+      "text": "Cuộc đấu tranh giai cấp của giai cấp vô sản là?",
+      "options": [
+        "Nhằm mục đích cuối cùng thiết lập quyền thống trị của giai cấp vô sản",
+        "Cuộc đấu tranh giai cấp gay go, quyết liệt nhất",
+        "Là một tất yếu khách quan do nguyên nhân kinh tế",
+        "Là do sự phát triển của xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 259,
+      "text": "Đáp án nào sau đây nêu đúng nhất về bản chất của Nhà nước?",
+      "options": [
+        "Cơ quan phúc lợi chung của toàn xã hội",
+        "Công cụ thống trị áp bức của giai cấp thống trị đối với toàn xã hội, cơ quan trọng tài phân xử, hoà giải các xung đột xã hội.",
+        "Là cơ quan quyền lực của giai cấp",
+        "Là bộ máy quản lý xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 260,
+      "text": "Đặc trưng chủ yếu của cách mạng xã hội là gì?",
+      "options": [
+        "Sự thay đổi về hệ tư tưởng nói riêng và toàn bộ đời sống tinh thần xã hội nói chung",
+        "Sự thay đổi về toàn bộ đời sống tinh thần của xã hội nói chung",
+        "Sự thay đổi chính quyền nhà nước từ tay giai cấp thống trị phản động sang tay giai cấp cách mạng",
+        "Sự thay đổi đời sống vật chất và đời sống tinh thần của xã hội nói chung"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 261,
+      "text": "Vai trò của cách mạng xã hội đối với tiến hóa xã hội?",
+      "options": [
+        "Cách mạng xã hội mở đường cho quá trình tiến hoá xã hội lên giai đoạn cao hơn",
+        "Cách mạng xã hội làm gián đoạn quá trình tiến hoá xã hội",
+        "Cách mạng xã hội không có quan hệ với tiến hoá xã hội",
+        "Cách mạng xã hội phủ định tiến hoá xã hội"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 262,
+      "text": "Vai trò của cải cách xã hội đối với cách mạng xã hội?",
+      "options": [
+        "Cải cách xã hội không có quan hệ với cách mạng xã hội",
+        "Cải cách xã hội thúc đẩy quá trình tiến hóa xã hội, từ đó tạo tiền đề cho cách mạng xã hội",
+        "Cải cách xã hội của lực lượng xã hội tiến bộ và trong hoàn cảnh nhất định trở thành bộ phận hợp thành của cách mạng xã hội",
+        "Cải cách xã hội không có ảnh hưởng gì tới cách mạng xã hội"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 263,
+      "text": "Quan điểm của chủ nghĩa cải lương đối với cách mạng xã hội là?",
+      "options": [
+        "Chủ trương cải cách riêng lẻ trong khuôn khổ chủ nghĩa tư bản",
+        "Chủ trương thay đổi chủ nghĩa tư bản bằng phương pháp hoà bình",
+        "Từ bỏ đấu tranh giai cấp và cách mạng xã hội",
+        "Tiến hành hoạt động đấu tranh kinh tế"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 264,
+      "text": "Cuộc cách mạng Tháng Tám 1945 ở nước ta do Đảng Cộng sản Đông Dương lãnh đạo:",
+      "options": [
+        "Là cuộc cách mạng tư sản",
+        "Là cuộc cách mạng dân tộc dân chủ nhân dân",
+        "Không phải là cuộc cách mạng",
+        "Là cuộc cải cách xã hội"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 265,
+      "text": "Yếu tố giữ vai trò quan trọng nhất của nhân tố chủ quan trong cách mạng vô sản là?",
+      "options": [
+        "Đảng của giai cấp công nhân có đường lối cách mạng đúng đắn",
+        "Tính tích cực chính trị của quần chúng",
+        "Lực lượng tham gia cách mạng",
+        "Khối đoàn kết công - nông - trí thức"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 266,
+      "text": "Điều kiện không thể thiếu để cuộc cách mạng xã hội đạt tới thành công theo quan điểm của chủ nghĩa Mác-Lênin là điều kiện nào?",
+      "options": [
+        "Bạo lực cách mạng",
+        "Sự giúp đỡ quốc tế",
+        "Giai cấp thống trị phản động tự nó không duy trì được địa vị thống trị",
+        "Sự khủng hoảng của chế độ xã hội cũ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 267,
+      "text": "Theo Ăngghen, vai trò quyết định của lao động đối với quá trình biến vượn thành người là?",
+      "options": [
+        "Lao động làm cho bàn tay con người hoàn thiện hơn",
+        "Lao động làm cho não người phát triển hơn",
+        "Lao động là nguồn gốc hình thành ngôn ngữ",
+        "Tất cả các ý trên"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 268,
+      "text": "Kết luận của Ăngghen về vai trò quyết định của lao động trong việc hình thành con người và là điều kiện cho sự tồn tại và phát triển của xã hội là nhờ?",
+      "options": [
+        "Áp dụng quan điểm của Đac-uyn trong tác phẩm “Nguồn gốc loài người” của ông",
+        "Áp dụng quan điểm duy vật lịch sử vào nghiên cứu vấn đề nguồn gốc loài người",
+        "Áp dụng quan điểm của các nhà kinh tế chính trị học Anh “lao động là nguồn gốc của mọi của cải”",
+        "Suy luận chủ quan của Ăngghen"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 269,
+      "text": "Điền thêm từ để có câu trả lời đúng theo quan niệm duy vật lịch sử và xác định đó là nhận định của ai? “Trong tính hiện thực của nó, bản chất con người là…",
+      "options": [
+        "Tổng hoà các quan hệ kinh tế/ V.I. Lênin",
+        "Toàn bộ các quan hệ xã hội/ Ph. Ăngghen.",
+        "Tổng hoà những quan hệ xã hội/ C. Mác.",
+        "Tổng hoà các quan hệ tự nhiên và xã hội/ C. Mác"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 270,
+      "text": "Chọn câu trả lời đúng theo quan điểm duy vật lịch sử: Lực lượng cơ bản nhất trong quần chúng nhân dân là:",
+      "options": [
+        "Giai cấp thống trị xã hội.",
+        "Tầng lớp trí thức.",
+        "Người lao động.",
+        "Công nhân và nông dân."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 271,
+      "text": "Chọn câu trả lời đúng nhất theo vận dụng phương pháp luận duy vật lịch sử: Tại sao trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta, tất yếu phải xây dựng một nền kinh tế nhiều thành phần dựa trên cơ sở nhiều loại hình sở hữu khác nhau?",
+      "options": [
+        "Vì các thành phần đều cần cho sự phát triển kinh tế.",
+        "Vì không thể ngay lập tức xoá bỏ được các thành phần kinh tế ngoài công hữu.",
+        "Vì kinh nghiệm các nước trên thế giới cho thấy sự tồn tại của nền kinh tế nhiều thành phần là tất yếu.",
+        "Vì thực tế phát triển lực lượng sản xuất ở nước ta còn đang ở nhiều trình độ khác nhau"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 272,
+      "text": "Chọn câu trả lời đúng theo quan điểm duy vật lịch sử: Nguồn gốc sản sinh ra giai cấp là do:",
+      "options": [
+        "Bạo lực.",
+        "Bản chất tư hữu con người.",
+        "Cả a và b",
+        "Sự phát triển của sản xuất đến một trình độ nhất định, dẫn tới sự ra đời tất yếu của chế độ tư hữu về tư liệu sản xuất"
+      ],
+      "answer": 3
+    }
+  ]
+}
