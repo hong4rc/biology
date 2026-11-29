@@ -649,7 +649,7 @@
         "Là khái niệm dùng để chỉ ra sự biến đổi không ngừng trong thế giới",
         "Cả a và c"
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "id": 60,
@@ -671,7 +671,7 @@
         "Là bản chất của biện chứng khách quan",
         "Cả a và b"
       ],
-      "answer": 3
+      "answer": 1
     },
     {
       "id": 62,
@@ -682,7 +682,7 @@
         "Là biện chứng của bản thân thế giới khách quan khi con người chưa nhận thức được.",
         "Là những yếu tố biện chứng con người đạt được trong quá trình tìm hiểu thế giới nhưng chưa có hệ thống."
       ],
-      "answer": 3
+      "answer": 2
     },
     {
       "id": 63,
@@ -770,7 +770,7 @@
         "Là mối liên hệ khách quan tồn tại bên ngoài ý thức của con người.",
         "Cả b và c."
       ],
-      "answer": 3
+      "answer": 1
     },
     {
       "id": 71,
@@ -825,7 +825,7 @@
         "Các mối liên hệ có vai trò khác nhau tùy theo các điều kiện xác định",
         "Các mối liên hệ luôn luôn có vai trò khác nhau"
       ],
-      "answer": 2
+      "answer": 0
     },
     {
       "id": 76,
@@ -836,10 +836,7 @@
         "Quan điểm tòan diện.",
         "Tất cả các đáp án đều đúng."
       ],
-      "answer": [
-        1,
-        2
-      ]
+      "answer": 3
     },
     {
       "id": 77,
@@ -850,7 +847,7 @@
         "Sự thống nhất giữa các mặt đối lập",
         "Mối quan hệ giữa nguyên nhân và kết quả"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "id": 78,
@@ -861,7 +858,7 @@
         "Làm thay đổi cấu trúc của sự vật",
         "Cả a, b, c."
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "id": 79,
@@ -872,7 +869,7 @@
         "Sự biến đổi của lượng tương ứng với chất của sự vật.",
         "Cả a,b,c."
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "id": 80,
@@ -1092,7 +1089,7 @@
         "Sự phủ định có sự tác động của sự vật khác",
         "Phủ định làm cho sự vật vận động thụt lùi, đi xuống"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
       "id": 100,
@@ -1301,7 +1298,7 @@
         "Nhận thức khoa học",
         "Nhận thức lý luận"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
       "id": 119,
@@ -2096,7 +2093,7 @@
         "Xem sự phát triển đi lên bao hàm cả sự thụt lùi tạm thời",
         "Xem sự phát triển là do ý niệm tạo thành"
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "id": 191,
@@ -2316,7 +2313,7 @@
         "Phủ định biện chứng",
         "Phủ định của phủ định"
       ],
-      "answer": 2
+      "answer": 1
     },
     {
       "id": 211,
@@ -2624,7 +2621,7 @@
         "Của cải vật chất",
         "Phương thức sản xuất"
       ],
-      "answer": 0
+      "answer": 3
     },
     {
       "id": 239,
@@ -2679,7 +2676,7 @@
         "Quan hệ giữa vật chất và tinh thần",
         "Quan hệ giữa tồn tại xã hội với ý thức xã hội"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
       "id": 244,
@@ -2690,7 +2687,7 @@
         "Sự phát triển của các hình thái kinh tế - xã hội ngoài tuân theo các quy luật chung còn bị chi phối bởi điều kiện lịch sử cụ thể của mỗi quốc gia dân tộc",
         "Sự phát triển của các hình thái kinh tế - xã hội tuân theo các quy luật chung"
       ],
-      "answer": 2
+      "answer": 1
     },
     {
       "id": 245,
@@ -2701,10 +2698,7 @@
         "Nhằm thúc đẩy sự phát triển kinh tế",
         "Nhằm phát triển quan hệ sản xuất"
       ],
-      "answer": [
-        0,
-        2
-      ]
+      "answer": 0
     },
     {
       "id": 246,
@@ -2814,7 +2808,7 @@
         "Lật đổ sự áp bức của giai cấp thống trị bóc lột",
         "Giành lấy chính quyền Nhà nước"
       ],
-      "answer": 0
+      "answer": 3
     },
     {
       "id": 256,
@@ -2847,7 +2841,7 @@
         "Là một tất yếu khách quan do nguyên nhân kinh tế",
         "Là do sự phát triển của xã hội"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "id": 259,
@@ -2891,10 +2885,7 @@
         "Cải cách xã hội của lực lượng xã hội tiến bộ và trong hoàn cảnh nhất định trở thành bộ phận hợp thành của cách mạng xã hội",
         "Cải cách xã hội không có ảnh hưởng gì tới cách mạng xã hội"
       ],
-      "answer": [
-        1,
-        2
-      ]
+      "answer": 2
     },
     {
       "id": 263,
@@ -2905,10 +2896,7 @@
         "Từ bỏ đấu tranh giai cấp và cách mạng xã hội",
         "Tiến hành hoạt động đấu tranh kinh tế"
       ],
-      "answer": [
-        0,
-        2
-      ]
+      "answer": 0
     },
     {
       "id": 264,
@@ -2941,7 +2929,7 @@
         "Giai cấp thống trị phản động tự nó không duy trì được địa vị thống trị",
         "Sự khủng hoảng của chế độ xã hội cũ"
       ],
-      "answer": 0
+      "answer": 2
     },
     {
       "id": 267,
