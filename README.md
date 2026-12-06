@@ -81,6 +81,18 @@ test/validate-quizzes.mjs   Schema + wiring validator
    },
    ```
 
+   A subject split into several sets (Đề 1, Đề 2, …) gets **one** card with a `sets` array instead of `url`/`dataUrl`/`storageKey`; the card expands to list the sets:
+
+   ```js
+   {
+     title: 'Ví Dụ', subtitle: '2 đề', icon: 'science', accent: '#10b981', accentLight: '#ecfdf5',
+     sets: [
+       { title: 'Đề 1', url: 'quiz.html?data=vidu-1', dataUrl: 'data/vidu-1.json', storageKey: 'vidu1_quiz_progress' },
+       { title: 'Đề 2', url: 'quiz.html?data=vidu-2', dataUrl: 'data/vidu-2.json', storageKey: 'vidu2_quiz_progress' },
+     ],
+   },
+   ```
+
 3. Validate:
 
    ```bash

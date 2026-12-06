@@ -52,6 +52,23 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .mini-stat.correct{background:var(--success-light);color:var(--success-dark)}
 .mini-stat.wrong{background:var(--error-light);color:var(--error-dark)}
 .mini-stat.unanswered{background:var(--bg);color:var(--text2)}
+
+/* Grouped card: one subject holding several sets (Đề 1, Đề 2, …) */
+.test-group{padding:0;cursor:default}
+.test-group:hover{transform:none}
+.group-head{all:unset;box-sizing:border-box;display:block;width:100%;padding:20px 22px;cursor:pointer}
+.group-head:focus-visible{outline:2px solid var(--accent);outline-offset:-4px;border-radius:var(--radius)}
+.test-group .card-arrow .material-icons-round{transition:transform .2s}
+.test-group.open .card-arrow .material-icons-round{transform:rotate(180deg)}
+.group-sets{display:none;border-top:1px solid var(--border);padding:6px 12px 10px 22px}
+.test-group.open .group-sets{display:block}
+.set-row{display:grid;grid-template-columns:auto 1fr 80px auto;align-items:center;gap:12px;padding:12px 10px;border-radius:10px;text-decoration:none;color:inherit}
+.set-row:hover{background:var(--accent-light)}
+.set-title{font-weight:600;font-size:15px}
+.set-meta{font-size:13px;color:var(--text2)}
+.set-bar{height:5px;background:var(--border);border-radius:4px;overflow:hidden}
+.set-arrow{color:var(--text2);font-size:20px}
+@media (max-width:420px){.set-row{grid-template-columns:auto 1fr auto}.set-bar{display:none}}
 </style>
 </head>
 <body>
@@ -108,54 +125,18 @@ const TESTS = [
     accentLight: '#ede9fe',
   },
   {
-    title: 'Vận Động Học — Đề 1',
-    subtitle: 'Sinh cơ học · 60 câu tổng hợp (đủ 7 chương)',
-    url: 'quiz.html?data=van-dong-hoc-1',
-    dataUrl: 'data/van-dong-hoc-1.json',
-    storageKey: 'vandonghoc1_quiz_progress',
+    title: 'Vận Động Học',
+    subtitle: 'Sinh cơ học · 5 đề × 60 câu (đủ 7 chương)',
     icon: 'directions_run',
     accent: '#f59e0b',
     accentLight: '#fffbeb',
-  },
-  {
-    title: 'Vận Động Học — Đề 2',
-    subtitle: 'Sinh cơ học · 60 câu tổng hợp (đủ 7 chương)',
-    url: 'quiz.html?data=van-dong-hoc-2',
-    dataUrl: 'data/van-dong-hoc-2.json',
-    storageKey: 'vandonghoc2_quiz_progress',
-    icon: 'sports_gymnastics',
-    accent: '#ef4444',
-    accentLight: '#fef2f2',
-  },
-  {
-    title: 'Vận Động Học — Đề 3',
-    subtitle: 'Sinh cơ học · 60 câu tổng hợp (đủ 7 chương)',
-    url: 'quiz.html?data=van-dong-hoc-3',
-    dataUrl: 'data/van-dong-hoc-3.json',
-    storageKey: 'vandonghoc3_quiz_progress',
-    icon: 'fitness_center',
-    accent: '#ec4899',
-    accentLight: '#fdf2f8',
-  },
-  {
-    title: 'Vận Động Học — Đề 4',
-    subtitle: 'Sinh cơ học · 60 câu tổng hợp (đủ 7 chương)',
-    url: 'quiz.html?data=van-dong-hoc-4',
-    dataUrl: 'data/van-dong-hoc-4.json',
-    storageKey: 'vandonghoc4_quiz_progress',
-    icon: 'accessibility_new',
-    accent: '#14b8a6',
-    accentLight: '#f0fdfa',
-  },
-  {
-    title: 'Vận Động Học — Đề 5',
-    subtitle: 'Sinh cơ học · 60 câu tổng hợp (đủ 7 chương)',
-    url: 'quiz.html?data=van-dong-hoc-5',
-    dataUrl: 'data/van-dong-hoc-5.json',
-    storageKey: 'vandonghoc5_quiz_progress',
-    icon: 'self_improvement',
-    accent: '#6366f1',
-    accentLight: '#eef2ff',
+    sets: [
+      { title: 'Đề 1', url: 'quiz.html?data=van-dong-hoc-1', dataUrl: 'data/van-dong-hoc-1.json', storageKey: 'vandonghoc1_quiz_progress' },
+      { title: 'Đề 2', url: 'quiz.html?data=van-dong-hoc-2', dataUrl: 'data/van-dong-hoc-2.json', storageKey: 'vandonghoc2_quiz_progress' },
+      { title: 'Đề 3', url: 'quiz.html?data=van-dong-hoc-3', dataUrl: 'data/van-dong-hoc-3.json', storageKey: 'vandonghoc3_quiz_progress' },
+      { title: 'Đề 4', url: 'quiz.html?data=van-dong-hoc-4', dataUrl: 'data/van-dong-hoc-4.json', storageKey: 'vandonghoc4_quiz_progress' },
+      { title: 'Đề 5', url: 'quiz.html?data=van-dong-hoc-5', dataUrl: 'data/van-dong-hoc-5.json', storageKey: 'vandonghoc5_quiz_progress' },
+    ],
   },
   {
     title: 'Giải Phẫu Chức Năng',
@@ -201,17 +182,28 @@ async function loadProgress(test) {
   return { total, answered };
 }
 
-async function render() {
-  const list = document.getElementById('test-list');
+const pctOf = (answered, total) => total !== '?' && total > 0 ? Math.round((answered / total) * 100) : 0;
 
-  const cards = await Promise.all(TESTS.map(async (t) => {
-    const { total, answered } = await loadProgress(t);
-    const pct = total !== '?' && total > 0 ? Math.round((answered / total) * 100) : 0;
+const progressBar = (total, pct) => total !== '?' && total > 0 ? `
+  <div class="mini-progress">
+    <div class="mini-bar"><div class="mini-fill" style="width:${pct}%"></div></div>
+    <span>${pct}%</span>
+  </div>` : '';
 
-    return { t, total, answered, pct };
-  }));
+// Which groups are expanded survives a trip into a quiz and back.
+const OPEN_KEY = 'index_open_groups';
+const openGroups = new Set(JSON.parse(localStorage.getItem(OPEN_KEY) || '[]'));
 
-  list.innerHTML = cards.map(({ t, total, answered, pct }) => `
+function toggleGroup(btn) {
+  const card = btn.closest('.test-group');
+  const open = card.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+  open ? openGroups.add(card.dataset.group) : openGroups.delete(card.dataset.group);
+  localStorage.setItem(OPEN_KEY, JSON.stringify([...openGroups]));
+}
+
+function singleCard(t, total, answered) {
+  return `
     <a class="test-card" href="${t.url}"
        style="--accent:${t.accent};--accent-light:${t.accentLight}">
       <div class="card-row">
@@ -224,16 +216,63 @@ async function render() {
             <span><span class="material-icons-round">help_outline</span> ${total} câu hỏi</span>
             <span><span class="material-icons-round">check_circle_outline</span> Đã làm: ${answered}</span>
           </div>
-          ${total !== '?' && total > 0 ? `
-          <div class="mini-progress">
-            <div class="mini-bar"><div class="mini-fill" style="width:${pct}%"></div></div>
-            <span>${pct}%</span>
-          </div>` : ''}
+          ${progressBar(total, pctOf(answered, total))}
         </div>
         <div class="card-arrow"><span class="material-icons-round">chevron_right</span></div>
       </div>
-    </a>
-  `).join('');
+    </a>`;
+}
+
+function groupCard(t, sets) {
+  const known = sets.every((s) => s.total !== '?');
+  const total = known ? sets.reduce((n, s) => n + s.total, 0) : '?';
+  const answered = sets.reduce((n, s) => n + s.answered, 0);
+  const open = openGroups.has(t.title);
+  return `
+    <div class="test-card test-group${open ? ' open' : ''}" data-group="${t.title}"
+         style="--accent:${t.accent};--accent-light:${t.accentLight}">
+      <button type="button" class="group-head" aria-expanded="${open}" onclick="toggleGroup(this)">
+        <div class="card-row">
+          <div class="card-icon">
+            <span class="material-icons-round">${t.icon}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title">${t.title}</div>
+            <div class="card-meta">
+              <span><span class="material-icons-round">layers</span> ${sets.length} đề</span>
+              <span><span class="material-icons-round">help_outline</span> ${total} câu hỏi</span>
+              <span><span class="material-icons-round">check_circle_outline</span> Đã làm: ${answered}</span>
+            </div>
+            ${progressBar(total, pctOf(answered, total))}
+          </div>
+          <div class="card-arrow"><span class="material-icons-round">expand_more</span></div>
+        </div>
+      </button>
+      <div class="group-sets">
+        ${sets.map(({ s, total, answered }) => `
+        <a class="set-row" href="${s.url}">
+          <div class="set-title">${s.title}</div>
+          <div class="set-meta">${total} câu · Đã làm: ${answered}</div>
+          <div class="set-bar"><div class="mini-fill" style="width:${pctOf(answered, total)}%"></div></div>
+          <span class="material-icons-round set-arrow">chevron_right</span>
+        </a>`).join('')}
+      </div>
+    </div>`;
+}
+
+async function render() {
+  const list = document.getElementById('test-list');
+
+  const html = await Promise.all(TESTS.map(async (t) => {
+    if (t.sets) {
+      const sets = await Promise.all(t.sets.map(async (s) => ({ s, ...(await loadProgress(s)) })));
+      return groupCard(t, sets);
+    }
+    const { total, answered } = await loadProgress(t);
+    return singleCard(t, total, answered);
+  }));
+
+  list.innerHTML = html.join('');
 }
 
 render();

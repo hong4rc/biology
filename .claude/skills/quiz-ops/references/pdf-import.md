@@ -121,12 +121,15 @@ Then per set `k`: assign `id` 1..M, write `data/<name>-k.json` with its own
 
 ## G. Wire + validate
 
-Append **one `TESTS[]` entry per set** to `index.html`:
+Append **one `TESTS[]` group entry** for the subject to `index.html`, with the
+sets inside it — `sets: [{ title: 'Đề 1', url, dataUrl, storageKey }, …]`. The
+landing page renders it as one expandable card; N top-level cards for one subject
+clutter the list (the user asked for this on 2026-12-06).
 
 - `icon` MUST be a valid **Material Icons Round** name — the page loads that font
   (`family=Material+Icons+Round`), NOT Material Symbols. An invalid name renders
   as raw text.
-- Give each set a distinct `accent` / `accentLight`.
+- The group gets one `accent` / `accentLight`; distinct subjects get distinct ones.
 - The `<name>` in `?data=`, the JSON filename, and `storageKey` must all agree
   (the three-part contract from CLAUDE.md).
 

@@ -75,8 +75,9 @@ Full playbook + concrete commands: `references/pdf-import.md`. The flow:
 6. **Split into N (optional)** — round-robin each chapter across N sets (question
    `i` → set `i mod N`); if every quota is a multiple of N each set is a
    **balanced mock exam** (identical chapter mix), NOT one-per-set.
-7. **Wire + validate** — one `TESTS[]` per set (`icon` = valid **Material Icons
-   Round** name, distinct accents; `?data=`/filename/`storageKey` agree), then
+7. **Wire + validate** — ONE `TESTS[]` group entry with a `sets: [...]` array
+   (never N top-level cards; `icon` = valid **Material Icons Round** name;
+   per set `?data=`/filename/`storageKey` agree), then
    `node test/validate-quizzes.mjs` must PASS.
 
 **Gate for PDF:** answers are grounded in the source by construction, so the docx-style review gate is largely N/A — only flag uncertain **numeric** facts (angles, %, counts) for user spot-review.

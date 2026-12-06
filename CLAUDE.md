@@ -24,7 +24,7 @@ node test/validate-quizzes.mjs
 **Adding a quiz is a three-part contract that spans files** — this is the main thing to understand:
 
 1. `data/<name>.json` — shape: `{ title, storageKey, questions: [{ id, text, options: [...], answer }] }`. `answer` is the **0-based index** into `options` of the correct choice (NOT a letter), or an array of 2+ indices for a multi-answer question (student must select exactly that set; judged by `isCorrect()` in quiz.html). `id` is the real question number shown only in exported results.
-2. `index.html` — append an entry to the `TESTS[]` array (`url: 'quiz.html?data=<name>'`, `dataUrl: 'data/<name>.json'`, matching `storageKey`, plus `icon`/`accent`/`accentLight` for the card).
+2. `index.html` — append an entry to the `TESTS[]` array (`url: 'quiz.html?data=<name>'`, `dataUrl: 'data/<name>.json'`, matching `storageKey`, plus `icon`/`accent`/`accentLight` for the card). A subject split into N sets is ONE entry with a `sets: [{ title, url, dataUrl, storageKey }]` array (rendered as an expandable card), never N top-level cards.
 3. The `<name>` in the URL, the JSON filename, and the card must all agree. `quiz.html` reads `?data=<name>` and fetches `data/<name>.json` generically — it is never edited to add a quiz.
 
 **quiz.html state model** (all persisted to `localStorage` under the set's `storageKey`):
