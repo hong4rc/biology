@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sơ đồ tư duy — Vật Lý Trị Liệu</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--accent:#e11d48;--accent-light:#fff1f2;--surface:#fff;--bg:#f1f5f9;--text:#1e293b;--text2:#64748b;--border:#e2e8f0;--radius:16px;--shadow:0 1px 3px rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.04);
+  --def:#2563eb;--ind:#059669;--ci:#dc2626;--par:#7c3aed;--safe:#d97706}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);padding:16px;line-height:1.5}
+.container{max-width:900px;margin:0 auto}
+.back{display:inline-flex;align-items:center;gap:4px;color:var(--text2);text-decoration:none;font-size:14px;margin-bottom:12px}
+.header{background:linear-gradient(135deg,#9f1239 0%,#e11d48 100%);color:#fff;border-radius:var(--radius);padding:26px 24px;margin-bottom:16px}
+.header h1{font-size:22px;margin-bottom:6px}
+.header p{opacity:.88;font-size:14px}
+.box{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;margin-bottom:16px;font-size:14px}
+.box h2{font-size:15px;margin-bottom:8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.legend span{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:20px;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips a{background:var(--surface);color:var(--accent);border:1.5px solid #fecdd3;border-radius:20px;padding:6px 12px;font-size:13px;font-weight:600;text-decoration:none}
+.toggle{display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none;font-weight:600}
+.toggle input{width:18px;height:18px;accent-color:var(--accent)}
+.group-title{font-size:13px;font-weight:700;color:var(--text2);text-transform:uppercase;letter-spacing:.05em;margin:26px 0 10px 4px}
+.map{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin-bottom:16px}
+.center{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.center b{background:var(--accent);color:#fff;font-size:17px;padding:10px 22px;border-radius:30px}
+.badge{font-size:11.5px;font-weight:700;background:#fef3c7;color:#92400e;border:1px solid #fde68a;padding:3px 9px;border-radius:20px}
+.note{text-align:center;color:var(--text2);font-size:13px;margin-bottom:12px}
+.stem{width:2px;height:14px;background:var(--border);margin:0 auto 10px}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.branch{border:1.5px solid var(--border);border-left:5px solid var(--c);border-radius:12px;padding:10px 12px}
+.branch h3{font-size:13.5px;color:var(--c);display:flex;align-items:center;gap:6px;cursor:pointer}
+.branch h3 .material-icons-round{font-size:18px}
+.branch ul{margin:6px 0 0 18px}
+.branch li{font-size:13.5px;margin:3px 0}
+.src{color:var(--text2);font-size:11.5px;white-space:nowrap}
+.quiz-mode .branch ul{display:none}
+.quiz-mode .branch.open ul{display:block}
+.quiz-mode .branch h3::after{content:'bấm để xem';margin-left:auto;font-size:11px;color:var(--text2);font-weight:500}
+.quiz-mode .branch.open h3::after{content:'ẩn'}
+.foot{color:var(--text2);font-size:12.5px;margin:20px 4px}
+</style>
+</head>
+<body>
+<div class="container">
+  <a class="back" href="index.html"><span class="material-icons-round">arrow_back</span> Về danh sách</a>
+  <div class="header">
+    <h1>Sơ đồ tư duy các phương thức vật lý trị liệu</h1>
+    <p>Đề: viết mindmap gồm định nghĩa, chỉ định, chống chỉ định, các thông số, an toàn điều trị cho 6 nhóm phương thức.</p>
+  </div>
+
+  <div class="box">
+    <h2>Cách vẽ khi thi</h2>
+    Đặt tên phương thức ở giữa, vẽ 5 nhánh theo đúng thứ tự và màu cố định, mỗi nhánh chỉ ghi <b>từ khóa</b>, không viết câu dài.
+    <div class="legend">
+      <span style="background:var(--def)">1. Định nghĩa</span>
+      <span style="background:var(--ind)">2. Chỉ định</span>
+      <span style="background:var(--ci)">3. Chống chỉ định</span>
+      <span style="background:var(--par)">4. Thông số</span>
+      <span style="background:var(--safe)">5. An toàn</span>
+    </div>
+    Mẹo nhớ thứ tự 5 nhánh: <b>Là gì → Dùng khi nào → Cấm khi nào → Cài máy ra sao → Giữ an toàn thế nào</b>.
+    <label class="toggle" style="margin-top:12px"><input type="checkbox" id="quiz-toggle"> Chế độ tự kiểm tra: ẩn nội dung, tự nhớ lại rồi bấm vào nhánh để xem</label>
+  </div>
+
+  <div class="chips" id="chips"></div>
+  <div id="maps"></div>
+
+  <p class="foot">Nội dung lấy từ bài giảng "Các phương thức điều trị bằng vật lý" (ThS. Nguyễn Thị Hoàng Yến), số slide ghi trong ngoặc. Hai phương thức gắn nhãn <b>Ngoài bài giảng</b> (hồng ngoại, dòng Galvanic) không có trong bài giảng này: nội dung soạn theo kiến thức vật lý trị liệu chung, cần đối chiếu với tài liệu của giảng viên trước khi học thuộc.</p>
+</div>
+
+<script>
+const BRANCHES = [
+  ['def', 'Định nghĩa', 'menu_book'],
+  ['ind', 'Chỉ định', 'check_circle'],
+  ['ci', 'Chống chỉ định', 'block'],
+  ['par', 'Thông số', 'tune'],
+  ['safe', 'An toàn điều trị', 'health_and_safety'],
+];
+
+const MAPS = [
+  { group: '1. Nhiệt nông: nhiệt nóng, nhiệt lạnh', items: [
+    { id: 'nhiet-nong', name: 'Nhiệt nóng',
+      def: [
+        'Dùng nhiệt nóng tác động lên lớp mô nông để điều trị',
+        'Toàn thân: bồn nước xoáy, bồn Hubbard (slide 12)',
+        'Cục bộ: túi chườm nóng (túi nhiệt ẩm), paraffin, túi gel (slide 20)',
+        'Tác dụng: giảm đau, giãn mạch, tăng chuyển hóa, tăng đàn hồi mô liên kết (slide 7)',
+      ],
+      ind: [
+        'Tăng tuần hoàn, trao đổi chất; cải thiện dinh dưỡng cục bộ (slide 8)',
+        'Tăng ngưỡng thụ thể đau; an thần, giảm đau (slide 8, 9)',
+        'Giảm ứ mạch; tăng hấp thu dịch tiết (slide 8)',
+        'Tăng linh hoạt mô liên kết (slide 9)',
+        'Tăng thải nước tiểu, tăng dòng chảy bạch huyết, tăng nhịp tim và cung lượng tim, kích thích tạo mồ hôi (slide 9)',
+        'Bồn xoáy: sẹo kết dính, sẹo phỏng, bong gân, viêm gân cơ, đau mỏm cụt, viêm dây thần kinh (slide 16)',
+        'Bồn Hubbard: liệt cứng, viêm khớp mạn, đau thắt lưng, phỏng (slide 19)',
+      ],
+      ci: [
+        'ABCDE HOT: viêm cấp, chảy máu, ung thư, huyết khối tĩnh mạch sâu, phù hoặc nhiễm trùng cấp, giảm cảm giác nhiệt, vết thương hở, viêm tĩnh mạch huyết khối hoặc tuần hoàn kém (slide 40)',
+        'Phình mạch; xơ cứng động mạch nặng, bệnh tuần hoàn ngoại biên, tiểu đường (slide 10)',
+        'Viêm dây thần kinh cấp, viêm thận, xạ trị, bệnh tim mạch, sốt (slide 10)',
+        'Trẻ em, người lớn tuổi, người không phản hồi được; mang thai (slide 11)',
+        'Da phát ban; vùng có đồ vật kim loại (slide 11)',
+      ],
+      par: [
+        'Túi nhiệt ẩm: thùng nước 77°C, lấy ra 40 – 45°C (slide 22)',
+        'Bọc 6 – 8 lớp khăn (khoảng 1 inch), đắp 20 – 30 phút (slide 22)',
+        'Bồn xoáy: toàn thân 35 – 38,5°C, các chi 37 – 40°C (slide 13)',
+        'Bồn Hubbard: 15 – 20 phút (slide 17)',
+      ],
+      safe: [
+        'Thử cảm giác nóng lạnh trước điều trị (suy ra từ chống chỉ định mất cảm giác nóng lạnh, slide 10)',
+        'Chỉnh độ nóng bằng số lớp khăn (slide 22)',
+        'Bỏng nếu lạm dụng; chỉ tác dụng lớp mô nông (slide 24)',
+        'Không điều trị vùng có đồ vật kim loại (slide 11)',
+      ] },
+    { id: 'nhiet-lanh', name: 'Nhiệt lạnh',
+      def: [
+        'Dùng lạnh làm co mạch máu nhỏ: giảm tuần hoàn tại chỗ, giảm chuyển hóa, giảm tiêu thụ oxy, giảm tính thấm thành mạch (slide 27)',
+        'Giảm phù, giảm viêm và đau cấp, giảm trương lực cơ (slide 27)',
+        'Giảm dẫn truyền thần kinh từ 27°C trở xuống (slide 28)',
+        'Lạnh không liên tục: co mạch rồi giãn mạch, tăng tầm vận động khớp (slide 29)',
+      ],
+      ind: [
+        'Đau cấp ngay sau chấn thương: bong gân, trật khớp (slide 30)',
+        'Hạn chế xuất huyết, phù nông, viêm cấp (slide 30)',
+        'Hạ thân nhiệt khi sốt cao (slide 30)',
+        'Đau do tổn thương thần kinh ngoại vi, co cứng cơ (slide 30)',
+        'Viêm khớp, viêm bao hoạt dịch; tai biến mạch máu não, liệt rung (slide 30)',
+        'Giai đoạn cấp: 24 – 48 giờ (slide 43), slide 45 ghi 24 – 72 giờ',
+        'Sau mổ chỉnh hình; đau cơ sau vận động cường độ cao (slide 46)',
+      ],
+      ci: [
+        'Nhiễm trùng, mất cảm giác, nhạy cảm với lạnh (slide 31)',
+        'Bệnh Raynaud, bệnh ban đỏ, viêm khớp dạng thấp, ung thư (slide 31)',
+        'Ngâm nước đá: bệnh mạch máu ngoại biên, tiền sử tê cóng, bệnh tim mạch, tiền sử xuất huyết (slide 36, 38)',
+        'Thận trọng: tuần hoàn ngoại vi kém, dây thần kinh đang tái tạo, vết thương hở, tăng huyết áp hoặc rối loạn điều hòa thân nhiệt (slide 44)',
+        'Bài giảng ghi khác nhau: mất cảm giác là chống chỉ định (slide 31) nhưng là "thận trọng" ở slide 44',
+      ],
+      par: [
+        'Chườm đá: 15 – 20 phút, lặp lại sau 2 giờ nếu cần (slide 32)',
+        'Nhiệt độ qua khăn khoảng 5°C; kết hợp băng ép (RICE) (slide 33)',
+        'Chà xát đá: thoa cục đá đến khi hơi tê, giảm đau co cứng cơ (slide 34)',
+        'Kích thích đá: quét nhanh 3 – 5 giây trên bụng cơ (slide 35)',
+        'Bình xịt lạnh: chấn thương thể thao, giảm đau nhanh (slide 35)',
+        'Bồn nước đá: tối đa 4 phút (slide 37)',
+        'Nóng – lạnh xen kẽ: nóng 40 – 41°C 3 phút, lạnh 10 – 15°C 1 phút, lặp 5 lần (slide 39)',
+      ],
+      safe: [
+        'Dời túi lạnh mỗi 1 – 2 phút, tránh phỏng lạnh (slide 32)',
+        'Kiểm tra cảm giác, màu da, thời gian điều trị (slide 44)',
+        'Bồn nước đá: giải thích phản ứng của cơ thể, dặn không di chuyển trong bồn (slide 37)',
+      ] },
+  ]},
+  { group: '2. Nhiệt nông: sáp paraffin, hồng ngoại', items: [
+    { id: 'sap', name: 'Sáp paraffin',
+      def: [
+        'Parafin: hydrocacbon ankan CnH2n+2 với n > 20; dạng rắn (sáp parafin) dùng điều trị (slide 49)',
+        'Màu trắng, không mùi, không vị, không tan trong nước (slide 49)',
+        'Nhiệt dung cao nên truyền nhiệt lâu (bài giảng gọi là "tương đối nhiệt sâu"); nhiệt ẩm; không gây bỏng nhờ lớp màng đông lại trên da (slide 50)',
+        'Tác dụng: làm mềm da, tăng tuần hoàn, giảm đau, giảm co thắt cơ (slide 51)',
+      ],
+      ind: [
+        'Chủ yếu vùng chi thể (slide 52)',
+        'Viêm thấp khớp, cứng khớp, bong gân mãn tính (slide 52)',
+        'Đau bàn tay, bàn chân; da nứt nẻ (slide 52)',
+        'Viêm màng hoạt dịch gân, viêm túi thanh mạc, giãn gân và đụng dập (slide 52)',
+        'Bệnh Hansen: làm chậm mất cảm giác giai đoạn đầu (slide 51, 53)',
+        'Chuẩn bị tập cử động sau cắt bột; sau phẫu thuật khi vết mổ đã lành (slide 53, ghi dưới mục bệnh Hansen)',
+      ],
+      ci: [
+        'Da nhiễm trùng; vết thương hở, viêm da (slide 54)',
+        'Rối loạn cảm giác; bệnh tuần hoàn ngoại biên (slide 54)',
+        'Người già hoặc suy nhược; không chịu được nhiệt (slide 54)',
+      ],
+      par: [
+        'Điều trị bằng cách nhúng hoặc bó sáp (slide 62)',
+        'Nóng chảy 47 – 65°C; dùng khi nguội khoảng 49°C (slide 50, 58)',
+        'Dầu khoáng : sáp = 1 : 8; thùng đầy ¾ (slide 58)',
+        'Bàn tay: nhúng khoảng 8 lớp, giấy dầu + khăn, 20 – 30 phút (slide 64)',
+        'Bàn chân: múc sáp đổ từ gối xuống 8 lần, 20 – 30 phút (slide 66)',
+        'Vùng không nhúng được: dùng chổi quét sáp (slide 67)',
+      ],
+      safe: [
+        'Không đặt thùng sáp gần lửa (slide 57)',
+        'Tháo nữ trang, kim loại, đồng hồ; rửa sạch, lau khô, quan sát da, thử cảm giác (slide 58, 62)',
+        'Bàn tay giữ yên khi nhúng để không vỡ lớp sáp (slide 64)',
+        'Khử trùng sáp: đun sôi 20 phút mỗi sáng; giấy dầu riêng từng người bệnh (slide 59, 62)',
+        'Khăn lông giặt nước sôi và sát trùng ít nhất 1 lần mỗi tháng (slide 62)',
+      ] },
+    { id: 'hong-ngoai', name: 'Hồng ngoại', outside: true,
+      note: 'Bài giảng không có phần hồng ngoại. Nội dung dưới đây là kiến thức vật lý trị liệu chung; đối chiếu với tài liệu của giảng viên.',
+      def: [
+        'Bức xạ điện từ, bước sóng dài hơn ánh sáng đỏ (từ khoảng 760 nm đến 1 mm; ranh giới dưới tùy tài liệu ghi 700 – 780 nm)',
+        'Đèn hồng ngoại làm nóng da bằng bức xạ, không cần tiếp xúc',
+        'Là nhiệt nông: chỉ làm nóng lớp da và mô dưới da vài milimét',
+      ],
+      ind: [
+        'Giảm đau, giảm co thắt cơ',
+        'Viêm mạn, cứng khớp',
+        'Làm nóng mô trước xoa bóp hoặc tập vận động',
+      ],
+      ci: [
+        'Giống nhiệt nóng nông: mất cảm giác nhiệt, viêm cấp, chảy máu, sốt, u',
+        'Rối loạn tuần hoàn; vùng vừa xạ trị',
+        'Da tổn thương hoặc bệnh da cấp',
+        'Không chiếu vào mắt',
+      ],
+      par: [
+        'Khoảng cách đèn – da thường 40 – 60 cm',
+        'Tia chiếu vuông góc với da (càng xa và càng chéo thì càng yếu)',
+        'Thời gian khoảng 15 – 30 phút',
+        'Cường độ: người bệnh cảm thấy ấm dễ chịu',
+      ],
+      safe: [
+        'Bảo vệ mắt người bệnh',
+        'Thử cảm giác nóng lạnh, kiểm tra da trước và trong khi chiếu',
+        'Không để người bệnh ngủ quên; chỉnh khoảng cách nếu quá nóng',
+        'Đặt đèn chắc chắn, không treo ngay trên người bệnh',
+      ] },
+  ]},
+  { group: '3. Nhiệt sâu: sóng ngắn, siêu âm', items: [
+    { id: 'song-ngan', name: 'Sóng ngắn',
+      def: [
+        'Thấu nhiệt sóng ngắn: truyền năng lượng điện đến mô bằng trường tĩnh điện hoặc trường điện từ (slide 110)',
+        'Phương pháp điện dung: tụ điện, điện cực đệm/đĩa; phương pháp điện trở (cảm ứng): dây cáp, trống (slide 110)',
+        'Hai chế độ: liên tục và xung (slide 119)',
+        'Liên tục: sinh nhiệt lớn hơn, bức xạ lạc chỗ nhiều hơn, hiện ít dùng (slide 120)',
+        'Xung: giảm tần số xung thì giảm công suất trung bình; tần số xung càng cao, nhiệt càng lớn (slide 121)',
+      ],
+      ind: [
+        'Liều độ I: chấn thương cấp, giảm phù (slide 127)',
+        'Độ II: chấn thương bán cấp và viêm (slide 127)',
+        'Độ III: đau, co thắt cơ, viêm mạn (slide 127)',
+        'Độ IV: tăng lưu lượng máu, làm nóng collagen để kéo giãn mô mềm (slide 127)',
+      ],
+      ci: [
+        'Máy trợ tim; kim loại cấy ghép: nẹp, đinh, chỉ thép, vít (slide 132)',
+        'Mang thai; khối u ác tính; vùng bướu, tinh hoàn (slide 132)',
+        'Chảy máu: vùng chậu khi có kinh, loét dạ dày ruột xuất huyết; bệnh mạch máu (slide 132)',
+        'Vùng chiếu tia X trong 6 tháng; trẻ nhỏ, thiểu năng tâm thần, động kinh (slide 133)',
+        'Sốt, nhiễm trùng, vết thương hở, viêm khớp (slide 133)',
+      ],
+      par: [
+        'Cường độ: đủ ấm dễ chịu (slide 125)',
+        'Thời gian: cấp 5 – 10, bán cấp 10 – 15, mạn 15 – 20 phút hoặc hơn (slide 125)',
+        'Liều I – IV theo cảm giác: không cảm giác / ấm nhẹ / ấm vừa / nóng thoải mái; tăng 0 / 1 / 2 / 4°C; xung trung bình — / 12 / 24 / 48 W (slide 127)',
+        'Xung: độ rộng xung, tần số xung, công suất quyết định mức nhiệt (slide 122)',
+        'Điện cực lớn hơn vùng điều trị (slide 112)',
+        'Đồng diện: nóng nông; đối diện: nóng sâu; đồng diện cần D > D1 + D2, gần hơn thì không sinh nhiệt trong mô (slide 113, 115, 116)',
+        'Điện cực càng xa da càng tốt (trong giới hạn công suất máy) (slide 118)',
+      ],
+      safe: [
+        'Phỏng do cường độ cao, ngủ quên, béo phì, da quá mẫn, chạm dây điện trần (slide 129)',
+        'Báo trước cho người bệnh: cảm giác ấm là đủ; quá liều thì đau tăng sau điều trị (slide 129)',
+        'Khăn thấm mồ hôi: trống/tụ điện một lớp mỏng, loại khác dày 1 cm (slide 128)',
+        'Người điều trị cách máy liên tục 1 – 2 m, máy xung 30 – 50 cm (slide 130)',
+        'Người điều trị đang mang thai tránh tiếp xúc (slide 131)',
+      ] },
+    { id: 'sieu-am', name: 'Siêu âm',
+      def: [
+        'Sóng siêu âm điều trị, tần số 1 MHz hoặc 3 MHz (slide 70)',
+        'Hiệu ứng nhiệt và hiệu ứng phi nhiệt/cơ học (slide 78)',
+        'Nhiệt: tăng 1°C tăng chuyển hóa, lành thương; 2 – 3°C giảm đau, giảm co thắt; trên 4°C tăng đàn hồi collagen (slide 79)',
+        'Cơ học: tái tạo mô, khuếch tán ion giảm phù, tái tạo mạch máu, huy động tế bào miễn dịch (slide 81)',
+        'Liên tục 100% chủ yếu nhiệt → mạn tính; ngắt đoạn chủ yếu cơ học → cấp, bán cấp, sẹo (slide 83)',
+        'ERA: phần đầu dò thực sự phát sóng âm (slide 76)',
+      ],
+      ind: [
+        'Viêm, chấn thương cấp, bán cấp, mạn: viêm quanh khớp vai, viêm bao hoạt dịch, viêm gân, bong gân, căng cơ (slide 95, 96)',
+        'Giảm đau; giảm co thắt cơ; giảm kết dính sẹo (slide 96)',
+        'Làm lành vết thương; hỗ trợ liền xương liều thấp (slide 96)',
+      ],
+      ci: [
+        'Khối u ác tính; vùng giả bằng xi măng hoặc nhựa (slide 97)',
+        'Không đặt lên mắt, tai, buồng trứng, tinh hoàn, não, tủy sống, hạch giao cảm (slide 97)',
+        'Máy tạo nhịp; đầu xương đang tăng trưởng; vùng thai nhi (slide 97)',
+        'Vùng thiếu máu, huyết khối, mô tăng sinh, chảy máu, nhiễm trùng lan rộng (slide 97)',
+        'Lưu ý: dùng được trên đinh, vít, nẹp kim loại (slide 98)',
+      ],
+      par: [
+        '3 MHz: mô nông 1 – 2,5 cm; 1 MHz: mô sâu 2,5 – 5 cm (slide 70)',
+        'Cấp: xung 20%; bán cấp: xung 50%; mạn: liên tục 100% (slide 106)',
+        'Cường độ tại tổn thương: cấp 0,1 – 0,3; bán cấp 0,2 – 0,5; mạn 0,3 – 0,8 W/cm² (slide 90)',
+        'Hiệu ứng nhiệt với 1 MHz: 1,5 – 2,0 W/cm² là tốt nhất (slide 88)',
+        'Liều kéo giãn mô (liên tục): 3 MHz 0,5 – 1,0 W/cm², 1 MHz 1,5 – 2,5 W/cm² (slide 102)',
+        'Liền xương: 0,15 W/cm², xung 20%, 15 – 20 phút (slide 104)',
+        'Thời gian 5 – 10 phút; tốc độ 4 cm/giây; vùng không quá 2 lần ERA (slide 91; slide 77 ghi tối đa 4 lần ERA)',
+        'Cấp: 1 – 2 lần/ngày trong 6 – 8 ngày; mạn: cách ngày (slide 92)',
+        'Sau 3 – 4 lần không đỡ thì đánh giá lại; một đợt thường không quá 2 tuần (slide 93)',
+      ],
+      safe: [
+        'Bôi gel dẫn truyền; đầu dò luôn di chuyển; không ấn mạnh (slide 91, 94)',
+        'Người bệnh thấy hơi ấm sau 2 – 3 phút, không tăng khó chịu (slide 88)',
+        'Mang thai: cực kỳ thận trọng vì tăng thân nhiệt mẹ có thể gây dị tật thai (slide 98)',
+        'Kết thúc: kiểm tra vùng điều trị, lau sạch gel (slide 94)',
+      ] },
+  ]},
+  { group: '4. Nhiệt sâu: laser', items: [
+    { id: 'laser', name: 'Laser',
+      note: 'Đề xếp laser vào nhóm nhiệt sâu. Theo bài giảng, chỉ laser công suất cao mới tạo nhiệt; laser cường độ thấp gọi là "laser lạnh" (slide 225, 230).',
+      def: [
+        'LASER: Light Amplification by Stimulated Emission of Radiation (slide 223)',
+        'Ánh sáng đơn sắc, chuẩn trực, kết hợp (slide 224)',
+        'Cường độ thấp: dưới 0,5 W, không phát nhiệt; công suất cao: trên 0,5 W, nóng bề mặt da (slide 225)',
+        'Tác dụng cường độ thấp: giảm viêm, giảm đau, tăng tái tạo mô (slide 231, 232); công suất cao: tăng lành thương (slide 238)',
+      ],
+      ind: [
+        'Thoái hóa khớp gối, hông, cổ chân; viêm khớp dạng thấp (slide 233)',
+        'Rối loạn khớp thái dương hàm; hội chứng chạm vai; viêm bao hoạt dịch (slide 233)',
+        'Thoát vị đĩa đệm cột sống thắt lưng; đau thần kinh tọa; viêm gân; viêm cân gan chân (slide 233)',
+        'Công suất cao thêm: bong gân, viêm bao gân, ngón tay lò xo, loét (slide 239)',
+      ],
+      ci: [
+        'Chiếu vào mắt (slide 234)',
+        'Không chiếu lên vị trí ung thư nguyên phát hoặc di căn đã xác định; ngoại lệ: đang hóa trị (giảm viêm niêm mạc), ung thư giai đoạn cuối (giảm nhẹ) (slide 234)',
+        'Mang thai: không chiếu trực tiếp lên thai (slide 235)',
+        'Động kinh: tránh ánh sáng xung dưới 30 Hz (slide 235)',
+        'Công suất cao: khối u, vùng xuất huyết, máy tạo nhịp, huyết khối (slide 240)',
+      ],
+      par: [
+        'Bước sóng (nm), công suất (mW), mật độ năng lượng (J/cm²), liên tục hoặc xung (slide 228)',
+        'Cường độ thấp: khoảng 632 – 904 nm (slide 231), dưới 0,5 W (slide 225, 230)',
+        'Công suất cao: trên 1064 nm, trên 0,5 W (slide 238)',
+        'Ca mẫu laser công suất cao (đau lưng mạn): L1 – S1, 10 phút, cách da 1 cm, 1.378 mJ/cm², 3 lần/tuần trong 4 tuần (slide 242)',
+      ],
+      safe: [
+        'Đeo kính bảo vệ; dùng kính sai cách còn nguy hiểm hơn không dùng (slide 241)',
+        'Đặt máy ở khu vực kiểm soát, ít người ra vào (slide 241)',
+        'Tránh tia phản xạ từ gương; tránh mắt và thóp hở của trẻ em (slide 241)',
+      ] },
+  ]},
+  { group: '5. Điện xung: TENS, giao thoa', items: [
+    { id: 'tens', name: 'TENS',
+      def: [
+        'Kích thích thần kinh bằng điện qua da (slide 136, 137)',
+        'Cơ chế cổng (Melzack và Wall, 1965): sợi Aβ đóng cổng đau ở sừng sau tủy (slide 138 – 141)',
+        'Ba loại: tần số cao (thông thường), tần số thấp, dạng burst (slide 143)',
+      ],
+      ind: [
+        'Đau cấp: sau mổ, đụng dập, bong gân, chấn thương thể thao nhỏ (slide 162)',
+        'Đau mạn: thắt lưng, cổ, đau thần kinh, sau zona, chi ma, thoái hóa khớp, đau cân cơ (slide 163)',
+      ],
+      ci: [
+        'Máy tạo nhịp hoặc loạn nhịp tim không ổn định (slide 164)',
+        'Vùng xoang động mạch cảnh (slide 164)',
+        'Huyết khối tĩnh mạch hoặc động mạch, viêm tĩnh mạch huyết khối (slide 164)',
+        'Vùng chậu, bụng, thân, thắt lưng khi mang thai (slide 164)',
+        'Thận trọng: nhiễm trùng, da tổn thương, rối loạn tim mạch, khiếm khuyết nhận thức, u (slide 165, 166)',
+      ],
+      par: [
+        'Tần số cao: trên 50 Hz (100 – 150), 50 – 200 µs, mức cảm giác, ít nhất 20 – 30 phút; đau cấp (slide 147, 155)',
+        'Tần số thấp: dưới 10 Hz, 200 – 400 µs, mức vận động, 20 – 45 phút; đau mạn (slide 150, 155; slide 150 ghi 20 – 40 phút, slide 155 ghi dưới 15 Hz)',
+        'Burst: 70 – 100 Hz phát theo chuỗi 1 – 4 Hz, xung trên 150 µs (thường 200 – 400), mức vận động, 20 – 45 phút; đau mạn (slide 153, 155)',
+        'Khoảng chung của máy: 1 – 50 mA, 50 – 500 µs, 1 – 200 Hz (slide 142)',
+        'Điện cực nhỏ: mật độ dòng cao, mạnh và khó chịu hơn; đặt gần nhau tác động nông, xa nhau tác động sâu (slide 157, 158)',
+        'Điện cực cách nhau tối thiểu 2,5 cm (slide 161)',
+      ],
+      safe: [
+        'Không uống caffeine trong 6 giờ trước điều trị (slide 148)',
+        'Tần số thấp không quá 45 phút mỗi lần (slide 151)',
+        'Cố định điện cực, cẩn trọng dị ứng da (slide 156)',
+        'Không chạy máy kích thích điện trong phạm vi 5 m có máy thấu nhiệt (slide 166)',
+      ] },
+    { id: 'giao-thoa', name: 'Dòng giao thoa',
+      def: [
+        'Hai dòng trung tần áp dụng đồng thời, xen kẽ, tạo dòng tần số thấp trong mô (slide 200)',
+        'Dr. Nemec đưa vào điều trị năm 1950 (slide 200)',
+        'Trung tần có trở kháng da thấp nên qua da dễ chịu (slide 201); dễ chịu hơn dòng tần số thấp (slide 218)',
+        'Sóng mang không kích thích cơ, thần kinh, chỉ để xuyên sâu (slide 202)',
+        'Tác dụng: giảm đau, giảm co thắt cơ, kích thích cơ, giảm sưng phù (slide 219)',
+      ],
+      ind: [
+        'Viêm dây thần kinh ngoại biên; chấn thương chỉnh hình; bệnh mạch máu; không kiềm chế nước tiểu (slide 220)',
+        'Kích thích sinh xương khi chậm liền xương (slide 218)',
+      ],
+      ci: [
+        'Trẻ em; người già lẩm cẩm (slide 221)',
+        'Máy tạo nhịp; bệnh tim tiến triển; cao huyết áp nặng, hạ huyết áp (slide 221)',
+        'Vùng cổ (xoang động mạch cảnh); vùng khung sườn (slide 221)',
+        'Bệnh động mạch, huyết tắc tĩnh mạch; chảy máu, máu tụ; mô tân sinh (slide 221)',
+        'Lao, nhiễm trùng, sốt; vùng bụng – thắt lưng – chậu khi mang thai (slide 221)',
+      ],
+      par: [
+        'Sóng mang f1 = 4000 Hz (có 2000, 6000 Hz); f2 thay đổi 4001 – 4150 Hz (slide 203)',
+        'Tần số nhịp = f2 − f1, khoảng 1 – 150 Hz; ví dụ 4100 − 4000 = 100 Hz (slide 204, 208)',
+        'Chế độ 1: chữ nhật, 1 giây (mạn); chế độ 2: hình thang, 5 giây (bán cấp); chế độ 3: tam giác, 6 giây (cấp) (slide 214)',
+        'Thay đổi tần số nhịp thường trong 15 giây (slide 207)',
+        'Kỹ thuật 4 điện cực; giao thoa tĩnh (45°) hoặc động, véc tơ quét 45, 90, 360° (slide 210, 211)',
+        'Cường độ có thể cao hơn khi dùng dòng tần số thấp (slide 217)',
+      ],
+      safe: [
+        'Không đặt điện cực ở vùng cổ (slide 221)',
+        'Hỏi máy tạo nhịp, thai, bệnh tim trước điều trị (slide 221)',
+      ] },
+  ]},
+  { group: '6. Điện xung: NMES, Galvanic', items: [
+    { id: 'nmes', name: 'Kích thích điện thần kinh – cơ (NMES)',
+      def: [
+        'Gửi xung điện đến dây thần kinh vận động làm cơ co lại, bắt chước điện thế hoạt động từ thần kinh trung ương (slide 169)',
+        'Huy động sợi cơ loại II (nhanh, khỏe) trước, khác co cơ sinh lý (slide 171, 181)',
+      ],
+      ind: [
+        'Tái huấn luyện thần kinh – cơ (slide 184)',
+        'Duy trì hoặc tăng sức mạnh cơ; ngăn teo cơ khi bất động (slide 184)',
+        'Duy trì hoặc tăng tầm vận động; giảm co cứng, co thắt (slide 185)',
+        'Tăng chức năng tim mạch qua các nhóm cơ lớn (slide 185)',
+      ],
+      ci: [
+        'Xoang động mạch cảnh (slide 186)',
+        'Máy tạo nhịp tim (slide 187)',
+        'Vùng nhiễm trùng, da trầy xước, vết thương hở (slide 188; slide ghi "da không có vết trầy xước", hiểu theo slide 189 là da có trầy xước)',
+        'Không hiểu hướng dẫn; mang thai; bệnh mạch máu ngoại vi (slide 188)',
+      ],
+      par: [
+        'Tần số 20 – 50 Hz (slide 173)',
+        'Thời gian xung: cơ nhỏ 150 – 200 µs, cơ lớn 200 – 300 µs (slide 173)',
+        'Thời gian tăng tốc ít nhất 2 giây (slide 173)',
+        'Tắt gấp 3 lần bật; 20 – 30 phút; 3 lần/tuần (slide 174)',
+        'Điện cực theo kích thước cơ: cơ lớn (tứ đầu, tam đầu đùi) cần điện cực lớn (slide 190)',
+        'Đơn cực: cực âm trên điểm vận động, cực dương trên dây thần kinh chi phối hoặc gần cơ; lưỡng cực: cả hai trên bụng cơ, hoặc đầu gần – đầu xa (slide 191)',
+      ],
+      safe: [
+        'Kiểm tra da, lau sạch và khô trước khi đặt điện cực (slide 189)',
+        'Điện cực đặt cách xa khớp, gắn chắc vào da (slide 191)',
+        'Tăng cường độ dần: ngưỡng cảm giác → ngưỡng vận động → co mạnh (slide 192)',
+        'Nghỉ dài giữa các cơn co vì mỏi nhanh (slide 181); tháo điện cực và kiểm tra da (slide 193)',
+      ] },
+    { id: 'galvanic', name: 'Dòng Galvanic', outside: true,
+      note: 'Bài giảng chỉ nhắc tên "dòng Galvanic và dòng Faradic" (slide 136). Nội dung dưới đây là kiến thức vật lý trị liệu chung; đối chiếu với tài liệu của giảng viên.',
+      def: [
+        'Dòng điện một chiều đều: chiều và cường độ không đổi theo thời gian (dòng liên tục, không phải xung, dù đề xếp vào nhóm điện xung)',
+        'Gây điện phân dưới điện cực: cực dương tạo acid, cực âm tạo kiềm',
+        'Cực dương làm giảm kích thích thần kinh (giảm đau); cực âm làm tăng kích thích, giãn mạch',
+        'Dùng để đưa thuốc qua da (điện di ion): thuốc đặt dưới điện cực cùng dấu với ion thuốc',
+      ],
+      ind: [
+        'Giảm đau: đau dây thần kinh, đau cơ',
+        'Điện di thuốc qua da',
+        'Tăng tuần hoàn tại chỗ',
+        'Dạng ngắt quãng: kích thích cơ mất chi phối thần kinh',
+      ],
+      ci: [
+        'Da tổn thương, vết thương hở, bệnh da',
+        'Mất hoặc giảm cảm giác vùng điều trị',
+        'Kim loại trong vùng điều trị; máy tạo nhịp',
+        'Dị ứng thuốc dùng để điện di; u ác tính; sốt',
+        'Huyết khối; vùng bụng – chậu khi mang thai',
+      ],
+      par: [
+        'Mật độ dòng khoảng 0,05 – 0,1 mA/cm² diện tích điện cực (theo giáo trình trong nước; tài liệu nước ngoài cho phép cao hơn)',
+        'Thời gian: điện di thường 10 – 20 phút; nhiều giáo trình ghi galvanic đơn thuần 15 – 30 phút',
+        'Điện cực có đệm thấm nước dày, rộng hơn điện cực',
+      ],
+      safe: [
+        'Nguy cơ bỏng hóa học dưới điện cực, nhất là cực âm (kiềm)',
+        'Đệm đủ dày và đủ ướt; không để kim loại chạm da',
+        'Tăng và giảm cường độ từ từ, không ngắt đột ngột',
+        'Kiểm tra da trước và sau; người bệnh báo ngay nếu nóng rát',
+      ] },
+  ]},
+];
+
+function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function leaf(s) {
+  // Show the slide reference smaller so the keywords stand out.
+  return esc(s).replace(/\s*\((slide [^)]+)\)\s*$/, ' <span class="src">($1)</span>');
+}
+
+document.getElementById('chips').innerHTML = MAPS.flatMap((g) => g.items)
+  .map((m) => `<a href="#${m.id}">${m.name.replace(/ \(.*\)$/, '')}</a>`).join('');
+
+document.getElementById('maps').innerHTML = MAPS.map((g) => `
+  <div class="group-title">${g.group}</div>
+  ${g.items.map((m) => `
+  <div class="map" id="${m.id}">
+    <div class="center"><b>${m.name}</b>${m.outside ? '<span class="badge">Ngoài bài giảng</span>' : ''}</div>
+    ${m.note ? `<div class="note">${esc(m.note)}</div>` : ''}
+    <div class="stem"></div>
+    <div class="branches">
+      ${BRANCHES.map(([k, label, icon]) => `
+      <div class="branch" style="--c:var(--${k})">
+        <h3 onclick="this.parentElement.classList.toggle('open')"><span class="material-icons-round">${icon}</span>${label}</h3>
+        <ul>${m[k].map((x) => `<li>${leaf(x)}</li>`).join('')}</ul>
+      </div>`).join('')}
+    </div>
+  </div>`).join('')}
+`).join('');
+
+document.getElementById('quiz-toggle').addEventListener('change', (e) => {
+  document.body.classList.toggle('quiz-mode', e.target.checked);
+  document.querySelectorAll('.branch.open').forEach((b) => b.classList.remove('open'));
+});
+</script>
+</body>
+</html>
