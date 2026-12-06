@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mẹo học — Vật Lý Trị Liệu</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--accent:#e11d48;--accent-light:#fff1f2;--surface:#fff;--bg:#f1f5f9;--text:#1e293b;--text2:#64748b;--border:#e2e8f0;--radius:16px;--shadow:0 1px 3px rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.04)}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);padding:16px;line-height:1.55}
+.container{max-width:760px;margin:0 auto}
+.back{display:inline-flex;align-items:center;gap:4px;color:var(--text2);text-decoration:none;font-size:14px;margin-bottom:12px}
+.header{background:linear-gradient(135deg,#9f1239 0%,#e11d48 100%);color:#fff;border-radius:var(--radius);padding:28px 24px;margin-bottom:20px}
+.header h1{font-size:22px;margin-bottom:6px}
+.header p{opacity:.85;font-size:14px}
+nav.toc{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;margin-bottom:20px;font-size:14px}
+nav.toc a{color:var(--accent);text-decoration:none;display:block;padding:3px 0}
+section{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;margin-bottom:20px}
+h2{font-size:18px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+h2 .material-icons-round{color:var(--accent)}
+h3{font-size:15px;margin:18px 0 8px}
+p,li{font-size:14.5px}
+ul,ol{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.rule{border-left:4px solid var(--accent);background:var(--accent-light);border-radius:0 12px 12px 0;padding:12px 14px;margin:14px 0}
+.rule b.t{display:block;font-size:15px;margin-bottom:4px}
+.why{color:var(--text2);font-size:13.5px}
+.hook{display:inline-block;background:#fef3c7;color:#92400e;font-weight:600;border-radius:8px;padding:1px 8px;font-size:13.5px}
+.table-wrap{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:480px}
+th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.trap{background:#fef2f2;border-radius:10px;padding:10px 12px;margin:8px 0}
+.ex{background:var(--bg);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:14px}
+.src{color:var(--text2);font-size:12.5px;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="container">
+  <a class="back" href="index.html"><span class="material-icons-round">arrow_back</span> Về danh sách</a>
+  <div class="header">
+    <h1>Mẹo học Vật Lý Trị Liệu</h1>
+    <p>Nắm vài quy tắc chung để tự suy ra đáp án, rồi dùng mẹo để nhớ những con số không suy ra được.</p>
+  </div>
+
+  <nav class="toc">
+    <a href="#quy-tac">1. Sáu quy tắc để tự suy luận</a>
+    <a href="#con-so">2. Mẹo nhớ con số theo từng phương thức</a>
+    <a href="#phan-tich">3. Cách tự phân tích một câu trắc nghiệm</a>
+    <a href="#bay">4. Những bẫy hay gặp</a>
+    <a href="#cach-hoc">5. Học với app thế nào cho nhanh</a>
+  </nav>
+
+  <section id="quy-tac">
+    <h2><span class="material-icons-round">psychology</span> 1. Sáu quy tắc để tự suy luận</h2>
+    <p>Phần lớn câu hỏi trả lời được bằng 6 quy tắc dưới đây, không cần thuộc lòng từng slide.</p>
+
+    <div class="rule">
+      <b class="t">Quy tắc 1 — Cấp thì nhẹ, mạn thì mạnh</b>
+      Giai đoạn cấp (sưng, nóng, mới chấn thương): <b>lạnh, ngắt quãng (xung), cường độ thấp, thời gian ngắn</b>. Giai đoạn mạn: <b>nóng, liên tục, mạnh hơn, lâu hơn</b>.
+      <div class="why">Vì sao: mô đang viêm thì thêm nhiệt sẽ tăng phù; mô đã hết viêm thì cần nhiệt để mềm và giãn ra.</div>
+    </div>
+    <div class="table-wrap"><table>
+      <tr><th>Phương thức</th><th>Cấp</th><th>Bán cấp</th><th>Mạn</th></tr>
+      <tr><td>Nhiệt</td><td>Lạnh (24 – 48 giờ đầu)</td><td>—</td><td>Nóng</td></tr>
+      <tr><td>Siêu âm (chu kỳ xung)</td><td>Xung 20%</td><td>Xung 50%</td><td>Liên tục 100%</td></tr>
+      <tr><td>Sóng ngắn (thời gian)</td><td>5 – 10 phút</td><td>10 – 15 phút</td><td>15 – 20 phút</td></tr>
+      <tr><td>Dòng giao thoa (chế độ)</td><td>Chế độ 3: tam giác, 6 giây</td><td>Chế độ 2: hình thang, 5 giây</td><td>Chế độ 1: chữ nhật, 1 giây</td></tr>
+      <tr><td>TENS</td><td>Tần số cao</td><td>—</td><td>Tần số thấp, dạng burst</td></tr>
+    </table></div>
+    <p><span class="hook">Mẹo</span> Sóng ngắn: mỗi giai đoạn cộng thêm 5 phút. Dòng giao thoa: số chế độ <b>ngược</b> với giai đoạn (3 cho cấp, 1 cho mạn).</p>
+
+    <div class="rule">
+      <b class="t">Quy tắc 2 — Tần số càng thấp, càng đi sâu</b>
+      Siêu âm <b>1 MHz</b>: mô sâu 2,5 – 5 cm (cơ sâu, bao khớp, khớp háng, mông). <b>3 MHz</b>: mô nông 1 – 2,5 cm (gân nông, dây chằng, cân gan chân, sẹo nông).
+      <div class="why">Hình dung: tiếng bass (tần số thấp) dội xuyên qua tường, tiếng thanh (tần số cao) bị chặn lại.</div>
+    </div>
+    <p><span class="hook">Mẹo</span> "Ba nông – Một sâu".</p>
+
+    <div class="rule">
+      <b class="t">Quy tắc 3 — Điện cực gần thì nông, xa thì sâu; nhỏ thì mạnh</b>
+      TENS: điện cực đặt gần nhau tạo dòng mật độ cao ở mô nông, đặt xa nhau mới tới mô sâu. Sóng ngắn: đặt <b>đồng diện</b> nóng nhất ở mô nông, đặt <b>đối diện</b> nóng nhất ở mô sâu. Điện cực <b>nhỏ</b> có mật độ dòng cao hơn, nên kích thích mạnh hơn và khó chịu hơn.
+      <div class="why">Vì sao: dòng điện luôn đi đường ngắn nhất giữa hai cực; cùng một dòng dồn vào diện tích nhỏ thì đậm đặc hơn.</div>
+    </div>
+
+    <div class="rule">
+      <b class="t">Quy tắc 4 — Kim loại: sóng ngắn cấm, siêu âm được</b>
+      Sóng ngắn là năng lượng điện từ, làm nóng kim loại (nẹp, đinh, vít) nên <b>chống chỉ định</b>. Siêu âm là sóng cơ học, đã được chứng minh không làm nóng nhanh và không làm lỏng vít, nẹp, nên <b>dùng được</b>.
+    </div>
+
+    <div class="rule">
+      <b class="t">Quy tắc 5 — Cái gì làm nóng thì sợ viêm, cái gì là điện thì sợ tim</b>
+      Mọi phương thức <b>làm nóng</b> đều cấm khi viêm cấp, phù cấp, chảy máu, mất cảm giác nhiệt, u. Bài giảng gom lại thành <span class="hook">ABCDE HOT</span>: viêm cấp, chảy máu, ung thư, huyết khối tĩnh mạch sâu, phù cấp hoặc nhiễm trùng cấp, giảm cảm giác nhiệt, vết thương hở, viêm tĩnh mạch huyết khối.<br>
+      Mọi phương thức <b>dùng dòng điện</b> (TENS, kích thích điện thần kinh – cơ, dòng giao thoa) đều cấm bốn điều mà TENS cấm: <span class="hook">Tim – Cổ – Thai – Máu</span> = máy tạo nhịp, xoang động mạch cảnh, vùng bụng – chậu – thắt lưng khi mang thai, bệnh mạch máu hoặc huyết khối.
+    </div>
+
+    <div class="rule">
+      <b class="t">Quy tắc 6 — Kéo cột sống: đặt tư thế theo chỗ cần mở</b>
+      <ul>
+        <li><b>Cổ gập</b>: mở mặt khớp và lỗ gian đốt, tác động cổ thấp C3 – C7 → dùng cho chèn ép rễ. <b>Cổ trung tính hoặc duỗi</b>: tác động đĩa đệm, cổ cao C1 – C2.</li>
+        <li><b>Thắt lưng</b>: thoát vị đĩa đệm → nằm sấp, lưng ưỡn nhẹ; thoái hóa khớp → nằm ngửa, lưng thẳng.</li>
+        <li><b>Chế độ</b>: mặt khớp → giữ ngắn (10s/10s, 30s/10s); thoát vị → giữ dài (60s/20s) hoặc kéo tĩnh; co thắt cơ, chèn ép rễ trong lỗ liên hợp, buổi đầu tiên → kéo tĩnh.</li>
+        <li><b>Góc kéo thắt lưng</b>: càng xuống thấp góc càng lớn — L1 – L3 là 15 – 30°, L3 – L5 là 30 – 50°.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="con-so">
+    <h2><span class="material-icons-round">pin</span> 2. Mẹo nhớ con số theo từng phương thức</h2>
+
+    <h3>Nhiệt nóng, nhiệt lạnh</h3>
+    <ul>
+      <li>Ngâm nóng – lạnh xen kẽ: <span class="hook">1 – 3 – 5</span> = lạnh 1 phút, nóng 3 phút, lặp 5 lần. Nước nóng 40 – 41°C, nước lạnh 10 – 15°C.</li>
+      <li>Túi nhiệt ẩm: <span class="hook">77 – 6/8 – 20/30</span> = thùng nước 77°C, bọc 6 – 8 lớp khăn, đắp 20 – 30 phút. Lấy ra khỏi thùng còn 40 – 45°C.</li>
+      <li>Chườm đá: 15 – 20 phút, lặp lại sau 2 giờ; nhiệt độ qua khăn khoảng 5°C; dời túi mỗi 1 – 2 phút. Bồn nước đá tối đa <b>4 phút</b>.</li>
+      <li>Lạnh làm chậm dẫn truyền thần kinh từ <b>27°C</b> trở xuống.</li>
+      <li>Bồn nước xoáy: toàn thân 35 – 38,5°C, các chi 37 – 40°C (chi được nóng hơn). Bồn Hubbard 15 – 20 phút.</li>
+    </ul>
+
+    <h3>Sáp parafin — <span class="hook">con số 8</span></h3>
+    <ul>
+      <li>Tỷ lệ dầu khoáng : sáp = <b>1 : 8</b>; nhúng tay <b>8 lớp</b>; chân đổ sáp <b>8 lần</b>.</li>
+      <li>Nóng chảy 47 – 65°C, dùng khi nguội khoảng 49°C; điều trị 20 – 30 phút; khử trùng bằng cách đun sôi 20 phút mỗi sáng.</li>
+      <li>Không gây bỏng vì sáp đông lại ngay trên da, tạo lớp màng cách nhiệt (dù nhiệt dung cao).</li>
+    </ul>
+
+    <h3>Siêu âm — <span class="hook">4 – 2 – 3/4 – 2</span></h3>
+    <ul>
+      <li>Đầu dò di chuyển <b>4</b> cm/giây; vùng điều trị không quá <b>2</b> lần ERA (phần mặt đầu dò thực sự phát sóng); sau <b>3 – 4</b> lần không đỡ thì đánh giá lại; một đợt không quá <b>2</b> tuần.</li>
+      <li>Tăng 1°C: tăng chuyển hóa, lành thương. Tăng 2 – 3°C: giảm đau, giảm co thắt. Tăng trên 4°C: tăng đàn hồi collagen, kéo giãn mô.</li>
+      <li>Gân giàu collagen nóng nhanh gấp 3 – 4 lần cơ.</li>
+      <li>Tỷ lệ xung 1 : 4 = 20%; 1 : 1 = 50%.</li>
+    </ul>
+
+    <h3>Sóng ngắn — <span class="hook">gấp đôi mỗi bậc</span></h3>
+    <div class="table-wrap"><table>
+      <tr><th>Liều</th><th>Cảm giác</th><th>Tăng nhiệt mô</th><th>Cường độ xung trung bình</th><th>Dùng cho</th></tr>
+      <tr><td>Độ I</td><td>Không cảm giác</td><td>Không</td><td>—</td><td>Chấn thương cấp, giảm phù</td></tr>
+      <tr><td>Độ II</td><td>Ấm nhẹ</td><td>1°C</td><td>12 W</td><td>Bán cấp, viêm</td></tr>
+      <tr><td>Độ III</td><td>Ấm vừa</td><td>2°C</td><td>24 W</td><td>Đau, co thắt cơ, viêm mạn</td></tr>
+      <tr><td>Độ IV</td><td>Nóng thoải mái</td><td>4°C</td><td>48 W</td><td>Kéo giãn mô mềm</td></tr>
+    </table></div>
+    <ul>
+      <li>Người điều trị đứng cách máy liên tục 1 – 2 m, máy xung 30 – 50 cm.</li>
+      <li>Vùng vừa chiếu tia X trong vòng 6 tháng: chống chỉ định.</li>
+    </ul>
+
+    <h3>TENS</h3>
+    <div class="table-wrap"><table>
+      <tr><th></th><th>Tần số cao (thông thường)</th><th>Tần số thấp</th><th>Burst</th></tr>
+      <tr><td>Tần số</td><td>Trên 50 Hz (100 – 150)</td><td>Dưới 10 Hz</td><td>70 – 100 Hz phát theo chuỗi 1 – 4 Hz</td></tr>
+      <tr><td>Thời gian xung</td><td>50 – 200 micro giây</td><td>200 – 400 micro giây</td><td>Trên 150 micro giây</td></tr>
+      <tr><td>Cường độ</td><td>Mức cảm giác (không co cơ)</td><td>Mức vận động (co cơ)</td><td>Mức vận động</td></tr>
+      <tr><td>Cơ chế</td><td>Đóng cổng đau</td><td>Giải phóng endorphin</td><td>Giống tần số thấp</td></tr>
+      <tr><td>Dùng cho</td><td>Đau cấp</td><td>Đau mạn</td><td>Đau mạn</td></tr>
+    </table></div>
+    <ul>
+      <li><span class="hook">Cao – cảm giác – cấp; thấp – vận động – mạn</span>.</li>
+      <li>Kiêng caffeine <b>6 giờ</b> trước điều trị. TENS tần số thấp không quá <b>45 phút</b> mỗi lần. Điện cực cách nhau ít nhất <b>2,5 cm</b>.</li>
+      <li>Lý thuyết cổng: Melzack và Wall, <b>1965</b>. Sợi Aβ (sờ, chạm, rung) đóng cổng; sợi Aδ (đau nhói) và sợi C (đau âm ỉ) mở cổng.</li>
+    </ul>
+
+    <h3>Kích thích điện thần kinh – cơ — <span class="hook">con số 3</span></h3>
+    <ul>
+      <li>Thời gian tắt <b>gấp 3</b> thời gian bật; <b>3 lần</b>/tuần.</li>
+      <li>20 – 50 Hz; thời gian xung cơ nhỏ 150 – 200, cơ lớn 200 – 300 micro giây; thời gian tăng tốc ít nhất 2 giây; 20 – 30 phút.</li>
+      <li>Vì sao phải nghỉ lâu: co cơ do điện huy động sợi loại II (nhanh, khỏe, màu trắng) trước, nên mỏi nhanh và giật cục. Co cơ sinh lý huy động sợi loại I (chậm, bền, màu đỏ) trước.</li>
+    </ul>
+
+    <h3>Dòng giao thoa</h3>
+    <ul>
+      <li>Sóng mang <b>4000 Hz</b>. Tần số nhịp = hiệu hai dòng, ví dụ 4100 − 4000 = <b>100 Hz</b>; nằm trong khoảng 1 – 150 Hz.</li>
+      <li>Dòng trung tần qua da dễ chịu vì trở kháng da thấp hơn.</li>
+    </ul>
+
+    <h3>Laser — <span class="hook">nửa watt là ranh giới</span></h3>
+    <ul>
+      <li>Dưới 0,5 W: laser cường độ thấp, "laser lạnh", bước sóng khoảng 632 – 904 nm.</li>
+      <li>Trên 0,5 W: laser công suất cao, nóng trên da, bước sóng trên 1064 nm.</li>
+      <li>Ánh sáng laser: đơn sắc, chuẩn trực, kết hợp. Người động kinh nhạy sáng: tránh ánh sáng xung dưới 30 Hz.</li>
+    </ul>
+
+    <h3>Kéo cột sống — <span class="hook">cổ một phần mười, lưng một phần tư đến một nửa</span></h3>
+    <ul>
+      <li>Cổ: 10% trọng lượng cơ thể; bắt đầu 2,5 kg, tăng 1 – 1,5 kg mỗi ngày.</li>
+      <li>Thắt lưng: tối thiểu ¼ (dưới 20% không hiệu quả), tối đa ½; tăng 2 – 5 kg mỗi buổi nếu đỡ.</li>
+      <li>Thời gian 15 – 30 phút; trên 40 phút không thêm lợi ích; buổi đầu kéo tĩnh 5 – 10 phút.</li>
+      <li>Huyết áp <span class="hook">10 – 10</span>: tăng 10 mmHg hoặc nhịp tim tăng 10 nhịp/phút thì dừng.</li>
+      <li>Kéo ngắt đoạn: lực tối thiểu khoảng 50% lực tối đa hoặc ít hơn, không đưa về 0 kg.</li>
+    </ul>
+
+    <h3>Mốc năm</h3>
+    <p>1930 sóng ngắn liên tục → 1950 Nemec đưa dòng giao thoa vào điều trị → 1965 Melzack và Wall đề xuất lý thuyết cổng.</p>
+  </section>
+
+  <section id="phan-tich">
+    <h2><span class="material-icons-round">fact_check</span> 3. Cách tự phân tích một câu trắc nghiệm</h2>
+    <ol>
+      <li><b>Câu hỏi về phương thức nào, giai đoạn nào?</b> Gạch chân: cấp / mạn, nông / sâu, có kim loại không.</li>
+      <li><b>Áp quy tắc</b> ở mục 1.</li>
+      <li><b>Loại đáp án vi phạm quy tắc</b>, ví dụ "nhiệt nóng cho bong gân cấp", "sóng ngắn trên nẹp vít".</li>
+      <li>Còn hai đáp án thì mới cần đến <b>con số</b> ở mục 2.</li>
+    </ol>
+    <div class="ex"><b>Ví dụ 1.</b> Viêm gân gót cấp nên chọn siêu âm nào? (A) liên tục 100%, 1 MHz; (B) xung 20%, 3 MHz; (C) liên tục, 3 MHz; (D) xung 50%, 1 MHz.<br>
+      → Cấp nên chọn xung 20% (quy tắc 1), loại A, C, D. Gân gót nằm nông nên chọn 3 MHz (quy tắc 2). Đáp án <b>B</b>.</div>
+    <div class="ex"><b>Ví dụ 2.</b> Người bệnh có nẹp vít ở gối, cần làm nóng mô sâu. Chọn sóng ngắn hay siêu âm?<br>
+      → Có kim loại nên cấm sóng ngắn (quy tắc 4). Mô sâu nên chọn siêu âm 1 MHz (quy tắc 2).</div>
+    <div class="ex"><b>Ví dụ 3.</b> TENS để giảm đau ngay sau mổ: tần số và cường độ?<br>
+      → Đau cấp nên dùng tần số cao, trên 50 Hz, ở mức cảm giác, không co cơ (mẹo "cao – cảm giác – cấp").</div>
+  </section>
+
+  <section id="bay">
+    <h2><span class="material-icons-round">warning_amber</span> 4. Những bẫy hay gặp</h2>
+    <div class="trap">Siêu âm <b>dùng được</b> trên vùng có kim loại; sóng ngắn thì <b>không</b>.</div>
+    <div class="trap">Ngâm xen kẽ: <b>lạnh 1 phút, nóng 3 phút</b>, không phải ngược lại.</div>
+    <div class="trap">Kéo cổ dùng <b>10%</b> trọng lượng cơ thể; kéo thắt lưng dùng <b>25 – 50%</b>.</div>
+    <div class="trap">TENS tần số cao ở <b>mức cảm giác</b> (không co cơ); tần số thấp ở <b>mức vận động</b>.</div>
+    <div class="trap">Dòng giao thoa: <b>chế độ 1 cho mạn</b>, chế độ 3 cho cấp.</div>
+    <div class="trap">Lạnh chống chỉ định bệnh <b>Raynaud</b>; nóng chống chỉ định <b>viêm cấp</b>.</div>
+    <div class="trap">Sáp parafin có nhiệt dung <b>cao</b> (giữ nhiệt lâu) nhưng không gây bỏng nhờ lớp màng đông lại.</div>
+    <div class="trap">Không đặt dòng giao thoa ở vùng cổ (xoang cảnh); không đặt siêu âm lên mắt, tinh hoàn, buồng trứng, tủy sống, đầu xương đang tăng trưởng.</div>
+  </section>
+
+  <section id="cach-hoc">
+    <h2><span class="material-icons-round">school</span> 5. Học với app thế nào cho nhanh</h2>
+    <ol>
+      <li>Đọc mục 1 (sáu quy tắc) trước, mất khoảng 10 phút.</li>
+      <li>Làm lần lượt Đề 1 → Đề 5. Mỗi đề có đủ các phần nên đề nào cũng là một lần ôn trọn bài.</li>
+      <li>Sau mỗi đề, bấm <b>Thử lại sai</b>. Với câu sai, tự hỏi: câu này vi phạm quy tắc nào, hay chỉ là quên con số? Câu nào hay quên thì bấm <b>Đánh dấu</b>.</li>
+      <li>Khi đã làm tốt 5 đề, làm <b>Tổng hợp</b> với <b>Trộn</b> và <b>Đảo đáp án</b> bật lên, để chắc là mình nhớ nội dung chứ không nhớ vị trí đáp án.</li>
+      <li>Trước khi thi, đọc lại mục 4 (bẫy) và các <span class="hook">mẹo</span> màu vàng.</li>
+    </ol>
+    <p class="src">Mọi nội dung lấy từ bài giảng "Các phương thức điều trị bằng vật lý" (ThS. Nguyễn Thị Hoàng Yến). Các hình ảnh so sánh (tiếng bass, "con số 8"…) chỉ là mẹo nhớ, không có trong bài giảng.</p>
+  </section>
+</div>
+</body>
+</html>
