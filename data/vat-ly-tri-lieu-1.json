@@ -1,6 +1,7 @@
 {
   "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 1 (15 câu)",
   "storageKey": "vatlytrilieu1_quiz_progress",
+  "guide": "meo-vat-ly-tri-lieu.html",
   "questions": [
     {
       "id": 1,
@@ -11,7 +12,8 @@
         "Giảm đau",
         "Tăng tính đàn hồi của mô liên kết"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Nhiệt nóng gây giãn mạch, tăng chuyển hóa, giảm đau, tăng đàn hồi mô liên kết (slide 7). Co mạch và giảm chuyển hóa là tác dụng của nhiệt LẠNH (slide 27)."
     },
     {
       "id": 2,
@@ -22,7 +24,8 @@
         "Diện tích tác động bề mặt quá nhỏ",
         "Cần máy móc phức tạp, khó sử dụng"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Nhược điểm: nặng gây khó chịu, khó dùng cho vùng mô nhỏ như bàn tay, chi bị bất động. Ưu điểm là dễ dùng và tác động bề mặt lớn; túi chỉ tác dụng ở lớp mô nông (slide 23, 24)."
     },
     {
       "id": 3,
@@ -33,7 +36,8 @@
         "10 phút",
         "20 phút"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Ngâm bồn nước đá tối đa 4 phút (slide 37)."
     },
     {
       "id": 4,
@@ -44,7 +48,8 @@
         "70°C – 85°C",
         "90°C – 100°C"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Sáp parafin nóng chảy ở 47 – 65°C (slide 50); để nguội đến khoảng 49°C là dùng được (slide 58)."
     },
     {
       "id": 5,
@@ -55,7 +60,8 @@
         "2,5 – 5 cm (mô sâu)",
         "1 – 2,5 cm (mô nông)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "3 MHz tác động mô nông 1 – 2,5 cm; 1 MHz tác động mô sâu 2,5 – 5 cm (slide 70). Quy tắc 2: \"Ba nông – Một sâu\"."
     },
     {
       "id": 6,
@@ -66,7 +72,8 @@
         "Hiệu ứng nhiệt – điều trị giai đoạn mãn tính",
         "Hiệu ứng cơ học – điều trị giai đoạn cấp"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Sóng liên tục 100% chủ yếu cho hiệu ứng nhiệt, dùng cho mạn tính; sóng ngắt đoạn chủ yếu cho hiệu ứng cơ học, dùng cho cấp, bán cấp và sẹo (slide 83). Quy tắc 1."
     },
     {
       "id": 7,
@@ -77,7 +84,8 @@
         "Điện cực dán tự dính đặt trên điểm vận động",
         "Tụ điện (air space plates) hoặc điện cực dạng đệm/đĩa"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Điện dung dùng tụ điện (air space plates) hoặc điện cực dạng đệm/đĩa; điện trở dùng dây cáp hoặc trống điện (slide 110)."
     },
     {
       "id": 8,
@@ -88,7 +96,8 @@
         "Không tăng nhiệt – không áp dụng",
         "Tăng 2°C – 24 W"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Mẹo \"gấp đôi mỗi bậc\": độ II 1°C – 12 W, độ III 2°C – 24 W, độ IV 4°C – 48 W (slide 127)."
     },
     {
       "id": 9,
@@ -99,7 +108,8 @@
         "Ronald Melzack và Patrick Wall, năm 1965",
         "Dr. Nemec, năm 1950"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Lý thuyết cổng do Ronald Melzack và Patrick Wall đề xuất năm 1965 (slide 138). Nemec năm 1950 là người đưa dòng giao thoa vào điều trị."
     },
     {
       "id": 10,
@@ -110,7 +120,8 @@
         "Chỉ cần ngưng caffeine 30 phút trước khi điều trị",
         "Nên uống cà phê trước khi điều trị để tăng tác dụng giảm đau"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Caffeine có thể chặn tác dụng giảm đau của TENS, thời gian bán hủy 4 – 6 giờ, nên không uống trong 6 giờ trước điều trị (slide 148)."
     },
     {
       "id": 11,
@@ -121,7 +132,8 @@
         "Không cần thời gian tắt",
         "Thời gian tắt gấp 3 lần thời gian bật"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Thời gian tắt gấp 3 lần thời gian bật (slide 174). Lý do: co cơ do điện huy động sợi loại II trước nên mỏi nhanh, cần nghỉ dài (slide 181)."
     },
     {
       "id": 12,
@@ -132,7 +144,8 @@
         "1930",
         "1965"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Năm 1950, Dr. Nemec đưa sóng giao thoa vào điều trị (slide 200). Mốc năm: 1930 sóng ngắn liên tục, 1950 dòng giao thoa, 1965 lý thuyết cổng."
     },
     {
       "id": 13,
@@ -143,7 +156,8 @@
         "Light Amplification by Stimulated Emission of Radiation",
         "Low Amplitude Stimulation by Electrical Radiation"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "LASER = Light Amplification by Stimulated Emission of Radiation, khuếch đại ánh sáng bằng phát xạ kích thích (slide 223)."
     },
     {
       "id": 14,
@@ -154,7 +168,8 @@
         "Lớn nhất lên đĩa đệm, chủ yếu vùng cổ cao C1 – C2",
         "Chỉ tác động lên cơ thang"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Cổ gập: lực lớn nhất lên mặt khớp và lỗ gian đốt, vùng cổ thấp C3 – C7. Cổ trung tính hoặc duỗi: lực lớn nhất lên đĩa đệm, vùng cổ cao C1 – C2 (slide 249). Quy tắc 6."
     },
     {
       "id": 15,
@@ -165,7 +180,8 @@
         "Trên 75% trọng lượng cơ thể",
         "Khoảng 5% trọng lượng cơ thể"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Trọng lượng kéo thắt lưng tối thiểu khoảng 1/4 trọng lượng cơ thể; dưới 20% không có hiệu quả (slide 258)."
     }
   ]
 }

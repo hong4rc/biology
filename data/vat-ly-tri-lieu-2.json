@@ -1,6 +1,7 @@
 {
   "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 2 (15 câu)",
   "storageKey": "vatlytrilieu2_quiz_progress",
+  "guide": "meo-vat-ly-tri-lieu.html",
   "questions": [
     {
       "id": 1,
@@ -11,7 +12,8 @@
         "30 – 33°C",
         "40 – 45°C"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Bồn nước xoáy: toàn thân 35 – 38,5°C, các chi được nóng hơn, 37 – 40°C (slide 13). Mẹo: chi nóng hơn toàn thân."
     },
     {
       "id": 2,
@@ -22,7 +24,8 @@
         "37°C",
         "32°C"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Lạnh làm chậm dẫn truyền thần kinh; từ 27°C trở xuống sự dẫn truyền bắt đầu kém (slide 28)."
     },
     {
       "id": 3,
@@ -33,7 +36,8 @@
         "Nước nóng 45 – 50°C ngâm 1 phút, nước lạnh 0 – 5°C ngâm 3 phút, lặp lại 3 lần",
         "Nước nóng 37 – 38°C ngâm 5 phút, nước lạnh 20 – 25°C ngâm 5 phút, lặp lại 10 lần"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Mẹo \"1 – 3 – 5\": lạnh 1 phút, nóng 3 phút, lặp 5 lần; nước nóng 40 – 41°C, nước lạnh 10 – 15°C (slide 39). Bẫy hay gặp là đảo ngược thời gian nóng và lạnh."
     },
     {
       "id": 4,
@@ -44,7 +48,8 @@
         "1 : 20",
         "1 : 4"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Tỷ lệ dầu khoáng : sáp trung bình là 1 : 8 (slide 58). Mẹo \"con số 8\": tỷ lệ 1 : 8, nhúng tay 8 lớp, chân đổ sáp 8 lần."
     },
     {
       "id": 5,
@@ -55,7 +60,8 @@
         "Tần số không ảnh hưởng đến độ xuyên sâu",
         "Độ xuyên sâu chỉ phụ thuộc vào thời gian điều trị"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số càng thấp thì độ xuyên sâu càng lớn (slide 70). Quy tắc 2."
     },
     {
       "id": 6,
@@ -66,7 +72,8 @@
         "Xung 80%",
         "Xung 20% (pulsed 20%)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Cấp tính: xung 20%; bán cấp: xung 50%; mạn tính: liên tục 100% (slide 106). Quy tắc 1: cấp thì nhẹ, mạn thì mạnh."
     },
     {
       "id": 7,
@@ -77,7 +84,8 @@
         "Lớp mô nông",
         "Không phát sinh nhiệt trong mô"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Đặt đồng diện thì nhiệt lớn nhất ở mô nông, đặt đối diện thì lớn nhất ở mô sâu (slide 113). Quy tắc 3."
     },
     {
       "id": 8,
@@ -88,7 +96,8 @@
         "10 – 15 phút",
         "15 – 20 phút"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Cấp 5 – 10 phút, bán cấp 10 – 15 phút, mạn 15 – 20 phút (slide 125). Mẹo: mỗi giai đoạn cộng thêm 5 phút."
     },
     {
       "id": 9,
@@ -99,7 +108,8 @@
         "Sợi C",
         "Sợi A-beta (Aβ)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Kích thích không đau hoạt hóa sợi Aβ (sờ, chạm, rung), ức chế tế bào dẫn truyền đau ở sừng sau tủy, đóng cổng đau (slide 140, 141)."
     },
     {
       "id": 10,
@@ -110,7 +120,8 @@
         "45 phút",
         "2 giờ"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "TENS tần số thấp không quá 45 phút mỗi lần, vì co cơ lặp lại kéo dài có thể gây đau cơ khởi phát muộn (slide 151)."
     },
     {
       "id": 11,
@@ -121,7 +132,8 @@
         "1 – 4 Hz",
         "4000 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "NMES dùng 20 – 50 xung mỗi giây (slide 173)."
     },
     {
       "id": 12,
@@ -132,7 +144,8 @@
         "50 Hz",
         "1 MHz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số sóng mang thường là 4000 Hz (cũng có 2000 Hz và 6000 Hz) (slide 203)."
     },
     {
       "id": 13,
@@ -143,7 +156,8 @@
         "Đa sắc, chuẩn trực và kết hợp",
         "Đơn sắc, chuẩn trực và kết hợp"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Ánh sáng laser đơn sắc, chuẩn trực và kết hợp (slide 224)."
     },
     {
       "id": 14,
@@ -154,7 +168,8 @@
         "50%",
         "75%"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Kéo cổ dùng 10% trọng lượng cơ thể (slide 250). Mẹo: cổ một phần mười, lưng một phần tư đến một nửa."
     },
     {
       "id": 15,
@@ -165,7 +180,8 @@
         "50%",
         "25%"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Lực kéo cột sống không vượt quá 50% trọng lượng cơ thể (slide 259)."
     }
   ]
 }

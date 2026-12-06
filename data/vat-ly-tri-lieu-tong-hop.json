@@ -1,6 +1,7 @@
 {
   "title": "Phương Thức Điều Trị Bằng Vật Lý — Tổng hợp (100 câu)",
   "storageKey": "vatlytrilieu_tonghop_quiz_progress",
+  "guide": "meo-vat-ly-tri-lieu.html",
   "questions": [
     {
       "id": 1,
@@ -11,7 +12,8 @@
         "Giảm đau",
         "Tăng tính đàn hồi của mô liên kết"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Nhiệt nóng gây giãn mạch, tăng chuyển hóa, giảm đau, tăng đàn hồi mô liên kết (slide 7). Co mạch và giảm chuyển hóa là tác dụng của nhiệt LẠNH (slide 27)."
     },
     {
       "id": 2,
@@ -22,7 +24,8 @@
         "Viêm khớp mãn tính",
         "Đau vùng thắt lưng"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Phụ nữ mang thai là chống chỉ định của nhiệt nóng (slide 11). Ba đáp án còn lại là chỉ định của bồn Hubbard (slide 19)."
     },
     {
       "id": 3,
@@ -33,7 +36,8 @@
         "30 – 33°C",
         "40 – 45°C"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Bồn nước xoáy: toàn thân 35 – 38,5°C, các chi được nóng hơn, 37 – 40°C (slide 13). Mẹo: chi nóng hơn toàn thân."
     },
     {
       "id": 4,
@@ -44,7 +48,8 @@
         "Sẹo kết dính, sẹo phỏng",
         "Viêm cấp tính có mủ"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Chỉ định bồn nước xoáy: sẹo kết dính, bong gân, viêm gân cơ, sẹo phỏng, đau mỏm cụt, viêm dây thần kinh (slide 16). Viêm cấp có mủ, vết thương hở, sốt là chống chỉ định của nhiệt nóng (slide 10, 11)."
     },
     {
       "id": 5,
@@ -55,7 +60,8 @@
         "15 – 20 phút",
         "30 – 40 phút"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Bồn Hubbard điều trị 15 – 20 phút (slide 17)."
     },
     {
       "id": 6,
@@ -66,7 +72,8 @@
         "60°C (140°F)",
         "100°C (212°F)"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Thùng nước giữ túi ở 77°C (170°F); lấy ra khỏi thùng còn 40 – 45°C (slide 22). Mẹo \"77 – 6/8 – 20/30\": 77°C, 6 – 8 lớp khăn, 20 – 30 phút."
     },
     {
       "id": 7,
@@ -77,7 +84,8 @@
         "3 – 4 lớp",
         "1 – 2 lớp"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Túi nhiệt ẩm bọc 6 – 8 lớp khăn (khoảng 1 inch); thay đổi số lớp khăn để chỉnh độ nóng (slide 22)."
     },
     {
       "id": 8,
@@ -88,7 +96,8 @@
         "Diện tích tác động bề mặt quá nhỏ",
         "Cần máy móc phức tạp, khó sử dụng"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Nhược điểm: nặng gây khó chịu, khó dùng cho vùng mô nhỏ như bàn tay, chi bị bất động. Ưu điểm là dễ dùng và tác động bề mặt lớn; túi chỉ tác dụng ở lớp mô nông (slide 23, 24)."
     },
     {
       "id": 9,
@@ -99,7 +108,8 @@
         "37°C",
         "32°C"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Lạnh làm chậm dẫn truyền thần kinh; từ 27°C trở xuống sự dẫn truyền bắt đầu kém (slide 28)."
     },
     {
       "id": 10,
@@ -110,7 +120,8 @@
         "Phù nề ở nông",
         "Chứng/bệnh Raynaud"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Bệnh Raynaud là chống chỉ định của lạnh (slide 31). Ba đáp án còn lại là chỉ định của lạnh (slide 30). Bẫy: lạnh sợ Raynaud, nóng sợ viêm cấp."
     },
     {
       "id": 11,
@@ -121,7 +132,8 @@
         "45 – 60 phút liên tục",
         "15 – 20 phút, lặp lại sau 2 giờ nếu cần"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Chườm đá 15 – 20 phút, lặp lại sau 2 giờ nếu cần; dời túi mỗi 1 – 2 phút để tránh phỏng lạnh (slide 32)."
     },
     {
       "id": 12,
@@ -132,7 +144,8 @@
         "−5°C (23°F)",
         "15°C (59°F)"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Nhiệt độ qua khăn khoảng 5°C (40°F), kết hợp băng ép theo nguyên tắc RICE (slide 33)."
     },
     {
       "id": 13,
@@ -143,7 +156,8 @@
         "Xịt bình xịt lạnh trong chấn thương thể thao",
         "Ngâm chi thể vào bồn nước đá tối đa 4 phút"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Kích thích đá: quét đá nhanh 3 – 5 giây trên bụng cơ, sau đó là co cơ, để tạo thuận cảm giác vào thần kinh trung ương (slide 35). Các đáp án khác là chà xát đá (slide 34), ngâm bồn nước đá (slide 37) và bình xịt lạnh (slide 35)."
     },
     {
       "id": 14,
@@ -154,7 +168,8 @@
         "Làm mềm mô sẹo kết dính",
         "Chấn thương thể thao, cần giảm đau nhanh"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Bình xịt lạnh dùng trong chấn thương thể thao, giảm đau nhanh (slide 35). Kích thích phản xạ gập là tác dụng của ngâm vào nước đá (slide 36)."
     },
     {
       "id": 15,
@@ -165,7 +180,8 @@
         "10 phút",
         "20 phút"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Ngâm bồn nước đá tối đa 4 phút (slide 37)."
     },
     {
       "id": 16,
@@ -176,7 +192,8 @@
         "Nước nóng 45 – 50°C ngâm 1 phút, nước lạnh 0 – 5°C ngâm 3 phút, lặp lại 3 lần",
         "Nước nóng 37 – 38°C ngâm 5 phút, nước lạnh 20 – 25°C ngâm 5 phút, lặp lại 10 lần"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Mẹo \"1 – 3 – 5\": lạnh 1 phút, nóng 3 phút, lặp 5 lần; nước nóng 40 – 41°C, nước lạnh 10 – 15°C (slide 39). Bẫy hay gặp là đảo ngược thời gian nóng và lạnh."
     },
     {
       "id": 17,
@@ -187,7 +204,8 @@
         "Dehydration – mất nước",
         "DVT – huyết khối tĩnh mạch sâu"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "D là DVT, huyết khối tĩnh mạch sâu (slide 40). Cả nhóm: A viêm cấp, B chảy máu, C ung thư, D huyết khối tĩnh mạch sâu, E phù cấp hoặc nhiễm trùng cấp, H giảm cảm giác nhiệt, O vết thương hở, T viêm tĩnh mạch huyết khối hoặc tuần hoàn kém."
     },
     {
       "id": 18,
@@ -198,7 +216,8 @@
         "24 – 48 giờ đầu",
         "Sau 7 ngày"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Liệu pháp lạnh dùng càng sớm càng tốt trong 24 – 48 giờ đầu sau chấn thương (slide 43). Quy tắc 1: cấp thì dùng lạnh."
     },
     {
       "id": 19,
@@ -209,7 +228,8 @@
         "70°C – 85°C",
         "90°C – 100°C"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Sáp parafin nóng chảy ở 47 – 65°C (slide 50); để nguội đến khoảng 49°C là dùng được (slide 58)."
     },
     {
       "id": 20,
@@ -220,7 +240,8 @@
         "Sáp có nhiệt dung rất thấp nên nguội đi gần như tức thì",
         "Sáp đông lại ngay khi chạm da, tạo lớp màng cách nhiệt giữa sáp nóng và da"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Sáp đông lại ngay khi chạm da, tạo lớp màng cách nhiệt (slide 50). Sáp có nhiệt dung CAO nên giữ nhiệt lâu, vì vậy đáp án \"nhiệt dung rất thấp\" sai."
     },
     {
       "id": 21,
@@ -231,7 +252,8 @@
         "Bệnh xơ cứng rải rác",
         "Bệnh Hansen (bệnh phong)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Với bệnh Hansen (bệnh phong), parafin làm chậm tiến trình mất cảm giác ở giai đoạn đầu (slide 51)."
     },
     {
       "id": 22,
@@ -242,7 +264,8 @@
         "Da nhiễm trùng",
         "Da nứt nẻ"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Da nhiễm trùng là chống chỉ định của sáp (slide 54). Viêm thấp khớp, da nứt nẻ, bong gân mãn tính là chỉ định (slide 52)."
     },
     {
       "id": 23,
@@ -253,7 +276,8 @@
         "1 : 20",
         "1 : 4"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Tỷ lệ dầu khoáng : sáp trung bình là 1 : 8 (slide 58). Mẹo \"con số 8\": tỷ lệ 1 : 8, nhúng tay 8 lớp, chân đổ sáp 8 lần."
     },
     {
       "id": 24,
@@ -264,7 +288,8 @@
         "Đun sôi mỗi tháng một lần",
         "Đun sôi mỗi tuần một lần"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Sáp được khử trùng mỗi ngày bằng cách đun sôi mỗi sáng 20 phút, rồi cần khoảng 3 giờ để nguội (slide 59)."
     },
     {
       "id": 25,
@@ -275,7 +300,8 @@
         "Nhúng khoảng 8 lớp, cuốn giấy dầu và bọc khăn giữ nhiệt, điều trị 20 – 30 phút",
         "Nhúng 2 lớp rồi để hở, điều trị 5 phút"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Nhúng khoảng 8 lớp, cuốn giấy dầu và bọc khăn giữ nhiệt, 20 – 30 phút; bàn tay giữ yên khi nhúng để không vỡ lớp sáp (slide 64)."
     },
     {
       "id": 26,
@@ -286,7 +312,8 @@
         "2,5 – 5 cm (mô sâu)",
         "1 – 2,5 cm (mô nông)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "3 MHz tác động mô nông 1 – 2,5 cm; 1 MHz tác động mô sâu 2,5 – 5 cm (slide 70). Quy tắc 2: \"Ba nông – Một sâu\"."
     },
     {
       "id": 27,
@@ -297,7 +324,8 @@
         "Tần số không ảnh hưởng đến độ xuyên sâu",
         "Độ xuyên sâu chỉ phụ thuộc vào thời gian điều trị"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số càng thấp thì độ xuyên sâu càng lớn (slide 70). Quy tắc 2."
     },
     {
       "id": 28,
@@ -308,7 +336,8 @@
         "Sẹo nông",
         "Cơ sâu, bao khớp, khớp háng, vùng mông"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "1 MHz: cơ sâu, bao khớp, gân sâu, khớp háng, vùng mông. 3 MHz: gân nông, dây chằng, cân gan chân, sẹo nông (slide 70)."
     },
     {
       "id": 29,
@@ -319,7 +348,8 @@
         "Phân bố năng lượng ổn định nhất trên vùng rộng",
         "Chùm tia đồng đều hơn, vùng điều trị rộng"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Đầu phát nhỏ: chùm tia phân kỳ nhiều hơn, năng lượng tập trung trên diện tích nhỏ, hợp vùng nhỏ hoặc khó tiếp cận. Đầu phát lớn: chùm tia đồng đều, vùng điều trị rộng (slide 71)."
     },
     {
       "id": 30,
@@ -330,7 +360,8 @@
         "Toàn bộ bề mặt kim loại của đầu dò",
         "Vùng da được bôi gel dẫn truyền"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "ERA là phần của đầu dò thực sự tạo ra sóng âm; đường kính ERA nhỏ hơn đường kính tinh thể (slide 76)."
     },
     {
       "id": 31,
@@ -341,7 +372,8 @@
         "Trên 4°C",
         "Khoảng 2 – 3°C"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Tăng trên 4°C: tăng đàn hồi collagen, kéo giãn mô, giảm cứng khớp. Tăng 1°C: tăng chuyển hóa, lành thương. Tăng 2 – 3°C: giảm đau, giảm co thắt (slide 79)."
     },
     {
       "id": 32,
@@ -352,7 +384,8 @@
         "Tăng huy động tế bào miễn dịch đến vùng tổn thương",
         "Tái tạo mạch máu và tăng giải phóng histamin"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tăng đàn hồi collagen khi mô nóng trên 4°C là hiệu ứng NHIỆT (slide 79). Hiệu ứng cơ học gồm tái tạo mô, khuếch tán ion, tái tạo mạch máu, giải phóng histamin, huy động tế bào miễn dịch (slide 81)."
     },
     {
       "id": 33,
@@ -363,7 +396,8 @@
         "Hiệu ứng nhiệt – điều trị giai đoạn mãn tính",
         "Hiệu ứng cơ học – điều trị giai đoạn cấp"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Sóng liên tục 100% chủ yếu cho hiệu ứng nhiệt, dùng cho mạn tính; sóng ngắt đoạn chủ yếu cho hiệu ứng cơ học, dùng cho cấp, bán cấp và sẹo (slide 83). Quy tắc 1."
     },
     {
       "id": 34,
@@ -374,7 +408,8 @@
         "25%",
         "33%"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tỷ lệ 1 : 4 = 20%; 1 : 3 = 25%; 1 : 2 = 33% (bảng cùng slide ghi 30%); 1 : 1 = 50% (slide 84)."
     },
     {
       "id": 35,
@@ -385,7 +420,8 @@
         "Nhanh hơn khoảng 3 – 4 lần",
         "Tương đương mô cơ"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Mô giàu collagen như gân tăng nhiệt nhanh hơn cơ khoảng 3 – 4 lần (bảng ghi 3,45 lần, slide 89)."
     },
     {
       "id": 36,
@@ -396,7 +432,8 @@
         "Khoảng 1 cm/giây",
         "Khoảng 10 cm/giây"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Đầu dò di chuyển liên tục khoảng 4 cm/giây, không ấn mạnh (slide 91). Mẹo \"4 – 2 – 3/4 – 2\"."
     },
     {
       "id": 37,
@@ -407,7 +444,8 @@
         "Không quá 2 lần diện tích ERA",
         "Khoảng 10 lần diện tích ERA"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Vùng điều trị nên không quá 2 lần diện tích ERA; nếu lớn hơn thì phải tăng thời gian điều trị (slide 91)."
     },
     {
       "id": 38,
@@ -418,7 +456,8 @@
         "6 tháng",
         "2 tuần"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Một đợt siêu âm thường không nên quá 2 tuần; sau 3 – 4 lần không cải thiện thì đánh giá lại (slide 93)."
     },
     {
       "id": 39,
@@ -429,7 +468,8 @@
         "0,15 W/cm², xung 20%, 20 phút mỗi ngày, kéo dài 2 – 4 tuần",
         "1,0 W/cm², xung 50%, 30 phút mỗi ngày"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Liều rất thấp: 0,15 W/cm², xung 20%, 20 phút mỗi ngày, bắt đầu 1 ngày sau mổ, kéo dài 2 – 4 tuần (slide 96)."
     },
     {
       "id": 40,
@@ -440,7 +480,8 @@
         "Đặt đầu dò lên đầu xương đang tăng trưởng",
         "Vùng có đinh, vít, nẹp kim loại"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Không đặt siêu âm lên đầu xương đang tăng trưởng (slide 97). Vùng có đinh, vít, nẹp kim loại thì siêu âm VẪN dùng được (slide 98), đây là quy tắc 4; siêu âm chỉ bị cấm khi vật cấy ghép bằng xi măng hoặc nhựa (slide 97). Viêm gân và sẹo kết dính là chỉ định (slide 96)."
     },
     {
       "id": 41,
@@ -451,7 +492,8 @@
         "Siêu âm làm lỏng vít và nẹp kim loại",
         "Siêu âm tạo ra bức xạ ion hóa"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Tăng thân nhiệt của mẹ có thể gây bất thường thai nhi: chậm phát triển, thai vô sọ, tật đầu nhỏ, dị tật ống thần kinh (slide 98)."
     },
     {
       "id": 42,
@@ -462,7 +504,8 @@
         "Tỷ lệ 1 : 8, xung 50%",
         "Tỷ lệ 1 : 4, xung 20%"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Thuốc được trộn vào gel theo tỷ lệ 1 : 4, dùng siêu âm xung 20%, cường độ 0,5 – 1,0 W/cm² (slide 105)."
     },
     {
       "id": 43,
@@ -473,7 +516,8 @@
         "Xung 80%",
         "Xung 20% (pulsed 20%)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Cấp tính: xung 20%; bán cấp: xung 50%; mạn tính: liên tục 100% (slide 106). Quy tắc 1: cấp thì nhẹ, mạn thì mạnh."
     },
     {
       "id": 44,
@@ -484,7 +528,8 @@
         "Điện cực dán tự dính đặt trên điểm vận động",
         "Tụ điện (air space plates) hoặc điện cực dạng đệm/đĩa"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Điện dung dùng tụ điện (air space plates) hoặc điện cực dạng đệm/đĩa; điện trở dùng dây cáp hoặc trống điện (slide 110)."
     },
     {
       "id": 45,
@@ -495,7 +540,8 @@
         "Lớp mô nông",
         "Không phát sinh nhiệt trong mô"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Đặt đồng diện thì nhiệt lớn nhất ở mô nông, đặt đối diện thì lớn nhất ở mô sâu (slide 113). Quy tắc 3."
     },
     {
       "id": 46,
@@ -506,7 +552,8 @@
         "D < D1",
         "D = D1 = D2"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Khoảng cách D phải lớn hơn D1 + D2; nếu không, điện trường đi thẳng giữa hai điện cực mà không qua mô (slide 115)."
     },
     {
       "id": 47,
@@ -517,7 +564,8 @@
         "Càng nhỏ càng tốt, áp sát điện cực lên da",
         "Luôn cố định đúng 10 cm"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Khoảng cách giữa điện cực và da càng lớn càng tốt (trong giới hạn công suất máy) để nhiệt vào sâu, hạn chế nóng da; điện cực nào gần da hơn sẽ tạo cảm giác nóng hơn (slide 118)."
     },
     {
       "id": 48,
@@ -528,7 +576,8 @@
         "Sinh nhiệt lớn hơn và gây bức xạ lạc chỗ nhiều hơn",
         "Không ảnh hưởng đến người điều trị"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Sóng ngắn liên tục sinh nhiệt lớn hơn, gây bức xạ lạc chỗ nhiều hơn và hiện ít được dùng (slide 120)."
     },
     {
       "id": 49,
@@ -539,7 +588,8 @@
         "Tần số sóng mang, góc kéo và thời gian",
         "Bước sóng, mật độ năng lượng và khoảng cách đầu dò"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Mức nhiệt của sóng ngắn dạng xung do độ rộng xung, tốc độ (tần số) xung và công suất quyết định (slide 122)."
     },
     {
       "id": 50,
@@ -550,7 +600,8 @@
         "10 – 15 phút",
         "15 – 20 phút"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Cấp 5 – 10 phút, bán cấp 10 – 15 phút, mạn 15 – 20 phút (slide 125). Mẹo: mỗi giai đoạn cộng thêm 5 phút."
     },
     {
       "id": 51,
@@ -561,7 +612,8 @@
         "Không tăng nhiệt – không áp dụng",
         "Tăng 2°C – 24 W"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Mẹo \"gấp đôi mỗi bậc\": độ II 1°C – 12 W, độ III 2°C – 24 W, độ IV 4°C – 48 W (slide 127)."
     },
     {
       "id": 52,
@@ -572,7 +624,8 @@
         "Da người bệnh chạm vào dây điện trần",
         "Người điều trị đứng cách máy 1 – 2 m"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Nguyên nhân phỏng: cường độ quá cao, người bệnh ngủ quên, béo phì, da quá mẫn, da chạm dây điện trần (slide 129). Cảm giác ấm dễ chịu là liều đúng (slide 125)."
     },
     {
       "id": 53,
@@ -583,7 +636,8 @@
         "1 – 2 m",
         "3 – 4 m"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Đứng cách máy sóng ngắn liên tục ít nhất 1 – 2 m, máy dạng xung ít nhất 30 – 50 cm (slide 130)."
     },
     {
       "id": 54,
@@ -594,7 +648,8 @@
         "Có bản nẹp, đinh, vít kim loại cấy ghép tại vùng điều trị",
         "Co rút mô mềm cần kéo giãn"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Kim loại cấy ghép (nẹp, đinh, vít) là chống chỉ định của sóng ngắn (slide 132); quy tắc 4. Ba đáp án còn lại có trong bảng hướng dẫn liều sóng ngắn (slide 127)."
     },
     {
       "id": 55,
@@ -605,7 +660,8 @@
         "24 giờ",
         "10 năm"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Vùng mới chiếu tia X hoặc bức xạ ion hóa trong vòng 6 tháng là chống chỉ định sóng ngắn (slide 133)."
     },
     {
       "id": 56,
@@ -616,7 +672,8 @@
         "Ronald Melzack và Patrick Wall, năm 1965",
         "Dr. Nemec, năm 1950"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Lý thuyết cổng do Ronald Melzack và Patrick Wall đề xuất năm 1965 (slide 138). Nemec năm 1950 là người đưa dòng giao thoa vào điều trị."
     },
     {
       "id": 57,
@@ -627,7 +684,8 @@
         "Myelin dày, dẫn truyền rất nhanh, truyền cảm giác sờ chạm",
         "Không myelin, dẫn truyền chậm, truyền đau âm ỉ kéo dài"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Sợi C: không myelin, dẫn chậm, đau âm ỉ. Sợi Aδ: myelin mỏng, dẫn nhanh, đau nhói. Sợi Aβ: myelin dày, dẫn rất nhanh, sờ chạm (slide 140)."
     },
     {
       "id": 58,
@@ -638,7 +696,8 @@
         "Sợi C",
         "Sợi A-beta (Aβ)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Kích thích không đau hoạt hóa sợi Aβ (sờ, chạm, rung), ức chế tế bào dẫn truyền đau ở sừng sau tủy, đóng cổng đau (slide 140, 141)."
     },
     {
       "id": 59,
@@ -649,7 +708,8 @@
         "4000 Hz",
         "Trên 50 Hz (thường 100 – 150 Hz)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "TENS tần số cao dùng trên 50 Hz, thường 100 – 150 Hz (slide 147). Mẹo \"cao – cảm giác – cấp\"."
     },
     {
       "id": 60,
@@ -660,7 +720,8 @@
         "Chỉ cần ngưng caffeine 30 phút trước khi điều trị",
         "Nên uống cà phê trước khi điều trị để tăng tác dụng giảm đau"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Caffeine có thể chặn tác dụng giảm đau của TENS, thời gian bán hủy 4 – 6 giờ, nên không uống trong 6 giờ trước điều trị (slide 148)."
     },
     {
       "id": 61,
@@ -671,7 +732,8 @@
         "Làm nóng mô sâu",
         "Gây co mạch, giảm phù nề"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "TENS tần số thấp giảm đau bằng cách kích thích giải phóng endorphin và enkephalin (slide 149). TENS tần số cao mới hoạt động theo cơ chế cổng (slide 144)."
     },
     {
       "id": 62,
@@ -682,7 +744,8 @@
         "45 phút",
         "2 giờ"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "TENS tần số thấp không quá 45 phút mỗi lần, vì co cơ lặp lại kéo dài có thể gây đau cơ khởi phát muộn (slide 151)."
     },
     {
       "id": 63,
@@ -693,7 +756,8 @@
         "Dòng một chiều liên tục không có xung",
         "Dùng hai dòng trung tần 4000 Hz giao thoa nhau"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "TENS burst: xung tần số cao khoảng 70 – 100 Hz phát theo chuỗi ở tần số thấp 1 – 4 Hz, thời gian xung trên 150 micro giây (slide 153)."
     },
     {
       "id": 64,
@@ -704,7 +768,8 @@
         "Kích thích yếu hơn nhưng khó chịu hơn",
         "Mật độ dòng điện như nhau, chỉ khác diện tích"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Điện cực nhỏ có mật độ dòng điện cao hơn, nên khó chịu hơn và kích thích mạnh hơn (slide 157). Quy tắc 3."
     },
     {
       "id": 65,
@@ -715,7 +780,8 @@
         "2,5 cm",
         "10 cm"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Các điện cực TENS cách nhau tối thiểu 2,5 cm (slide 161)."
     },
     {
       "id": 66,
@@ -726,7 +792,8 @@
         "Đau sau phẫu thuật",
         "Đặt điện cực trên vùng xoang động mạch cảnh"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Xoang động mạch cảnh là chống chỉ định của TENS, cùng máy tạo nhịp, huyết khối và vùng bụng – chậu khi mang thai (slide 164); mẹo \"Tim – Cổ – Thai – Máu\". Ba đáp án còn lại là chỉ định (slide 162, 163)."
     },
     {
       "id": 67,
@@ -737,7 +804,8 @@
         "20 m",
         "5 m"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Không vận hành thiết bị kích thích điện trong phạm vi 5 m khi phòng có máy thấu nhiệt hoặc nguồn bức xạ điện từ khác (slide 166)."
     },
     {
       "id": 68,
@@ -748,7 +816,8 @@
         "1 – 4 Hz",
         "4000 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "NMES dùng 20 – 50 xung mỗi giây (slide 173)."
     },
     {
       "id": 69,
@@ -759,7 +828,8 @@
         "Không cần thời gian tắt",
         "Thời gian tắt gấp 3 lần thời gian bật"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Thời gian tắt gấp 3 lần thời gian bật (slide 174). Lý do: co cơ do điện huy động sợi loại II trước nên mỏi nhanh, cần nghỉ dài (slide 181)."
     },
     {
       "id": 70,
@@ -770,7 +840,8 @@
         "Trung gian, màu xám",
         "Co nhanh – bền, màu đỏ"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Loại I: co chậm, bền, màu đỏ. Loại IIA: trung gian, màu xám. Loại IIB: nhanh, khỏe, màu trắng (slide 176)."
     },
     {
       "id": 71,
@@ -781,7 +852,8 @@
         "Chỉ huy động sợi cơ loại I nên không gây mỏi",
         "Huy động đồng thời mọi sợi cơ với lực thấp và chống mỏi"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Kích thích điện huy động sợi loại II co nhanh, đường kính lớn trước, nên mỏi nhanh và giật cục; co cơ sinh lý huy động sợi loại I trước, co trơn tru (slide 181)."
     },
     {
       "id": 72,
@@ -792,7 +864,8 @@
         "Vùng mô đang nhiễm trùng",
         "Ngăn ngừa teo cơ ở người bệnh bất động"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Chỉ định NMES: tái huấn luyện thần kinh – cơ, tăng sức mạnh, ngăn teo cơ ở người bất động (slide 184). Máy tạo nhịp, vùng nhiễm trùng, bệnh mạch máu ngoại vi là chống chỉ định (slide 187, 188)."
     },
     {
       "id": 73,
@@ -803,7 +876,8 @@
         "Cả hai điện cực đặt trên khớp gần cơ",
         "Cả hai điện cực đặt trên gân bám tận của cơ"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Đặt đơn cực: cực âm trên điểm vận động của cơ mục tiêu, cực dương trên dây thần kinh chi phối hoặc gần cơ. Đặt lưỡng cực: cả hai điện cực trên bụng cơ, hoặc một ở đầu gần một ở đầu xa (slide 191)."
     },
     {
       "id": 74,
@@ -814,7 +888,8 @@
         "1930",
         "1965"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Năm 1950, Dr. Nemec đưa sóng giao thoa vào điều trị (slide 200). Mốc năm: 1930 sóng ngắn liên tục, 1950 dòng giao thoa, 1965 lý thuyết cổng."
     },
     {
       "id": 75,
@@ -825,7 +900,8 @@
         "Vì dòng điện không đi vào mô sâu",
         "Vì liên quan đến điện trở da (trở kháng) thấp hơn"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Dòng điện tần số trung bình gặp điện trở da (trở kháng) thấp hơn, nên xuyên qua da dễ chịu hơn (slide 201)."
     },
     {
       "id": 76,
@@ -836,7 +912,8 @@
         "50 Hz",
         "1 MHz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số sóng mang thường là 4000 Hz (cũng có 2000 Hz và 6000 Hz) (slide 203)."
     },
     {
       "id": 77,
@@ -847,7 +924,8 @@
         "0,01 – 0,5 Hz",
         "200 – 500 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số nhịp nằm trong khoảng 1 – 150 Hz (slide 204)."
     },
     {
       "id": 78,
@@ -858,7 +936,8 @@
         "8100 Hz",
         "4100 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số nhịp bằng hiệu hai tần số: 4100 − 4000 = 100 Hz (slide 204, 208)."
     },
     {
       "id": 79,
@@ -869,7 +948,8 @@
         "Chế độ 4 – sóng sin, tần số duy trì 10 giây",
         "Chế độ 2 – sóng hình thang, tần số duy trì 5 giây"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Chế độ 3 (tam giác, 6 giây) cho cấp tính; chế độ 2 (hình thang, 5 giây) cho bán cấp; chế độ 1 (chữ nhật, 1 giây) cho mạn tính (slide 214). Mẹo: số chế độ ngược với giai đoạn."
     },
     {
       "id": 80,
@@ -880,7 +960,8 @@
         "Trẻ em",
         "Người có đặt máy tạo nhịp"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Không kiềm chế nước tiểu là chỉ định của dòng giao thoa (slide 220). Trẻ em, máy tạo nhịp, lao – nhiễm trùng – sốt là chống chỉ định (slide 221)."
     },
     {
       "id": 81,
@@ -891,7 +972,8 @@
         "Light Amplification by Stimulated Emission of Radiation",
         "Low Amplitude Stimulation by Electrical Radiation"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "LASER = Light Amplification by Stimulated Emission of Radiation, khuếch đại ánh sáng bằng phát xạ kích thích (slide 223)."
     },
     {
       "id": 82,
@@ -902,7 +984,8 @@
         "Đa sắc, chuẩn trực và kết hợp",
         "Đơn sắc, chuẩn trực và kết hợp"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Ánh sáng laser đơn sắc, chuẩn trực và kết hợp (slide 224)."
     },
     {
       "id": 83,
@@ -913,7 +996,8 @@
         "Laser loại IV ở Hoa Kỳ",
         "Công suất > 0,5 W, tạo nhiệt trên bề mặt da"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Laser cường độ thấp dưới 0,5 W (500 mW), gọi là \"laser lạnh\"; laser công suất cao trên 0,5 W, tạo nhiệt trên da (slide 225). Mẹo: nửa watt là ranh giới."
     },
     {
       "id": 84,
@@ -924,7 +1008,8 @@
         "Trên 1064 nm",
         "4000 – 4150 nm"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Laser cường độ thấp dùng bước sóng khoảng 632 – 904 nm (slide 231); laser công suất cao trên 1064 nm (slide 238)."
     },
     {
       "id": 85,
@@ -935,7 +1020,8 @@
         "100 Hz",
         "4000 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Ánh sáng nhìn thấy dạng xung tần số thấp dưới 30 Hz có thể gây cơn động kinh ở người nhạy cảm ánh sáng (slide 235)."
     },
     {
       "id": 86,
@@ -946,7 +1032,8 @@
         "Dùng kính bảo hộ không đúng cách còn nguy hiểm hơn không dùng, vì tạo cảm giác an toàn sai lầm",
         "Tia laser phản xạ từ bề mặt gương không gây hại"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Dùng kính bảo hộ không đúng cách còn nguy hiểm hơn không dùng, vì tạo cảm giác an toàn sai lầm; tránh tia phản xạ từ gương (slide 241)."
     },
     {
       "id": 87,
@@ -957,7 +1044,8 @@
         "Lớn nhất lên đĩa đệm, chủ yếu vùng cổ cao C1 – C2",
         "Chỉ tác động lên cơ thang"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Cổ gập: lực lớn nhất lên mặt khớp và lỗ gian đốt, vùng cổ thấp C3 – C7. Cổ trung tính hoặc duỗi: lực lớn nhất lên đĩa đệm, vùng cổ cao C1 – C2 (slide 249). Quy tắc 6."
     },
     {
       "id": 88,
@@ -968,7 +1056,8 @@
         "50%",
         "75%"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Kéo cổ dùng 10% trọng lượng cơ thể (slide 250). Mẹo: cổ một phần mười, lưng một phần tư đến một nửa."
     },
     {
       "id": 89,
@@ -979,7 +1068,8 @@
         "Bắt đầu 2,5 kg trong 30 phút, tăng 1 – 1,5 kg mỗi ngày đến khi đạt 1/10 trọng lượng cơ thể",
         "Bắt đầu ngay với 50% trọng lượng cơ thể"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Bắt đầu 2,5 kg trong 30 phút, tăng 1 – 1,5 kg mỗi ngày đến khi bằng 1/10 trọng lượng cơ thể (slide 250)."
     },
     {
       "id": 90,
@@ -990,7 +1080,8 @@
         "Không đáp ứng với kéo cột sống",
         "Thời gian giữ dài (60s/20s) hoặc kéo tĩnh"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Thoát vị đĩa đệm đáp ứng tốt với thời gian giữ dài (60s/20s) hoặc kéo tĩnh; vấn đề mặt khớp mới đáp ứng tốt với thời gian giữ ngắn (slide 252)."
     },
     {
       "id": 91,
@@ -1001,7 +1092,8 @@
         "2 – 5 phút",
         "15 – 30 phút"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Thời gian kéo trung bình 15 – 30 phút; trên 40 phút không có thêm lợi ích (slide 253)."
     },
     {
       "id": 92,
@@ -1012,7 +1104,8 @@
         "Tăng gấp đôi lực kéo để bù cho răng giả",
         "Răng giả là chống chỉ định tuyệt đối của kéo cổ"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Người bệnh nên đặt răng giả đúng vị trí khi kéo cổ để tránh lệch trục ảnh hưởng khớp thái dương hàm (slide 254)."
     },
     {
       "id": 93,
@@ -1023,7 +1116,8 @@
         "Nằm ngửa, lưng thẳng",
         "Ngồi, lưng gập"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Thoát vị đĩa đệm: nằm sấp, lưng ưỡn nhẹ. Thoái hóa khớp, giảm di động: nằm ngửa, lưng thẳng (slide 257)."
     },
     {
       "id": 94,
@@ -1034,7 +1128,8 @@
         "Trên 75% trọng lượng cơ thể",
         "Khoảng 5% trọng lượng cơ thể"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Trọng lượng kéo thắt lưng tối thiểu khoảng 1/4 trọng lượng cơ thể; dưới 20% không có hiệu quả (slide 258)."
     },
     {
       "id": 95,
@@ -1045,7 +1140,8 @@
         "50%",
         "25%"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Lực kéo cột sống không vượt quá 50% trọng lượng cơ thể (slide 259)."
     },
     {
       "id": 96,
@@ -1056,7 +1152,8 @@
         "0 – 10°",
         "15 – 30°"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Vùng L3 – L5: 30 – 50°; vùng ngực dưới và L1 – L3: 15 – 30° (slide 260). Mẹo: càng xuống thấp góc càng lớn."
     },
     {
       "id": 97,
@@ -1067,7 +1164,8 @@
         "Khoảng 50% lực kéo tối đa hoặc ít hơn, không đưa về 0 kg",
         "Khoảng 90% lực kéo tối đa"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Khi kéo ngắt đoạn, lực tối thiểu khoảng 50% lực tối đa hoặc ít hơn, và không đưa về 0 kg (slide 261)."
     },
     {
       "id": 98,
@@ -1078,7 +1176,8 @@
         "Co thắt cơ cạnh sống",
         "Thoát vị đĩa đệm"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Gãy xương không vững, chèn ép tủy là chống chỉ định (slide 265). Thoát vị đĩa đệm, hẹp khoảng gian đốt, co thắt cơ là chỉ định (slide 264)."
     },
     {
       "id": 99,
@@ -1089,7 +1188,8 @@
         "Huyết áp lúc nghỉ dưới 120/80 mmHg",
         "Nhịp tim giảm 2 nhịp/phút sau khi kéo"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Không được điều trị tiếp nếu huyết áp tâm thu và tâm trương tăng 10 mmHg hoặc nhịp tim tăng 10 nhịp/phút (slide 266). Mẹo \"10 – 10\"."
     },
     {
       "id": 100,
@@ -1100,7 +1200,8 @@
         "Mảnh rời chỉ đáp ứng với kéo liên tục cường độ tối đa",
         "Kéo cột sống không thể thay đổi vị trí của mảnh rời"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Kéo cột sống không thể thay đổi vị trí của mảnh rời, nên khó cải thiện triệu chứng (slide 268)."
     }
   ]
 }

@@ -1,6 +1,7 @@
 {
   "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 5 (15 câu)",
   "storageKey": "vatlytrilieu5_quiz_progress",
+  "guide": "meo-vat-ly-tri-lieu.html",
   "questions": [
     {
       "id": 1,
@@ -11,7 +12,8 @@
         "3 – 4 lớp",
         "1 – 2 lớp"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Túi nhiệt ẩm bọc 6 – 8 lớp khăn (khoảng 1 inch); thay đổi số lớp khăn để chỉnh độ nóng (slide 22)."
     },
     {
       "id": 2,
@@ -22,7 +24,8 @@
         "−5°C (23°F)",
         "15°C (59°F)"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Nhiệt độ qua khăn khoảng 5°C (40°F), kết hợp băng ép theo nguyên tắc RICE (slide 33)."
     },
     {
       "id": 3,
@@ -33,7 +36,8 @@
         "Xịt bình xịt lạnh trong chấn thương thể thao",
         "Ngâm chi thể vào bồn nước đá tối đa 4 phút"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Kích thích đá: quét đá nhanh 3 – 5 giây trên bụng cơ, sau đó là co cơ, để tạo thuận cảm giác vào thần kinh trung ương (slide 35). Các đáp án khác là chà xát đá (slide 34), ngâm bồn nước đá (slide 37) và bình xịt lạnh (slide 35)."
     },
     {
       "id": 4,
@@ -44,7 +48,8 @@
         "Bệnh xơ cứng rải rác",
         "Bệnh Hansen (bệnh phong)"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Với bệnh Hansen (bệnh phong), parafin làm chậm tiến trình mất cảm giác ở giai đoạn đầu (slide 51)."
     },
     {
       "id": 5,
@@ -55,7 +60,8 @@
         "Không quá 2 lần diện tích ERA",
         "Khoảng 10 lần diện tích ERA"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Vùng điều trị nên không quá 2 lần diện tích ERA; nếu lớn hơn thì phải tăng thời gian điều trị (slide 91)."
     },
     {
       "id": 6,
@@ -66,7 +72,8 @@
         "Nhanh hơn khoảng 3 – 4 lần",
         "Tương đương mô cơ"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Mô giàu collagen như gân tăng nhiệt nhanh hơn cơ khoảng 3 – 4 lần (bảng ghi 3,45 lần, slide 89)."
     },
     {
       "id": 7,
@@ -77,7 +84,8 @@
         "Sinh nhiệt lớn hơn và gây bức xạ lạc chỗ nhiều hơn",
         "Không ảnh hưởng đến người điều trị"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Sóng ngắn liên tục sinh nhiệt lớn hơn, gây bức xạ lạc chỗ nhiều hơn và hiện ít được dùng (slide 120)."
     },
     {
       "id": 8,
@@ -88,7 +96,8 @@
         "Tần số sóng mang, góc kéo và thời gian",
         "Bước sóng, mật độ năng lượng và khoảng cách đầu dò"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Mức nhiệt của sóng ngắn dạng xung do độ rộng xung, tốc độ (tần số) xung và công suất quyết định (slide 122)."
     },
     {
       "id": 9,
@@ -99,7 +108,8 @@
         "Làm nóng mô sâu",
         "Gây co mạch, giảm phù nề"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "TENS tần số thấp giảm đau bằng cách kích thích giải phóng endorphin và enkephalin (slide 149). TENS tần số cao mới hoạt động theo cơ chế cổng (slide 144)."
     },
     {
       "id": 10,
@@ -110,7 +120,8 @@
         "Đau sau phẫu thuật",
         "Đặt điện cực trên vùng xoang động mạch cảnh"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Xoang động mạch cảnh là chống chỉ định của TENS, cùng máy tạo nhịp, huyết khối và vùng bụng – chậu khi mang thai (slide 164); mẹo \"Tim – Cổ – Thai – Máu\". Ba đáp án còn lại là chỉ định (slide 162, 163)."
     },
     {
       "id": 11,
@@ -121,7 +132,8 @@
         "Trung gian, màu xám",
         "Co nhanh – bền, màu đỏ"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Loại I: co chậm, bền, màu đỏ. Loại IIA: trung gian, màu xám. Loại IIB: nhanh, khỏe, màu trắng (slide 176)."
     },
     {
       "id": 12,
@@ -132,7 +144,8 @@
         "Vì dòng điện không đi vào mô sâu",
         "Vì liên quan đến điện trở da (trở kháng) thấp hơn"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Dòng điện tần số trung bình gặp điện trở da (trở kháng) thấp hơn, nên xuyên qua da dễ chịu hơn (slide 201)."
     },
     {
       "id": 13,
@@ -143,7 +156,8 @@
         "100 Hz",
         "4000 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Ánh sáng nhìn thấy dạng xung tần số thấp dưới 30 Hz có thể gây cơn động kinh ở người nhạy cảm ánh sáng (slide 235)."
     },
     {
       "id": 14,
@@ -154,7 +168,8 @@
         "2 – 5 phút",
         "15 – 30 phút"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Thời gian kéo trung bình 15 – 30 phút; trên 40 phút không có thêm lợi ích (slide 253)."
     },
     {
       "id": 15,
@@ -165,7 +180,8 @@
         "Huyết áp lúc nghỉ dưới 120/80 mmHg",
         "Nhịp tim giảm 2 nhịp/phút sau khi kéo"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Không được điều trị tiếp nếu huyết áp tâm thu và tâm trương tăng 10 mmHg hoặc nhịp tim tăng 10 nhịp/phút (slide 266). Mẹo \"10 – 10\"."
     }
   ]
 }

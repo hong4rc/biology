@@ -1,6 +1,7 @@
 {
   "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 3 (15 câu)",
   "storageKey": "vatlytrilieu3_quiz_progress",
+  "guide": "meo-vat-ly-tri-lieu.html",
   "questions": [
     {
       "id": 1,
@@ -11,7 +12,8 @@
         "15 – 20 phút",
         "30 – 40 phút"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Bồn Hubbard điều trị 15 – 20 phút (slide 17)."
     },
     {
       "id": 2,
@@ -22,7 +24,8 @@
         "Phù nề ở nông",
         "Chứng/bệnh Raynaud"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Bệnh Raynaud là chống chỉ định của lạnh (slide 31). Ba đáp án còn lại là chỉ định của lạnh (slide 30). Bẫy: lạnh sợ Raynaud, nóng sợ viêm cấp."
     },
     {
       "id": 3,
@@ -33,7 +36,8 @@
         "Dehydration – mất nước",
         "DVT – huyết khối tĩnh mạch sâu"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "D là DVT, huyết khối tĩnh mạch sâu (slide 40). Cả nhóm: A viêm cấp, B chảy máu, C ung thư, D huyết khối tĩnh mạch sâu, E phù cấp hoặc nhiễm trùng cấp, H giảm cảm giác nhiệt, O vết thương hở, T viêm tĩnh mạch huyết khối hoặc tuần hoàn kém."
     },
     {
       "id": 4,
@@ -44,7 +48,8 @@
         "Sáp có nhiệt dung rất thấp nên nguội đi gần như tức thì",
         "Sáp đông lại ngay khi chạm da, tạo lớp màng cách nhiệt giữa sáp nóng và da"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Sáp đông lại ngay khi chạm da, tạo lớp màng cách nhiệt (slide 50). Sáp có nhiệt dung CAO nên giữ nhiệt lâu, vì vậy đáp án \"nhiệt dung rất thấp\" sai."
     },
     {
       "id": 5,
@@ -55,7 +60,8 @@
         "Toàn bộ bề mặt kim loại của đầu dò",
         "Vùng da được bôi gel dẫn truyền"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "ERA là phần của đầu dò thực sự tạo ra sóng âm; đường kính ERA nhỏ hơn đường kính tinh thể (slide 76)."
     },
     {
       "id": 6,
@@ -66,7 +72,8 @@
         "Đặt đầu dò lên đầu xương đang tăng trưởng",
         "Vùng có đinh, vít, nẹp kim loại"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Không đặt siêu âm lên đầu xương đang tăng trưởng (slide 97). Vùng có đinh, vít, nẹp kim loại thì siêu âm VẪN dùng được (slide 98), đây là quy tắc 4; siêu âm chỉ bị cấm khi vật cấy ghép bằng xi măng hoặc nhựa (slide 97). Viêm gân và sẹo kết dính là chỉ định (slide 96)."
     },
     {
       "id": 7,
@@ -77,7 +84,8 @@
         "D < D1",
         "D = D1 = D2"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Khoảng cách D phải lớn hơn D1 + D2; nếu không, điện trường đi thẳng giữa hai điện cực mà không qua mô (slide 115)."
     },
     {
       "id": 8,
@@ -88,7 +96,8 @@
         "1 – 2 m",
         "3 – 4 m"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Đứng cách máy sóng ngắn liên tục ít nhất 1 – 2 m, máy dạng xung ít nhất 30 – 50 cm (slide 130)."
     },
     {
       "id": 9,
@@ -99,7 +108,8 @@
         "Myelin dày, dẫn truyền rất nhanh, truyền cảm giác sờ chạm",
         "Không myelin, dẫn truyền chậm, truyền đau âm ỉ kéo dài"
       ],
-      "answer": 3
+      "answer": 3,
+      "explain": "Sợi C: không myelin, dẫn chậm, đau âm ỉ. Sợi Aδ: myelin mỏng, dẫn nhanh, đau nhói. Sợi Aβ: myelin dày, dẫn rất nhanh, sờ chạm (slide 140)."
     },
     {
       "id": 10,
@@ -110,7 +120,8 @@
         "Kích thích yếu hơn nhưng khó chịu hơn",
         "Mật độ dòng điện như nhau, chỉ khác diện tích"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Điện cực nhỏ có mật độ dòng điện cao hơn, nên khó chịu hơn và kích thích mạnh hơn (slide 157). Quy tắc 3."
     },
     {
       "id": 11,
@@ -121,7 +132,8 @@
         "Chỉ huy động sợi cơ loại I nên không gây mỏi",
         "Huy động đồng thời mọi sợi cơ với lực thấp và chống mỏi"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Kích thích điện huy động sợi loại II co nhanh, đường kính lớn trước, nên mỏi nhanh và giật cục; co cơ sinh lý huy động sợi loại I trước, co trơn tru (slide 181)."
     },
     {
       "id": 12,
@@ -132,7 +144,8 @@
         "8100 Hz",
         "4100 Hz"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Tần số nhịp bằng hiệu hai tần số: 4100 − 4000 = 100 Hz (slide 204, 208)."
     },
     {
       "id": 13,
@@ -143,7 +156,8 @@
         "Laser loại IV ở Hoa Kỳ",
         "Công suất > 0,5 W, tạo nhiệt trên bề mặt da"
       ],
-      "answer": 0
+      "answer": 0,
+      "explain": "Laser cường độ thấp dưới 0,5 W (500 mW), gọi là \"laser lạnh\"; laser công suất cao trên 0,5 W, tạo nhiệt trên da (slide 225). Mẹo: nửa watt là ranh giới."
     },
     {
       "id": 14,
@@ -154,7 +168,8 @@
         "Bắt đầu 2,5 kg trong 30 phút, tăng 1 – 1,5 kg mỗi ngày đến khi đạt 1/10 trọng lượng cơ thể",
         "Bắt đầu ngay với 50% trọng lượng cơ thể"
       ],
-      "answer": 2
+      "answer": 2,
+      "explain": "Bắt đầu 2,5 kg trong 30 phút, tăng 1 – 1,5 kg mỗi ngày đến khi bằng 1/10 trọng lượng cơ thể (slide 250)."
     },
     {
       "id": 15,
@@ -165,7 +180,8 @@
         "0 – 10°",
         "15 – 30°"
       ],
-      "answer": 1
+      "answer": 1,
+      "explain": "Vùng L3 – L5: 30 – 50°; vùng ngực dưới và L1 – L3: 15 – 30° (slide 260). Mẹo: càng xuống thấp góc càng lớn."
     }
   ]
 }

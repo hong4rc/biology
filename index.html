@@ -167,7 +167,10 @@ const TESTS = [
     icon: 'healing',
     accent: '#e11d48',
     accentLight: '#fff1f2',
-    guide: 'meo-vat-ly-tri-lieu.html',
+    links: [
+      { icon: 'lightbulb', title: 'Mẹo học', desc: 'quy tắc chung, mẹo nhớ con số, bẫy hay gặp', href: 'meo-vat-ly-tri-lieu.html' },
+      { icon: 'assignment', title: 'Tình huống thực hành', desc: '5 tình huống giải mẫu theo khung 8 bước', href: 'tinh-huong-vat-ly-tri-lieu.html' },
+    ],
     sets: [
       { title: 'Đề 1', url: 'quiz.html?data=vat-ly-tri-lieu-1', dataUrl: 'data/vat-ly-tri-lieu-1.json', storageKey: 'vatlytrilieu1_quiz_progress' },
       { title: 'Đề 2', url: 'quiz.html?data=vat-ly-tri-lieu-2', dataUrl: 'data/vat-ly-tri-lieu-2.json', storageKey: 'vatlytrilieu2_quiz_progress' },
@@ -268,13 +271,13 @@ function groupCard(t, sets) {
         </div>
       </button>
       <div class="group-sets">
-        ${t.guide ? `
-        <a class="set-row guide-row" href="${t.guide}">
-          <span class="material-icons-round guide-icon">lightbulb</span>
-          <div class="set-meta"><b>Mẹo học</b> · quy tắc chung, mẹo nhớ con số, bẫy hay gặp</div>
+        ${(t.links || []).map((l) => `
+        <a class="set-row guide-row" href="${l.href}">
+          <span class="material-icons-round guide-icon">${l.icon}</span>
+          <div class="set-meta"><b>${l.title}</b> · ${l.desc}</div>
           <span></span>
           <span class="material-icons-round set-arrow">chevron_right</span>
-        </a>` : ''}
+        </a>`).join('')}
         ${sets.map(({ s, total, answered }) => `
         <a class="set-row" href="${s.url}">
           <div class="set-title">${s.title}</div>

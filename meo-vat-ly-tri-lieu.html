@@ -25,7 +25,7 @@ h3{font-size:15px;margin:18px 0 8px}
 p,li{font-size:14.5px}
 ul,ol{padding-left:20px;margin:6px 0}
 li{margin:4px 0}
-.rule{border-left:4px solid var(--accent);background:var(--accent-light);border-radius:0 12px 12px 0;padding:12px 14px;margin:14px 0}
+.rule{font-size:14.5px;border-left:4px solid var(--accent);background:var(--accent-light);border-radius:0 12px 12px 0;padding:12px 14px;margin:14px 0}
 .rule b.t{display:block;font-size:15px;margin-bottom:4px}
 .why{color:var(--text2);font-size:13.5px}
 .hook{display:inline-block;background:#fef3c7;color:#92400e;font-weight:600;border-radius:8px;padding:1px 8px;font-size:13.5px}
@@ -36,6 +36,10 @@ th{background:var(--bg);font-weight:600}
 .trap{background:#fef2f2;border-radius:10px;padding:10px 12px;margin:8px 0}
 .ex{background:var(--bg);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:14px}
 .src{color:var(--text2);font-size:12.5px;margin-top:14px}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.quick a{background:var(--surface);color:var(--accent);border:1.5px solid #fecdd3;border-radius:20px;padding:7px 14px;font-size:13.5px;font-weight:600;text-decoration:none}
+.quick a.strong{background:var(--accent);color:#fff;border-color:var(--accent)}
+section a{color:var(--accent);font-weight:600}
 </style>
 </head>
 <body>
@@ -44,6 +48,16 @@ th{background:var(--bg);font-weight:600}
   <div class="header">
     <h1>Mẹo học Vật Lý Trị Liệu</h1>
     <p>Nắm vài quy tắc chung để tự suy ra đáp án, rồi dùng mẹo để nhớ những con số không suy ra được.</p>
+  </div>
+
+  <div class="quick">
+    <a href="quiz.html?data=vat-ly-tri-lieu-1">Đề 1</a>
+    <a href="quiz.html?data=vat-ly-tri-lieu-2">Đề 2</a>
+    <a href="quiz.html?data=vat-ly-tri-lieu-3">Đề 3</a>
+    <a href="quiz.html?data=vat-ly-tri-lieu-4">Đề 4</a>
+    <a href="quiz.html?data=vat-ly-tri-lieu-5">Đề 5</a>
+    <a class="strong" href="quiz.html?data=vat-ly-tri-lieu-tong-hop">Tổng hợp 100 câu</a>
+    <a class="strong" href="tinh-huong-vat-ly-tri-lieu.html">Tình huống thực hành</a>
   </div>
 
   <nav class="toc">
@@ -60,49 +74,54 @@ th{background:var(--bg);font-weight:600}
 
     <div class="rule">
       <b class="t">Quy tắc 1 — Cấp thì nhẹ, mạn thì mạnh</b>
-      Giai đoạn cấp (sưng, nóng, mới chấn thương): <b>lạnh, ngắt quãng (xung), cường độ thấp, thời gian ngắn</b>. Giai đoạn mạn: <b>nóng, liên tục, mạnh hơn, lâu hơn</b>.
-      <div class="why">Vì sao: mô đang viêm thì thêm nhiệt sẽ tăng phù; mô đã hết viêm thì cần nhiệt để mềm và giãn ra.</div>
+      Áp dụng cho nhiệt, siêu âm, sóng ngắn và dòng giao thoa. Giai đoạn cấp (sưng, nóng, mới chấn thương): <b>lạnh, siêu âm xung, liều nhẹ</b>. Giai đoạn mạn: <b>nóng, siêu âm liên tục, liều mạnh và lâu hơn</b>.
+      <div class="why">Ngoại lệ: <b>TENS chia theo tần số</b>, không theo liên tục hay xung. TENS tần số cao (cho đau cấp) có thể phát liên tục hoặc theo chuỗi; dạng burst lại dùng cho đau mạn (slide 142, 155).</div>
+      <div class="why">Giải thích thêm (không có trong bài giảng): mô đang viêm mà thêm nhiệt dễ tăng phù; bài giảng ghi lạnh làm giảm phù nề và viêm cấp (slide 27).</div>
     </div>
     <div class="table-wrap"><table>
       <tr><th>Phương thức</th><th>Cấp</th><th>Bán cấp</th><th>Mạn</th></tr>
-      <tr><td>Nhiệt</td><td>Lạnh (24 – 48 giờ đầu)</td><td>—</td><td>Nóng</td></tr>
+      <tr><td>Nhiệt</td><td>Lạnh (24 – 48 giờ đầu theo slide 43; slide 45 ghi 24 – 72 giờ)</td><td>—</td><td>Nóng</td></tr>
       <tr><td>Siêu âm (chu kỳ xung)</td><td>Xung 20%</td><td>Xung 50%</td><td>Liên tục 100%</td></tr>
       <tr><td>Sóng ngắn (thời gian)</td><td>5 – 10 phút</td><td>10 – 15 phút</td><td>15 – 20 phút</td></tr>
       <tr><td>Dòng giao thoa (chế độ)</td><td>Chế độ 3: tam giác, 6 giây</td><td>Chế độ 2: hình thang, 5 giây</td><td>Chế độ 1: chữ nhật, 1 giây</td></tr>
-      <tr><td>TENS</td><td>Tần số cao</td><td>—</td><td>Tần số thấp, dạng burst</td></tr>
+      <tr><td>TENS (ngoại lệ, chia theo tần số)</td><td>Tần số cao</td><td>—</td><td>Tần số thấp, dạng burst</td></tr>
     </table></div>
     <p><span class="hook">Mẹo</span> Sóng ngắn: mỗi giai đoạn cộng thêm 5 phút. Dòng giao thoa: số chế độ <b>ngược</b> với giai đoạn (3 cho cấp, 1 cho mạn).</p>
 
     <div class="rule">
       <b class="t">Quy tắc 2 — Tần số càng thấp, càng đi sâu</b>
-      Siêu âm <b>1 MHz</b>: mô sâu 2,5 – 5 cm (cơ sâu, bao khớp, khớp háng, mông). <b>3 MHz</b>: mô nông 1 – 2,5 cm (gân nông, dây chằng, cân gan chân, sẹo nông).
-      <div class="why">Hình dung: tiếng bass (tần số thấp) dội xuyên qua tường, tiếng thanh (tần số cao) bị chặn lại.</div>
+      Siêu âm (slide 70) <b>1 MHz</b>: mô sâu 2,5 – 5 cm (cơ sâu, bao khớp, khớp háng, mông). <b>3 MHz</b>: mô nông 1 – 2,5 cm (gân nông, dây chằng, cân gan chân, sẹo nông).
+      <div class="why">Mẹo hình dung (không có trong bài giảng): tiếng bass (tần số thấp) dội xuyên qua tường, tiếng thanh (tần số cao) bị chặn lại.</div>
     </div>
     <p><span class="hook">Mẹo</span> "Ba nông – Một sâu".</p>
 
     <div class="rule">
-      <b class="t">Quy tắc 3 — Điện cực gần thì nông, xa thì sâu; nhỏ thì mạnh</b>
-      TENS: điện cực đặt gần nhau tạo dòng mật độ cao ở mô nông, đặt xa nhau mới tới mô sâu. Sóng ngắn: đặt <b>đồng diện</b> nóng nhất ở mô nông, đặt <b>đối diện</b> nóng nhất ở mô sâu. Điện cực <b>nhỏ</b> có mật độ dòng cao hơn, nên kích thích mạnh hơn và khó chịu hơn.
-      <div class="why">Vì sao: dòng điện luôn đi đường ngắn nhất giữa hai cực; cùng một dòng dồn vào diện tích nhỏ thì đậm đặc hơn.</div>
+      <b class="t">Quy tắc 3 — Cách đặt điện cực quyết định độ sâu</b>
+      <b>TENS:</b> điện cực đặt gần nhau tạo dòng mật độ cao ở mô nông, đặt xa nhau mới tới mô sâu (slide 158). Điện cực <b>nhỏ</b> có mật độ dòng cao hơn, nên kích thích mạnh hơn và khó chịu hơn (slide 157).<br>
+      <b>Sóng ngắn (khác TENS):</b> đặt <b>đồng diện</b> nóng nhất ở mô nông, đặt <b>đối diện</b> nóng nhất ở mô sâu (slide 113). Hai điện cực đồng diện mà đặt quá gần (D nhỏ hơn D1 + D2) thì điện trường không đi qua mô, <b>không sinh nhiệt</b> (slide 115, 116).
+      <div class="why">Đừng áp "gần thì nông" cho sóng ngắn: ở sóng ngắn, đặt quá gần là không có nhiệt.</div>
     </div>
 
     <div class="rule">
-      <b class="t">Quy tắc 4 — Kim loại: sóng ngắn cấm, siêu âm được</b>
-      Sóng ngắn là năng lượng điện từ, làm nóng kim loại (nẹp, đinh, vít) nên <b>chống chỉ định</b>. Siêu âm là sóng cơ học, đã được chứng minh không làm nóng nhanh và không làm lỏng vít, nẹp, nên <b>dùng được</b>.
+      <b class="t">Quy tắc 4 — Đinh, vít, nẹp kim loại: sóng ngắn cấm, siêu âm được</b>
+      Sóng ngắn: vật liệu cấy ghép (bản nẹp, đinh, chỉ thép, vít) là <b>chống chỉ định</b> (slide 132). Siêu âm: <b>dùng được</b> trên vùng có đinh, vít, nẹp, khớp giả <b>bằng kim loại</b>, vì đã được chứng minh không làm nóng nhanh và không làm lỏng vít, nẹp (slide 98).
+      <div class="why">Siêu âm vẫn cấm: vùng giả bằng <b>xi măng hoặc nhựa</b> (khớp giả, dụng cụ cố định) và <b>máy tạo nhịp tim</b> (slide 97).</div>
     </div>
 
     <div class="rule">
-      <b class="t">Quy tắc 5 — Cái gì làm nóng thì sợ viêm, cái gì là điện thì sợ tim</b>
-      Mọi phương thức <b>làm nóng</b> đều cấm khi viêm cấp, phù cấp, chảy máu, mất cảm giác nhiệt, u. Bài giảng gom lại thành <span class="hook">ABCDE HOT</span>: viêm cấp, chảy máu, ung thư, huyết khối tĩnh mạch sâu, phù cấp hoặc nhiễm trùng cấp, giảm cảm giác nhiệt, vết thương hở, viêm tĩnh mạch huyết khối.<br>
-      Mọi phương thức <b>dùng dòng điện</b> (TENS, kích thích điện thần kinh – cơ, dòng giao thoa) đều cấm bốn điều mà TENS cấm: <span class="hook">Tim – Cổ – Thai – Máu</span> = máy tạo nhịp, xoang động mạch cảnh, vùng bụng – chậu – thắt lưng khi mang thai, bệnh mạch máu hoặc huyết khối.
+      <b class="t">Quy tắc 5 — Nhiệt nóng nông sợ viêm, dòng điện sợ tim</b>
+      <b>Nhiệt nóng nông</b> (túi nóng, bồn nước nóng) cấm theo <span class="hook">ABCDE HOT</span> (slide 40): viêm cấp, chảy máu, ung thư, huyết khối tĩnh mạch sâu, phù cấp hoặc nhiễm trùng cấp, giảm cảm giác nhiệt, vết thương hở, viêm tĩnh mạch huyết khối.
+      <div class="why">Không áp ABCDE HOT cho sáp, sóng ngắn, siêu âm: mỗi phương thức có danh sách chống chỉ định riêng (sáp slide 54, sóng ngắn slide 132 – 133, siêu âm slide 97). Siêu âm xung 20% và sóng ngắn liều độ I còn được dùng ở giai đoạn cấp (slide 106, 127).</div>
+      <b>TENS và dòng giao thoa</b> cùng cấm bốn điều <span class="hook">Tim – Cổ – Thai – Máu</span> = máy tạo nhịp, xoang động mạch cảnh (vùng cổ), vùng bụng – chậu – thắt lưng khi mang thai, huyết khối (slide 164, 221).
+      <div class="why"><b>Kích thích điện thần kinh – cơ khác ở hai mục:</b> cấm khi <b>mang thai nói chung</b>, không chỉ vùng bụng; và mục "máu" là <b>bệnh mạch máu ngoại vi</b> (slide 186 – 188). Tim và cổ thì giống.</div>
     </div>
 
     <div class="rule">
       <b class="t">Quy tắc 6 — Kéo cột sống: đặt tư thế theo chỗ cần mở</b>
       <ul>
-        <li><b>Cổ gập</b>: mở mặt khớp và lỗ gian đốt, tác động cổ thấp C3 – C7 → dùng cho chèn ép rễ. <b>Cổ trung tính hoặc duỗi</b>: tác động đĩa đệm, cổ cao C1 – C2.</li>
+        <li><b>Cổ gập</b>: lực kéo tác động lớn nhất đến mặt khớp và lỗ gian đốt sống, vùng cổ thấp C3 – C7. <b>Cổ trung tính hoặc duỗi</b>: tác động lớn nhất đến đĩa đệm, vùng cổ cao C1 – C2 (slide 249).</li>
         <li><b>Thắt lưng</b>: thoát vị đĩa đệm → nằm sấp, lưng ưỡn nhẹ; thoái hóa khớp → nằm ngửa, lưng thẳng.</li>
-        <li><b>Chế độ</b>: mặt khớp → giữ ngắn (10s/10s, 30s/10s); thoát vị → giữ dài (60s/20s) hoặc kéo tĩnh; co thắt cơ, chèn ép rễ trong lỗ liên hợp, buổi đầu tiên → kéo tĩnh.</li>
+        <li><b>Chế độ</b> (slide 252): mặt khớp → giữ ngắn (10s/10s, 30s/10s); thoát vị → giữ dài (60s/20s) hoặc kéo tĩnh; co thắt cơ, chèn ép rễ trong hẹp lỗ liên hợp, buổi đầu tiên → kéo tĩnh.</li>
         <li><b>Góc kéo thắt lưng</b>: càng xuống thấp góc càng lớn — L1 – L3 là 15 – 30°, L3 – L5 là 30 – 50°.</li>
       </ul>
     </div>
@@ -129,10 +148,11 @@ th{background:var(--bg);font-weight:600}
 
     <h3>Siêu âm — <span class="hook">4 – 2 – 3/4 – 2</span></h3>
     <ul>
-      <li>Đầu dò di chuyển <b>4</b> cm/giây; vùng điều trị không quá <b>2</b> lần ERA (phần mặt đầu dò thực sự phát sóng); sau <b>3 – 4</b> lần không đỡ thì đánh giá lại; một đợt không quá <b>2</b> tuần.</li>
+      <li>Đầu dò di chuyển <b>4</b> cm/giây; vùng điều trị không quá <b>2</b> lần ERA (phần mặt đầu dò thực sự phát sóng); sau <b>3 – 4</b> lần không đỡ thì đánh giá lại; một đợt thường không quá <b>2</b> tuần. Chữ "4" đầu tiên là tốc độ, không phải số lần ERA.</li>
+      <li>Bài giảng ghi khác nhau: slide 91 và 100 – 105 ghi vùng điều trị gấp 2 lần ERA, slide 77 ghi tối đa gấp 4 lần ERA. Liều thấp hỗ trợ liền xương kéo dài 2 – 4 tuần (slide 96), dài hơn mốc "thường 2 tuần".</li>
       <li>Tăng 1°C: tăng chuyển hóa, lành thương. Tăng 2 – 3°C: giảm đau, giảm co thắt. Tăng trên 4°C: tăng đàn hồi collagen, kéo giãn mô.</li>
       <li>Gân giàu collagen nóng nhanh gấp 3 – 4 lần cơ.</li>
-      <li>Tỷ lệ xung 1 : 4 = 20%; 1 : 1 = 50%.</li>
+      <li>Tỷ lệ xung 1 : 4 = 20%; 1 : 1 = 50%. Riêng 1 : 2: hình ở slide 84 ghi 33%, bảng cùng slide ghi 30%.</li>
     </ul>
 
     <h3>Sóng ngắn — <span class="hook">gấp đôi mỗi bậc</span></h3>
@@ -188,7 +208,7 @@ th{background:var(--bg);font-weight:600}
       <li>Cổ: 10% trọng lượng cơ thể; bắt đầu 2,5 kg, tăng 1 – 1,5 kg mỗi ngày.</li>
       <li>Thắt lưng: tối thiểu ¼ (dưới 20% không hiệu quả), tối đa ½; tăng 2 – 5 kg mỗi buổi nếu đỡ.</li>
       <li>Thời gian 15 – 30 phút; trên 40 phút không thêm lợi ích; buổi đầu kéo tĩnh 5 – 10 phút.</li>
-      <li>Huyết áp <span class="hook">10 – 10</span>: tăng 10 mmHg hoặc nhịp tim tăng 10 nhịp/phút thì dừng.</li>
+      <li>Huyết áp <span class="hook">10 – 10</span>: nếu huyết áp lúc nghỉ trên 140/90 thì đo lại huyết áp và nhịp tim sau kéo cổ; huyết áp tâm thu và tâm trương tăng 10 mmHg, hoặc nhịp tim tăng 10 nhịp/phút, thì không được điều trị (slide 266).</li>
       <li>Kéo ngắt đoạn: lực tối thiểu khoảng 50% lực tối đa hoặc ít hơn, không đưa về 0 kg.</li>
     </ul>
 
@@ -204,17 +224,20 @@ th{background:var(--bg);font-weight:600}
       <li><b>Loại đáp án vi phạm quy tắc</b>, ví dụ "nhiệt nóng cho bong gân cấp", "sóng ngắn trên nẹp vít".</li>
       <li>Còn hai đáp án thì mới cần đến <b>con số</b> ở mục 2.</li>
     </ol>
-    <div class="ex"><b>Ví dụ 1.</b> Viêm gân gót cấp nên chọn siêu âm nào? (A) liên tục 100%, 1 MHz; (B) xung 20%, 3 MHz; (C) liên tục, 3 MHz; (D) xung 50%, 1 MHz.<br>
-      → Cấp nên chọn xung 20% (quy tắc 1), loại A, C, D. Gân gót nằm nông nên chọn 3 MHz (quy tắc 2). Đáp án <b>B</b>.</div>
-    <div class="ex"><b>Ví dụ 2.</b> Người bệnh có nẹp vít ở gối, cần làm nóng mô sâu. Chọn sóng ngắn hay siêu âm?<br>
-      → Có kim loại nên cấm sóng ngắn (quy tắc 4). Mô sâu nên chọn siêu âm 1 MHz (quy tắc 2).</div>
+    <div class="ex"><b>Ví dụ 1.</b> Viêm gân nông vùng cổ chân, giai đoạn cấp, nên chọn siêu âm nào? (A) liên tục 100%, 1 MHz; (B) xung 20%, 3 MHz; (C) liên tục, 3 MHz; (D) xung 50%, 1 MHz.<br>
+      → Cấp nên chọn xung 20% (quy tắc 1, slide 106), loại A, C, D. Gân nông, vùng cổ chân nên chọn 3 MHz (quy tắc 2; slide 70 và 87). Đáp án <b>B</b>.</div>
+    <div class="ex"><b>Ví dụ 2.</b> Người bệnh có nẹp vít kim loại ở gối, cần làm nóng mô sâu. Chọn sóng ngắn hay siêu âm?<br>
+      → Có nẹp vít nên cấm sóng ngắn (quy tắc 4, slide 132). Nẹp vít kim loại không cấm siêu âm (slide 98); mô sâu nên chọn siêu âm 1 MHz (quy tắc 2). Nếu đề nói khớp giả bằng xi măng hoặc nhựa thì siêu âm cũng bị cấm (slide 97).</div>
     <div class="ex"><b>Ví dụ 3.</b> TENS để giảm đau ngay sau mổ: tần số và cường độ?<br>
       → Đau cấp nên dùng tần số cao, trên 50 Hz, ở mức cảm giác, không co cơ (mẹo "cao – cảm giác – cấp").</div>
   </section>
 
   <section id="bay">
     <h2><span class="material-icons-round">warning_amber</span> 4. Những bẫy hay gặp</h2>
-    <div class="trap">Siêu âm <b>dùng được</b> trên vùng có kim loại; sóng ngắn thì <b>không</b>.</div>
+    <div class="trap">Đinh, vít, nẹp, khớp giả <b>bằng kim loại</b>: siêu âm <b>dùng được</b>, sóng ngắn <b>không</b>. Nhưng khớp giả bằng <b>xi măng hoặc nhựa</b> thì siêu âm cũng cấm.</div>
+    <div class="trap">ABCDE HOT chỉ dành cho <b>nhiệt nóng nông</b>; siêu âm xung 20% vẫn dùng được ở giai đoạn cấp.</div>
+    <div class="trap">Kích thích điện thần kinh – cơ cấm <b>mang thai nói chung</b>; TENS và dòng giao thoa chỉ cấm vùng bụng – chậu – thắt lưng khi mang thai.</div>
+    <div class="trap">Mốc lạnh giai đoạn cấp: slide 43 ghi 24 – 48 giờ, slide 45 ghi 24 – 72 giờ. Đọc kỹ đề hỏi theo mốc nào.</div>
     <div class="trap">Ngâm xen kẽ: <b>lạnh 1 phút, nóng 3 phút</b>, không phải ngược lại.</div>
     <div class="trap">Kéo cổ dùng <b>10%</b> trọng lượng cơ thể; kéo thắt lưng dùng <b>25 – 50%</b>.</div>
     <div class="trap">TENS tần số cao ở <b>mức cảm giác</b> (không co cơ); tần số thấp ở <b>mức vận động</b>.</div>
@@ -227,13 +250,15 @@ th{background:var(--bg);font-weight:600}
   <section id="cach-hoc">
     <h2><span class="material-icons-round">school</span> 5. Học với app thế nào cho nhanh</h2>
     <ol>
-      <li>Đọc mục 1 (sáu quy tắc) trước, mất khoảng 10 phút.</li>
-      <li>Làm lần lượt Đề 1 → Đề 5. Mỗi đề có đủ các phần nên đề nào cũng là một lần ôn trọn bài.</li>
-      <li>Sau mỗi đề, bấm <b>Thử lại sai</b>. Với câu sai, tự hỏi: câu này vi phạm quy tắc nào, hay chỉ là quên con số? Câu nào hay quên thì bấm <b>Đánh dấu</b>.</li>
-      <li>Khi đã làm tốt 5 đề, làm <b>Tổng hợp</b> với <b>Trộn</b> và <b>Đảo đáp án</b> bật lên, để chắc là mình nhớ nội dung chứ không nhớ vị trí đáp án.</li>
-      <li>Trước khi thi, đọc lại mục 4 (bẫy) và các <span class="hook">mẹo</span> màu vàng.</li>
+      <li>Đọc <a href="#quy-tac">mục 1 — sáu quy tắc</a> trước, mất khoảng 10 phút.</li>
+      <li>Làm lần lượt <a href="quiz.html?data=vat-ly-tri-lieu-1">Đề 1</a>, <a href="quiz.html?data=vat-ly-tri-lieu-2">Đề 2</a>, <a href="quiz.html?data=vat-ly-tri-lieu-3">Đề 3</a>, <a href="quiz.html?data=vat-ly-tri-lieu-4">Đề 4</a>, <a href="quiz.html?data=vat-ly-tri-lieu-5">Đề 5</a>. Mỗi đề 15 câu, có đủ các phần, nên đề nào cũng là một lần ôn trọn bài.</li>
+      <li>Mỗi câu sau khi trả lời đều có <b>Giải thích</b>: vì sao đúng, theo quy tắc nào, ở slide nào. Trả lời sai thì app dừng lại để bạn đọc giải thích.</li>
+      <li>Sau mỗi đề, bấm <b>Thử lại sai</b>. Với câu sai, tự hỏi: câu này vi phạm quy tắc nào, hay chỉ là quên con số? Câu hay quên thì bấm <b>Đánh dấu</b>.</li>
+      <li>Khi đã làm tốt 5 đề, làm <a href="quiz.html?data=vat-ly-tri-lieu-tong-hop">Tổng hợp 100 câu</a> với <b>Trộn</b> và <b>Đảo đáp án</b> bật lên, để chắc là mình nhớ nội dung chứ không nhớ vị trí đáp án.</li>
+      <li>Chuẩn bị thi thực hành: đọc <a href="tinh-huong-vat-ly-tri-lieu.html">Tình huống thực hành</a> (2 tình huống gốc trong đề và 3 tình huống luyện tập, giải theo khung 8 bước).</li>
+      <li>Trước khi thi, đọc lại <a href="#bay">mục 4 — bẫy hay gặp</a> và các <span class="hook">mẹo</span> màu vàng.</li>
     </ol>
-    <p class="src">Mọi nội dung lấy từ bài giảng "Các phương thức điều trị bằng vật lý" (ThS. Nguyễn Thị Hoàng Yến). Các hình ảnh so sánh (tiếng bass, "con số 8"…) chỉ là mẹo nhớ, không có trong bài giảng.</p>
+    <p class="src">Các quy tắc, con số và ví dụ lấy từ bài giảng "Các phương thức điều trị bằng vật lý" (ThS. Nguyễn Thị Hoàng Yến), có ghi số slide. Phần không có trong bài giảng: các câu ví von để nhớ (tiếng bass, "con số 8"…) và những dòng ghi "Giải thích thêm". Trang đã được rà độc lập, đối chiếu từng ý với bài giảng.</p>
   </section>
 </div>
 </body>

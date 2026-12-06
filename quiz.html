@@ -84,6 +84,10 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .btn-submit:hover:not(:disabled){background:var(--primary-dark)}
 .btn-submit:disabled{opacity:.35;cursor:not-allowed;box-shadow:none}
 .option.disabled{cursor:default}
+.explain{display:flex;gap:10px;margin-top:14px;padding:12px 14px;border-radius:12px;background:#fffbeb;border:1px solid #fde68a;font-size:14px;line-height:1.6;animation:fadeUp .25s ease}
+.explain .material-icons-round{color:#d97706;font-size:20px;flex-shrink:0}
+.explain p{margin-top:2px}
+.explain a{display:inline-block;margin-top:6px;color:#b45309;font-weight:600;font-size:13px}
 .option.disabled:not(.correct):not(.wrong):not(.missed){opacity:.55}
 
 /* ── Sticky bottom nav ── */
@@ -302,6 +306,7 @@ const dataParam = params.get('data') || 'hoasinh';
 
 let questions = [];
 let quizTitle = 'Trắc Nghiệm';
+let quizGuide = null;       // optional study-tips page linked from each explanation
 let STORAGE_KEY = dataParam + '_quiz_progress';
 
 const letters = ['A','B','C','D','E'];
@@ -382,6 +387,7 @@ async function loadQuestions() {
   const data = await res.json();
   questions = data.questions;
   quizTitle = data.title || quizTitle;
+  quizGuide = data.guide || null;
   STORAGE_KEY = data.storageKey || STORAGE_KEY;
   document.title = quizTitle;
   document.getElementById('h-title').textContent = quizTitle;
@@ -520,6 +526,11 @@ function render() {
       </div>
       <div class="q-text">${fmt(q.text)}</div>
       <div class="options">${optionsHtml}</div>
+      ${answered && q.explain ? `
+      <div class="explain">
+        <span class="material-icons-round">lightbulb</span>
+        <div><b>Giải thích</b><p>${fmt(q.explain)}</p>${quizGuide ? `<a href="${quizGuide}">Xem mẹo học</a>` : ''}</div>
+      </div>` : ''}
       ${multi && !answered ? `<button class="btn-submit" id="btn-submit" onclick="submitMulti()" ${sel.length ? '' : 'disabled'}>Kiểm tra</button>` : ''}
     </div>`;
 
@@ -599,7 +610,8 @@ function finishAnswer(qi) {
   toast(ok ? 'Chính xác!' : `Sai! Đáp án: ${letterList(qi, answerSet(q))}`, ok ? 'check_circle' : 'cancel');
 
   if (Object.keys(answers).length === questions.length) { showDone(); return; }
-  if (autoAdvance) scheduleAdvance();
+  // A wrong answer with an explanation stays put so the explanation can be read.
+  if (autoAdvance && (ok || !q.explain)) scheduleAdvance();
 }
 
 function scheduleAdvance() {
