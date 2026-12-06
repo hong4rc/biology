@@ -1,0 +1,171 @@
+{
+  "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 2 (15 câu)",
+  "storageKey": "vatlytrilieu2_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Khi tắm bồn nước xoáy toàn thân, nhiệt độ nước được duy trì trong khoảng nào?",
+      "options": [
+        "35 – 38,5°C",
+        "37 – 40°C",
+        "30 – 33°C",
+        "40 – 45°C"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "text": "Nhiệt lạnh làm giảm dẫn truyền xung động thần kinh; sự dẫn truyền bắt đầu kém từ mức nhiệt độ nào trở xuống?",
+      "options": [
+        "27°C",
+        "15°C",
+        "37°C",
+        "32°C"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "text": "Thông số nào đúng với kỹ thuật ngâm nóng – lạnh xen kẽ?",
+      "options": [
+        "Nước nóng 40 – 41°C ngâm 3 phút, nước lạnh 10 – 15°C ngâm 1 phút, lặp lại 5 lần",
+        "Nước nóng 40 – 41°C ngâm 1 phút, nước lạnh 10 – 15°C ngâm 3 phút, lặp lại 5 lần",
+        "Nước nóng 45 – 50°C ngâm 1 phút, nước lạnh 0 – 5°C ngâm 3 phút, lặp lại 3 lần",
+        "Nước nóng 37 – 38°C ngâm 5 phút, nước lạnh 20 – 25°C ngâm 5 phút, lặp lại 10 lần"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "text": "Tỷ lệ trung bình giữa dầu khoáng và sáp trong thùng sáp là bao nhiêu?",
+      "options": [
+        "1 : 8",
+        "1 : 2",
+        "1 : 20",
+        "1 : 4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "text": "Mối liên hệ giữa tần số siêu âm và độ xuyên sâu là gì?",
+      "options": [
+        "Tần số càng cao, độ xuyên sâu càng lớn",
+        "Tần số càng thấp, độ xuyên sâu càng lớn",
+        "Tần số không ảnh hưởng đến độ xuyên sâu",
+        "Độ xuyên sâu chỉ phụ thuộc vào thời gian điều trị"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 6,
+      "text": "Theo bảng chế độ siêu âm theo giai đoạn bệnh, giai đoạn cấp tính dùng chế độ nào?",
+      "options": [
+        "Xung 50% (pulsed 50%)",
+        "Liên tục 100%",
+        "Xung 80%",
+        "Xung 20% (pulsed 20%)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 7,
+      "text": "Với phương pháp điện dung, đặt điện cực đồng diện (coplanar) thì nhiệt phát sinh lớn nhất ở đâu?",
+      "options": [
+        "Đều nhau ở mọi lớp mô",
+        "Lớp mô sâu",
+        "Lớp mô nông",
+        "Không phát sinh nhiệt trong mô"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 8,
+      "text": "Thời gian điều trị sóng ngắn ở giai đoạn bán cấp là bao lâu?",
+      "options": [
+        "30 – 45 phút",
+        "5 – 10 phút",
+        "10 – 15 phút",
+        "15 – 20 phút"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "text": "Theo lý thuyết cổng, kích thích không đau (xoa, rung) làm giảm đau nhờ hoạt hóa loại sợi thần kinh nào?",
+      "options": [
+        "Sợi 1b (cơ quan Golgi)",
+        "Sợi A-delta (Aδ)",
+        "Sợi C",
+        "Sợi A-beta (Aβ)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 10,
+      "text": "Không nên áp dụng TENS tần số thấp lâu hơn bao nhiêu phút mỗi lần, vì có thể gây đau cơ khởi phát muộn?",
+      "options": [
+        "90 phút",
+        "15 phút",
+        "45 phút",
+        "2 giờ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 11,
+      "text": "Tần số kích thích thường dùng của NMES là bao nhiêu?",
+      "options": [
+        "100 – 150 Hz",
+        "20 – 50 Hz",
+        "1 – 4 Hz",
+        "4000 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "text": "Tần số sóng mang (tần số nội tại) thường dùng của dòng giao thoa IFC là bao nhiêu?",
+      "options": [
+        "100 Hz",
+        "4000 Hz",
+        "50 Hz",
+        "1 MHz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "text": "Ánh sáng laser có những đặc điểm nào?",
+      "options": [
+        "Đa sắc, phân kỳ và không kết hợp",
+        "Đơn sắc, phân kỳ và không kết hợp",
+        "Đa sắc, chuẩn trực và kết hợp",
+        "Đơn sắc, chuẩn trực và kết hợp"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 14,
+      "text": "Khi kéo cột sống cổ, trọng lượng kéo bằng bao nhiêu phần trăm trọng lượng cơ thể được ghi nhận hiệu quả cao nhất trên lâm sàng?",
+      "options": [
+        "25%",
+        "10%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 15,
+      "text": "Lực kéo cột sống không được vượt quá bao nhiêu phần trăm trọng lượng cơ thể người bệnh?",
+      "options": [
+        "10%",
+        "100%",
+        "50%",
+        "25%"
+      ],
+      "answer": 2
+    }
+  ]
+}

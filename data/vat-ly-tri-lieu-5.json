@@ -1,0 +1,171 @@
+{
+  "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 5 (15 câu)",
+  "storageKey": "vatlytrilieu5_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Khi đắp túi nhiệt ẩm, túi được bọc khoảng bao nhiêu lớp khăn?",
+      "options": [
+        "10 – 12 lớp",
+        "6 – 8 lớp (khoảng 1 inch)",
+        "3 – 4 lớp",
+        "1 – 2 lớp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "text": "Khi chườm đá, nhiệt độ đo qua lớp khăn nên vào khoảng bao nhiêu?",
+      "options": [
+        "5°C (40°F)",
+        "0°C (32°F)",
+        "−5°C (23°F)",
+        "15°C (59°F)"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "text": "Kỹ thuật \"kích thích đá\" được thực hiện như thế nào?",
+      "options": [
+        "Quét đá nhanh 3 – 5 giây trên bụng cơ, theo sau đó là co cơ",
+        "Thoa cục đá lên vùng điều trị cho đến khi thấy hơi tê",
+        "Xịt bình xịt lạnh trong chấn thương thể thao",
+        "Ngâm chi thể vào bồn nước đá tối đa 4 phút"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "text": "Sáp parafin có tác dụng rất lớn trong việc làm chậm tiến trình mất cảm giác ở giai đoạn đầu của bệnh nào?",
+      "options": [
+        "Bệnh Parkinson",
+        "Bệnh Raynaud",
+        "Bệnh xơ cứng rải rác",
+        "Bệnh Hansen (bệnh phong)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "text": "Theo kỹ thuật điều trị siêu âm, diện tích khu vực điều trị nên như thế nào so với ERA?",
+      "options": [
+        "Nhỏ hơn 1/2 diện tích ERA",
+        "Khoảng 5 – 6 lần diện tích ERA",
+        "Không quá 2 lần diện tích ERA",
+        "Khoảng 10 lần diện tích ERA"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "text": "So với mô cơ, mô giàu collagen như gân tăng nhiệt khi siêu âm như thế nào?",
+      "options": [
+        "Nhanh hơn khoảng 10 lần",
+        "Chậm hơn khoảng 2 lần",
+        "Nhanh hơn khoảng 3 – 4 lần",
+        "Tương đương mô cơ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "text": "So với sóng ngắn dạng xung (PSWD), sóng ngắn liên tục (CSWD) có đặc điểm gì?",
+      "options": [
+        "Được sử dụng phổ biến nhất trên lâm sàng hiện nay",
+        "Sinh nhiệt ít hơn PSWD",
+        "Sinh nhiệt lớn hơn và gây bức xạ lạc chỗ nhiều hơn",
+        "Không ảnh hưởng đến người điều trị"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 8,
+      "text": "Ba yếu tố quyết định mức độ nhiệt mà thiết bị sóng ngắn dạng xung (PSWD) tạo ra là gì?",
+      "options": [
+        "Độ rộng xung, tốc độ (tần số) xung và công suất",
+        "Kích thước ERA, tốc độ đầu dò và loại gel",
+        "Tần số sóng mang, góc kéo và thời gian",
+        "Bước sóng, mật độ năng lượng và khoảng cách đầu dò"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 9,
+      "text": "TENS tần số thấp kiểm soát đau chủ yếu theo cơ chế nào?",
+      "options": [
+        "Đóng cổng đau qua hoạt hóa sợi Aβ",
+        "Kích thích sản xuất và giải phóng endorphin, enkephalin",
+        "Làm nóng mô sâu",
+        "Gây co mạch, giảm phù nề"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 10,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của TENS?",
+      "options": [
+        "Đau sau zona",
+        "Đau chi ma",
+        "Đau sau phẫu thuật",
+        "Đặt điện cực trên vùng xoang động mạch cảnh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 11,
+      "text": "Sợi cơ loại I có đặc điểm nào?",
+      "options": [
+        "Co nhanh – khỏe, màu trắng",
+        "Co chậm – bền, màu đỏ",
+        "Trung gian, màu xám",
+        "Co nhanh – bền, màu đỏ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "text": "Vì sao dòng điện tần số trung bình trong IFC xuyên qua da dễ chịu hơn?",
+      "options": [
+        "Vì cường độ luôn dưới 1 mA",
+        "Vì chỉ kích thích sợi cơ loại I",
+        "Vì dòng điện không đi vào mô sâu",
+        "Vì liên quan đến điện trở da (trở kháng) thấp hơn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 13,
+      "text": "Ở người bệnh động kinh nhạy cảm ánh sáng, ánh sáng nhìn thấy dạng xung tần số thấp dưới bao nhiêu có thể gây cơn động kinh?",
+      "options": [
+        "1000 Hz",
+        "30 Hz",
+        "100 Hz",
+        "4000 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 14,
+      "text": "Hầu hết các tác giả khuyến cáo thời gian điều trị kéo cột sống trung bình là bao lâu?",
+      "options": [
+        "45 – 60 phút",
+        "90 phút",
+        "2 – 5 phút",
+        "15 – 30 phút"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "text": "Theo dõi huyết áp khi kéo cột sống cổ: trường hợp nào KHÔNG được phép tiếp tục điều trị?",
+      "options": [
+        "Huyết áp tâm thu và tâm trương tăng 10 mmHg hoặc nhịp tim tăng 10 nhịp/phút",
+        "Người bệnh có tăng huyết áp được kiểm soát tốt bằng thuốc",
+        "Huyết áp lúc nghỉ dưới 120/80 mmHg",
+        "Nhịp tim giảm 2 nhịp/phút sau khi kéo"
+      ],
+      "answer": 0
+    }
+  ]
+}

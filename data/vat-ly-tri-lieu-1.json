@@ -1,0 +1,171 @@
+{
+  "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 1 (15 câu)",
+  "storageKey": "vatlytrilieu1_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Tác dụng sinh lý nào sau đây KHÔNG phải của nhiệt nóng?",
+      "options": [
+        "Giãn mạch",
+        "Co mạch và giảm chuyển hóa tại chỗ",
+        "Giảm đau",
+        "Tăng tính đàn hồi của mô liên kết"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "text": "Đâu là nhược điểm của túi nhiệt ẩm?",
+      "options": [
+        "Khó sử dụng cho vùng mô nhỏ như bàn tay",
+        "Làm nóng quá mức các mô ở sâu",
+        "Diện tích tác động bề mặt quá nhỏ",
+        "Cần máy móc phức tạp, khó sử dụng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "text": "Thời gian điều trị tối đa khi ngâm người bệnh vào bồn nước đá là bao lâu?",
+      "options": [
+        "1 phút",
+        "4 phút",
+        "10 phút",
+        "20 phút"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 4,
+      "text": "Sáp parafin dùng trong điều trị nóng chảy ở khoảng nhiệt độ nào?",
+      "options": [
+        "30°C – 37°C",
+        "47°C – 65°C",
+        "70°C – 85°C",
+        "90°C – 100°C"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "text": "Siêu âm tần số 3 MHz hiệu quả với mô ở độ sâu khoảng bao nhiêu?",
+      "options": [
+        "5 – 8 cm",
+        "Trên 10 cm",
+        "2,5 – 5 cm (mô sâu)",
+        "1 – 2,5 cm (mô nông)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 6,
+      "text": "Sóng siêu âm liên tục (chu kỳ xung 100%) chủ yếu tạo hiệu ứng gì và được ứng dụng ở giai đoạn nào?",
+      "options": [
+        "Hiệu ứng cơ học – điều trị giai đoạn bán cấp",
+        "Hiệu ứng phi nhiệt – điều trị sẹo",
+        "Hiệu ứng nhiệt – điều trị giai đoạn mãn tính",
+        "Hiệu ứng cơ học – điều trị giai đoạn cấp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "text": "Phương pháp điện dung (capacitive) trong sóng ngắn sử dụng loại điện cực nào?",
+      "options": [
+        "Dây cáp hoặc trống điện (drum)",
+        "Đầu dò tinh thể thạch anh",
+        "Điện cực dán tự dính đặt trên điểm vận động",
+        "Tụ điện (air space plates) hoặc điện cực dạng đệm/đĩa"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 8,
+      "text": "Theo bảng liều lượng sóng ngắn, liều độ III (cảm giác ấm vừa) tương ứng mức tăng nhiệt trong mô và cường độ PSWD trung bình nào?",
+      "options": [
+        "Tăng 1°C – 12 W",
+        "Tăng 4°C – 48 W",
+        "Không tăng nhiệt – không áp dụng",
+        "Tăng 2°C – 24 W"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 9,
+      "text": "Lý thuyết cổng kiểm soát đau (Gate Control Theory) do ai đề xuất và vào năm nào?",
+      "options": [
+        "Carl Reichenbach, thế kỷ 19",
+        "Han và cộng sự, năm 1991",
+        "Ronald Melzack và Patrick Wall, năm 1965",
+        "Dr. Nemec, năm 1950"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 10,
+      "text": "Lưu ý lâm sàng nào đúng về caffeine khi điều trị TENS?",
+      "options": [
+        "Không nên uống caffeine trong 6 giờ trước khi điều trị vì có thể ngăn tác dụng giảm đau",
+        "Caffeine không ảnh hưởng đến tác dụng của TENS",
+        "Chỉ cần ngưng caffeine 30 phút trước khi điều trị",
+        "Nên uống cà phê trước khi điều trị để tăng tác dụng giảm đau"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 11,
+      "text": "Khi kích thích điện thần kinh – cơ (NMES), tỷ lệ thời gian BẬT : TẮT phải được đặt như thế nào?",
+      "options": [
+        "Thời gian tắt bằng thời gian bật",
+        "Thời gian tắt bằng một nửa thời gian bật",
+        "Không cần thời gian tắt",
+        "Thời gian tắt gấp 3 lần thời gian bật"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "text": "Dr. Nemec áp dụng hiện tượng sóng giao thoa vào điều trị từ năm nào?",
+      "options": [
+        "2010",
+        "1950",
+        "1930",
+        "1965"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "text": "LASER là viết tắt của cụm từ nào?",
+      "options": [
+        "Light Amplification by Spontaneous Emission of Radiation",
+        "Light Absorption by Stimulated Emission of Radiation",
+        "Light Amplification by Stimulated Emission of Radiation",
+        "Low Amplitude Stimulation by Electrical Radiation"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 14,
+      "text": "Khi kéo cột sống cổ ở tư thế cổ gập, lực kéo tác động như thế nào?",
+      "options": [
+        "Lớn nhất lên mặt khớp và lỗ gian đốt sống, chủ yếu vùng cổ thấp C3 – C7",
+        "Chủ yếu tác động lên cột sống thắt lưng",
+        "Lớn nhất lên đĩa đệm, chủ yếu vùng cổ cao C1 – C2",
+        "Chỉ tác động lên cơ thang"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 15,
+      "text": "Khi kéo cột sống thắt lưng, trọng lượng kéo tối thiểu để có hiệu quả lâm sàng là bao nhiêu?",
+      "options": [
+        "Khoảng 1/4 trọng lượng cơ thể (dưới 20% không hiệu quả)",
+        "Khoảng 10% trọng lượng cơ thể",
+        "Trên 75% trọng lượng cơ thể",
+        "Khoảng 5% trọng lượng cơ thể"
+      ],
+      "answer": 0
+    }
+  ]
+}

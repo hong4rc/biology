@@ -1,0 +1,171 @@
+{
+  "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 3 (15 câu)",
+  "storageKey": "vatlytrilieu3_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Thời gian điều trị một lần tắm bồn Hubbard là bao lâu?",
+      "options": [
+        "5 – 10 phút",
+        "45 – 60 phút",
+        "15 – 20 phút",
+        "30 – 40 phút"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của nhiệt lạnh?",
+      "options": [
+        "Đau cấp ngay sau bong gân",
+        "Sốt cao cần hạ thân nhiệt",
+        "Phù nề ở nông",
+        "Chứng/bệnh Raynaud"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "text": "Trong quy tắc chống chỉ định nhiệt nóng nông \"ABCDE HOT\", chữ \"D\" là viết tắt của gì?",
+      "options": [
+        "Dermatitis – viêm da",
+        "Diabetes – đái tháo đường",
+        "Dehydration – mất nước",
+        "DVT – huyết khối tĩnh mạch sâu"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "text": "Vì sao sáp parafin nóng chảy không gây bỏng khi tiếp xúc với da?",
+      "options": [
+        "Sáp chỉ nóng chảy ở nhiệt độ dưới 40°C",
+        "Sáp được pha với nước lạnh trước khi sử dụng",
+        "Sáp có nhiệt dung rất thấp nên nguội đi gần như tức thì",
+        "Sáp đông lại ngay khi chạm da, tạo lớp màng cách nhiệt giữa sáp nóng và da"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "text": "Khu vực bức xạ hiệu quả (ERA) của đầu dò siêu âm là gì?",
+      "options": [
+        "Phần của đầu dò thực sự tạo ra sóng âm",
+        "Vùng mô bị nóng lên sau điều trị",
+        "Toàn bộ bề mặt kim loại của đầu dò",
+        "Vùng da được bôi gel dẫn truyền"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của siêu âm điều trị?",
+      "options": [
+        "Viêm gân",
+        "Sẹo kết dính sau phẫu thuật",
+        "Đặt đầu dò lên đầu xương đang tăng trưởng",
+        "Vùng có đinh, vít, nẹp kim loại"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "text": "Khi đặt điện cực đồng diện, khoảng cách D giữa hai điện cực (đường kính D1, D2) phải thỏa điều kiện nào?",
+      "options": [
+        "D < (D1 + D2)/2",
+        "D > D1 + D2",
+        "D < D1",
+        "D = D1 = D2"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "text": "Người điều trị nên đứng cách thiết bị thấu nhiệt sóng ngắn LIÊN TỤC ít nhất bao xa?",
+      "options": [
+        "30 – 50 cm",
+        "10 – 20 cm",
+        "1 – 2 m",
+        "3 – 4 m"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "text": "Sợi C có đặc điểm nào sau đây?",
+      "options": [
+        "Myelin mỏng, dẫn truyền nhanh, truyền đau nhói rõ ràng",
+        "Myelin dày, có thụ thể kéo căng nằm trong thoi cơ",
+        "Myelin dày, dẫn truyền rất nhanh, truyền cảm giác sờ chạm",
+        "Không myelin, dẫn truyền chậm, truyền đau âm ỉ kéo dài"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 10,
+      "text": "Với cùng một cường độ đầu ra, điện cực NHỎ so với điện cực lớn có đặc điểm gì?",
+      "options": [
+        "Mật độ dòng điện cao hơn, khó chịu hơn và kích thích mạnh hơn",
+        "Mật độ dòng điện thấp hơn, dễ chịu hơn",
+        "Kích thích yếu hơn nhưng khó chịu hơn",
+        "Mật độ dòng điện như nhau, chỉ khác diện tích"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 11,
+      "text": "Co cơ do kích thích điện khác co cơ sinh lý ở điểm nào?",
+      "options": [
+        "Huy động sợi cơ loại I co chậm trước, co cơ diễn ra trơn tru",
+        "Huy động sợi cơ loại II co nhanh, đường kính lớn trước, nhanh mỏi và gây cử động giật cục",
+        "Chỉ huy động sợi cơ loại I nên không gây mỏi",
+        "Huy động đồng thời mọi sợi cơ với lực thấp và chống mỏi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "text": "Hai dòng điện của IFC có tần số 4000 Hz và 4100 Hz. Tần số nhịp (beat frequency) tạo ra là bao nhiêu?",
+      "options": [
+        "4050 Hz",
+        "100 Hz",
+        "8100 Hz",
+        "4100 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "text": "Liệu pháp laser cường độ thấp (LLLT) có đặc điểm nào?",
+      "options": [
+        "Công suất < 0,5 W (500 mW), còn gọi là \"laser lạnh\" vì không gây cảm giác nóng",
+        "Bước sóng > 1064 nm, công suất > 0,5 W",
+        "Laser loại IV ở Hoa Kỳ",
+        "Công suất > 0,5 W, tạo nhiệt trên bề mặt da"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "text": "Khi bắt đầu kéo cột sống cổ, cách tăng trọng lượng kéo nào là đúng?",
+      "options": [
+        "Bắt đầu 10 kg và giữ nguyên trong suốt liệu trình",
+        "Bắt đầu 5 kg, tăng 5 kg mỗi ngày",
+        "Bắt đầu 2,5 kg trong 30 phút, tăng 1 – 1,5 kg mỗi ngày đến khi đạt 1/10 trọng lượng cơ thể",
+        "Bắt đầu ngay với 50% trọng lượng cơ thể"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 15,
+      "text": "Khi kéo cột sống thắt lưng, muốn tác động lên vùng thắt lưng dưới (L3 – L5) thì góc kéo là bao nhiêu?",
+      "options": [
+        "60 – 90°",
+        "30 – 50°",
+        "0 – 10°",
+        "15 – 30°"
+      ],
+      "answer": 1
+    }
+  ]
+}

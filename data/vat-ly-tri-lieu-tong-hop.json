@@ -1,0 +1,1106 @@
+{
+  "title": "Phương Thức Điều Trị Bằng Vật Lý — Tổng hợp (100 câu)",
+  "storageKey": "vatlytrilieu_tonghop_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Tác dụng sinh lý nào sau đây KHÔNG phải của nhiệt nóng?",
+      "options": [
+        "Giãn mạch",
+        "Co mạch và giảm chuyển hóa tại chỗ",
+        "Giảm đau",
+        "Tăng tính đàn hồi của mô liên kết"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của nhiệt nóng?",
+      "options": [
+        "Phụ nữ đang mang thai",
+        "Liệt cứng",
+        "Viêm khớp mãn tính",
+        "Đau vùng thắt lưng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "text": "Khi tắm bồn nước xoáy toàn thân, nhiệt độ nước được duy trì trong khoảng nào?",
+      "options": [
+        "35 – 38,5°C",
+        "37 – 40°C",
+        "30 – 33°C",
+        "40 – 45°C"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "text": "Trường hợp nào sau đây là chỉ định của tắm bồn nước xoáy?",
+      "options": [
+        "Vết thương hở đang chảy máu",
+        "Người bệnh đang sốt cao",
+        "Sẹo kết dính, sẹo phỏng",
+        "Viêm cấp tính có mủ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "text": "Thời gian điều trị một lần tắm bồn Hubbard là bao lâu?",
+      "options": [
+        "5 – 10 phút",
+        "45 – 60 phút",
+        "15 – 20 phút",
+        "30 – 40 phút"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "text": "Túi nhiệt ẩm (túi chứa cát) được ngâm trong thùng nước duy trì ở nhiệt độ nào?",
+      "options": [
+        "45°C (113°F)",
+        "77°C (170°F)",
+        "60°C (140°F)",
+        "100°C (212°F)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "text": "Khi đắp túi nhiệt ẩm, túi được bọc khoảng bao nhiêu lớp khăn?",
+      "options": [
+        "10 – 12 lớp",
+        "6 – 8 lớp (khoảng 1 inch)",
+        "3 – 4 lớp",
+        "1 – 2 lớp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "text": "Đâu là nhược điểm của túi nhiệt ẩm?",
+      "options": [
+        "Khó sử dụng cho vùng mô nhỏ như bàn tay",
+        "Làm nóng quá mức các mô ở sâu",
+        "Diện tích tác động bề mặt quá nhỏ",
+        "Cần máy móc phức tạp, khó sử dụng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 9,
+      "text": "Nhiệt lạnh làm giảm dẫn truyền xung động thần kinh; sự dẫn truyền bắt đầu kém từ mức nhiệt độ nào trở xuống?",
+      "options": [
+        "27°C",
+        "15°C",
+        "37°C",
+        "32°C"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của nhiệt lạnh?",
+      "options": [
+        "Đau cấp ngay sau bong gân",
+        "Sốt cao cần hạ thân nhiệt",
+        "Phù nề ở nông",
+        "Chứng/bệnh Raynaud"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 11,
+      "text": "Chườm đá để giảm đau cấp được thực hiện trong bao lâu?",
+      "options": [
+        "30 phút, lặp lại sau 12 giờ",
+        "5 phút, lặp lại sau 30 phút",
+        "45 – 60 phút liên tục",
+        "15 – 20 phút, lặp lại sau 2 giờ nếu cần"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "text": "Khi chườm đá, nhiệt độ đo qua lớp khăn nên vào khoảng bao nhiêu?",
+      "options": [
+        "5°C (40°F)",
+        "0°C (32°F)",
+        "−5°C (23°F)",
+        "15°C (59°F)"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 13,
+      "text": "Kỹ thuật \"kích thích đá\" được thực hiện như thế nào?",
+      "options": [
+        "Quét đá nhanh 3 – 5 giây trên bụng cơ, theo sau đó là co cơ",
+        "Thoa cục đá lên vùng điều trị cho đến khi thấy hơi tê",
+        "Xịt bình xịt lạnh trong chấn thương thể thao",
+        "Ngâm chi thể vào bồn nước đá tối đa 4 phút"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "text": "Bình xịt lạnh thường được dùng trong trường hợp nào?",
+      "options": [
+        "Kích thích phản xạ gập ở các nhóm cơ phần gần",
+        "Điều trị cứng khớp mãn tính",
+        "Làm mềm mô sẹo kết dính",
+        "Chấn thương thể thao, cần giảm đau nhanh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "text": "Thời gian điều trị tối đa khi ngâm người bệnh vào bồn nước đá là bao lâu?",
+      "options": [
+        "1 phút",
+        "4 phút",
+        "10 phút",
+        "20 phút"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 16,
+      "text": "Thông số nào đúng với kỹ thuật ngâm nóng – lạnh xen kẽ?",
+      "options": [
+        "Nước nóng 40 – 41°C ngâm 3 phút, nước lạnh 10 – 15°C ngâm 1 phút, lặp lại 5 lần",
+        "Nước nóng 40 – 41°C ngâm 1 phút, nước lạnh 10 – 15°C ngâm 3 phút, lặp lại 5 lần",
+        "Nước nóng 45 – 50°C ngâm 1 phút, nước lạnh 0 – 5°C ngâm 3 phút, lặp lại 3 lần",
+        "Nước nóng 37 – 38°C ngâm 5 phút, nước lạnh 20 – 25°C ngâm 5 phút, lặp lại 10 lần"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 17,
+      "text": "Trong quy tắc chống chỉ định nhiệt nóng nông \"ABCDE HOT\", chữ \"D\" là viết tắt của gì?",
+      "options": [
+        "Dermatitis – viêm da",
+        "Diabetes – đái tháo đường",
+        "Dehydration – mất nước",
+        "DVT – huyết khối tĩnh mạch sâu"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 18,
+      "text": "Liệu pháp lạnh nên được sử dụng càng sớm càng tốt trong giai đoạn cấp tính, tức khoảng thời gian nào sau chấn thương?",
+      "options": [
+        "Sau 2 tuần",
+        "Chỉ khi đã hết sưng hoàn toàn",
+        "24 – 48 giờ đầu",
+        "Sau 7 ngày"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "text": "Sáp parafin dùng trong điều trị nóng chảy ở khoảng nhiệt độ nào?",
+      "options": [
+        "30°C – 37°C",
+        "47°C – 65°C",
+        "70°C – 85°C",
+        "90°C – 100°C"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "text": "Vì sao sáp parafin nóng chảy không gây bỏng khi tiếp xúc với da?",
+      "options": [
+        "Sáp chỉ nóng chảy ở nhiệt độ dưới 40°C",
+        "Sáp được pha với nước lạnh trước khi sử dụng",
+        "Sáp có nhiệt dung rất thấp nên nguội đi gần như tức thì",
+        "Sáp đông lại ngay khi chạm da, tạo lớp màng cách nhiệt giữa sáp nóng và da"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "text": "Sáp parafin có tác dụng rất lớn trong việc làm chậm tiến trình mất cảm giác ở giai đoạn đầu của bệnh nào?",
+      "options": [
+        "Bệnh Parkinson",
+        "Bệnh Raynaud",
+        "Bệnh xơ cứng rải rác",
+        "Bệnh Hansen (bệnh phong)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 22,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của sáp parafin?",
+      "options": [
+        "Bong gân mãn tính",
+        "Viêm thấp khớp",
+        "Da nhiễm trùng",
+        "Da nứt nẻ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 23,
+      "text": "Tỷ lệ trung bình giữa dầu khoáng và sáp trong thùng sáp là bao nhiêu?",
+      "options": [
+        "1 : 8",
+        "1 : 2",
+        "1 : 20",
+        "1 : 4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 24,
+      "text": "Sáp parafin cần được khử trùng như thế nào để tránh lây bệnh như ghẻ?",
+      "options": [
+        "Không cần khử trùng vì sáp nóng tự diệt khuẩn",
+        "Đun sôi mỗi ngày (mỗi sáng 20 phút)",
+        "Đun sôi mỗi tháng một lần",
+        "Đun sôi mỗi tuần một lần"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 25,
+      "text": "Khi điều trị bàn tay bằng sáp parafin, kỹ thuật nào là đúng?",
+      "options": [
+        "Nhúng 1 lớp và cử động bàn tay liên tục trong sáp 10 phút",
+        "Nhúng 15 lớp, điều trị 60 phút",
+        "Nhúng khoảng 8 lớp, cuốn giấy dầu và bọc khăn giữ nhiệt, điều trị 20 – 30 phút",
+        "Nhúng 2 lớp rồi để hở, điều trị 5 phút"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 26,
+      "text": "Siêu âm tần số 3 MHz hiệu quả với mô ở độ sâu khoảng bao nhiêu?",
+      "options": [
+        "5 – 8 cm",
+        "Trên 10 cm",
+        "2,5 – 5 cm (mô sâu)",
+        "1 – 2,5 cm (mô nông)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 27,
+      "text": "Mối liên hệ giữa tần số siêu âm và độ xuyên sâu là gì?",
+      "options": [
+        "Tần số càng cao, độ xuyên sâu càng lớn",
+        "Tần số càng thấp, độ xuyên sâu càng lớn",
+        "Tần số không ảnh hưởng đến độ xuyên sâu",
+        "Độ xuyên sâu chỉ phụ thuộc vào thời gian điều trị"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 28,
+      "text": "Siêu âm tần số 1 MHz phù hợp điều trị cấu trúc nào?",
+      "options": [
+        "Gân nông",
+        "Cân gan chân",
+        "Sẹo nông",
+        "Cơ sâu, bao khớp, khớp háng, vùng mông"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 29,
+      "text": "Đầu phát siêu âm có đường kính NHỎ có đặc điểm gì?",
+      "options": [
+        "Chùm tia phân kỳ nhiều hơn, năng lượng tập trung trên diện tích nhỏ, hợp vùng nhỏ hoặc khó tiếp cận",
+        "Không tạo ra chùm tia siêu âm",
+        "Phân bố năng lượng ổn định nhất trên vùng rộng",
+        "Chùm tia đồng đều hơn, vùng điều trị rộng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 30,
+      "text": "Khu vực bức xạ hiệu quả (ERA) của đầu dò siêu âm là gì?",
+      "options": [
+        "Phần của đầu dò thực sự tạo ra sóng âm",
+        "Vùng mô bị nóng lên sau điều trị",
+        "Toàn bộ bề mặt kim loại của đầu dò",
+        "Vùng da được bôi gel dẫn truyền"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 31,
+      "text": "Siêu âm làm mô tăng nhiệt bao nhiêu thì làm tăng độ đàn hồi collagen, tăng kéo giãn mô và giảm cứng khớp?",
+      "options": [
+        "Khoảng 0,5°C",
+        "Khoảng 1°C",
+        "Trên 4°C",
+        "Khoảng 2 – 3°C"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 32,
+      "text": "Tác dụng nào sau đây KHÔNG thuộc hiệu ứng cơ học (phi nhiệt) của siêu âm?",
+      "options": [
+        "Khuếch tán ion và giảm sưng phù",
+        "Tăng độ đàn hồi collagen do mô tăng nhiệt trên 4°C",
+        "Tăng huy động tế bào miễn dịch đến vùng tổn thương",
+        "Tái tạo mạch máu và tăng giải phóng histamin"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 33,
+      "text": "Sóng siêu âm liên tục (chu kỳ xung 100%) chủ yếu tạo hiệu ứng gì và được ứng dụng ở giai đoạn nào?",
+      "options": [
+        "Hiệu ứng cơ học – điều trị giai đoạn bán cấp",
+        "Hiệu ứng phi nhiệt – điều trị sẹo",
+        "Hiệu ứng nhiệt – điều trị giai đoạn mãn tính",
+        "Hiệu ứng cơ học – điều trị giai đoạn cấp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 34,
+      "text": "Siêu âm ngắt đoạn với tỷ lệ xung 1 : 4 tương ứng chu kỳ xung bao nhiêu?",
+      "options": [
+        "50%",
+        "20%",
+        "25%",
+        "33%"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 35,
+      "text": "So với mô cơ, mô giàu collagen như gân tăng nhiệt khi siêu âm như thế nào?",
+      "options": [
+        "Nhanh hơn khoảng 10 lần",
+        "Chậm hơn khoảng 2 lần",
+        "Nhanh hơn khoảng 3 – 4 lần",
+        "Tương đương mô cơ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 36,
+      "text": "Trong kỹ thuật điều trị siêu âm, đầu dò được di chuyển liên tục với tốc độ khoảng bao nhiêu?",
+      "options": [
+        "Khoảng 4 cm/giây",
+        "Giữ cố định đầu dò, không di chuyển",
+        "Khoảng 1 cm/giây",
+        "Khoảng 10 cm/giây"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 37,
+      "text": "Theo kỹ thuật điều trị siêu âm, diện tích khu vực điều trị nên như thế nào so với ERA?",
+      "options": [
+        "Nhỏ hơn 1/2 diện tích ERA",
+        "Khoảng 5 – 6 lần diện tích ERA",
+        "Không quá 2 lần diện tích ERA",
+        "Khoảng 10 lần diện tích ERA"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 38,
+      "text": "Một đợt điều trị siêu âm thường không nên kéo dài quá bao lâu?",
+      "options": [
+        "3 ngày",
+        "2 tháng",
+        "6 tháng",
+        "2 tuần"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 39,
+      "text": "Liều siêu âm rất thấp hỗ trợ liền xương bắt đầu từ 1 ngày sau mổ là gì?",
+      "options": [
+        "3,0 W/cm², liên tục 100%, 10 phút mỗi ngày",
+        "1,5 – 2,5 W/cm², liên tục 100%, 5 phút mỗi ngày",
+        "0,15 W/cm², xung 20%, 20 phút mỗi ngày, kéo dài 2 – 4 tuần",
+        "1,0 W/cm², xung 50%, 30 phút mỗi ngày"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 40,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của siêu âm điều trị?",
+      "options": [
+        "Viêm gân",
+        "Sẹo kết dính sau phẫu thuật",
+        "Đặt đầu dò lên đầu xương đang tăng trưởng",
+        "Vùng có đinh, vít, nẹp kim loại"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 41,
+      "text": "Vì sao siêu âm cần cực kỳ thận trọng ở phụ nữ mang thai?",
+      "options": [
+        "Tăng thân nhiệt của mẹ có thể gây bất thường thai nhi như dị tật ống thần kinh, tật đầu nhỏ",
+        "Gel siêu âm gây dị ứng cho thai nhi",
+        "Siêu âm làm lỏng vít và nẹp kim loại",
+        "Siêu âm tạo ra bức xạ ion hóa"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 42,
+      "text": "Khi dùng siêu âm đưa thuốc chống viêm (như dexamethasone) vào mô, thuốc được trộn vào gel theo tỷ lệ nào và dùng chế độ nào?",
+      "options": [
+        "Tỷ lệ 1 : 1, liên tục 100%",
+        "Tỷ lệ 1 : 20, liên tục 100%",
+        "Tỷ lệ 1 : 8, xung 50%",
+        "Tỷ lệ 1 : 4, xung 20%"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 43,
+      "text": "Theo bảng chế độ siêu âm theo giai đoạn bệnh, giai đoạn cấp tính dùng chế độ nào?",
+      "options": [
+        "Xung 50% (pulsed 50%)",
+        "Liên tục 100%",
+        "Xung 80%",
+        "Xung 20% (pulsed 20%)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 44,
+      "text": "Phương pháp điện dung (capacitive) trong sóng ngắn sử dụng loại điện cực nào?",
+      "options": [
+        "Dây cáp hoặc trống điện (drum)",
+        "Đầu dò tinh thể thạch anh",
+        "Điện cực dán tự dính đặt trên điểm vận động",
+        "Tụ điện (air space plates) hoặc điện cực dạng đệm/đĩa"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 45,
+      "text": "Với phương pháp điện dung, đặt điện cực đồng diện (coplanar) thì nhiệt phát sinh lớn nhất ở đâu?",
+      "options": [
+        "Đều nhau ở mọi lớp mô",
+        "Lớp mô sâu",
+        "Lớp mô nông",
+        "Không phát sinh nhiệt trong mô"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 46,
+      "text": "Khi đặt điện cực đồng diện, khoảng cách D giữa hai điện cực (đường kính D1, D2) phải thỏa điều kiện nào?",
+      "options": [
+        "D < (D1 + D2)/2",
+        "D > D1 + D2",
+        "D < D1",
+        "D = D1 = D2"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 47,
+      "text": "Trong phương pháp điện dung, khoảng cách giữa điện cực và da người bệnh nên như thế nào?",
+      "options": [
+        "Càng lớn càng tốt (trong giới hạn công suất máy) để đạt nhiệt sâu và hạn chế nóng bề mặt",
+        "Không ảnh hưởng đến sự phân bố nhiệt",
+        "Càng nhỏ càng tốt, áp sát điện cực lên da",
+        "Luôn cố định đúng 10 cm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 48,
+      "text": "So với sóng ngắn dạng xung (PSWD), sóng ngắn liên tục (CSWD) có đặc điểm gì?",
+      "options": [
+        "Được sử dụng phổ biến nhất trên lâm sàng hiện nay",
+        "Sinh nhiệt ít hơn PSWD",
+        "Sinh nhiệt lớn hơn và gây bức xạ lạc chỗ nhiều hơn",
+        "Không ảnh hưởng đến người điều trị"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 49,
+      "text": "Ba yếu tố quyết định mức độ nhiệt mà thiết bị sóng ngắn dạng xung (PSWD) tạo ra là gì?",
+      "options": [
+        "Độ rộng xung, tốc độ (tần số) xung và công suất",
+        "Kích thước ERA, tốc độ đầu dò và loại gel",
+        "Tần số sóng mang, góc kéo và thời gian",
+        "Bước sóng, mật độ năng lượng và khoảng cách đầu dò"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 50,
+      "text": "Thời gian điều trị sóng ngắn ở giai đoạn bán cấp là bao lâu?",
+      "options": [
+        "30 – 45 phút",
+        "5 – 10 phút",
+        "10 – 15 phút",
+        "15 – 20 phút"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 51,
+      "text": "Theo bảng liều lượng sóng ngắn, liều độ III (cảm giác ấm vừa) tương ứng mức tăng nhiệt trong mô và cường độ PSWD trung bình nào?",
+      "options": [
+        "Tăng 1°C – 12 W",
+        "Tăng 4°C – 48 W",
+        "Không tăng nhiệt – không áp dụng",
+        "Tăng 2°C – 24 W"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 52,
+      "text": "Nguyên nhân nào có thể gây phỏng nhiệt khi điều trị sóng ngắn?",
+      "options": [
+        "Dùng cường độ đủ gây cảm giác ấm dễ chịu",
+        "Dùng khăn để thấm mồ hôi",
+        "Da người bệnh chạm vào dây điện trần",
+        "Người điều trị đứng cách máy 1 – 2 m"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 53,
+      "text": "Người điều trị nên đứng cách thiết bị thấu nhiệt sóng ngắn LIÊN TỤC ít nhất bao xa?",
+      "options": [
+        "30 – 50 cm",
+        "10 – 20 cm",
+        "1 – 2 m",
+        "3 – 4 m"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 54,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của thấu nhiệt sóng ngắn?",
+      "options": [
+        "Chấn thương phần mềm bán cấp",
+        "Co thắt cơ mãn tính",
+        "Có bản nẹp, đinh, vít kim loại cấy ghép tại vùng điều trị",
+        "Co rút mô mềm cần kéo giãn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 55,
+      "text": "Vùng điều trị vừa chiếu tia X hoặc bức xạ ion hóa trong vòng bao lâu thì chống chỉ định sóng ngắn?",
+      "options": [
+        "2 tuần",
+        "6 tháng",
+        "24 giờ",
+        "10 năm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 56,
+      "text": "Lý thuyết cổng kiểm soát đau (Gate Control Theory) do ai đề xuất và vào năm nào?",
+      "options": [
+        "Carl Reichenbach, thế kỷ 19",
+        "Han và cộng sự, năm 1991",
+        "Ronald Melzack và Patrick Wall, năm 1965",
+        "Dr. Nemec, năm 1950"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 57,
+      "text": "Sợi C có đặc điểm nào sau đây?",
+      "options": [
+        "Myelin mỏng, dẫn truyền nhanh, truyền đau nhói rõ ràng",
+        "Myelin dày, có thụ thể kéo căng nằm trong thoi cơ",
+        "Myelin dày, dẫn truyền rất nhanh, truyền cảm giác sờ chạm",
+        "Không myelin, dẫn truyền chậm, truyền đau âm ỉ kéo dài"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 58,
+      "text": "Theo lý thuyết cổng, kích thích không đau (xoa, rung) làm giảm đau nhờ hoạt hóa loại sợi thần kinh nào?",
+      "options": [
+        "Sợi 1b (cơ quan Golgi)",
+        "Sợi A-delta (Aδ)",
+        "Sợi C",
+        "Sợi A-beta (Aβ)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 59,
+      "text": "TENS tần số cao (TENS thông thường) sử dụng tần số nào?",
+      "options": [
+        "1 – 4 Hz",
+        "Dưới 10 Hz",
+        "4000 Hz",
+        "Trên 50 Hz (thường 100 – 150 Hz)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 60,
+      "text": "Lưu ý lâm sàng nào đúng về caffeine khi điều trị TENS?",
+      "options": [
+        "Không nên uống caffeine trong 6 giờ trước khi điều trị vì có thể ngăn tác dụng giảm đau",
+        "Caffeine không ảnh hưởng đến tác dụng của TENS",
+        "Chỉ cần ngưng caffeine 30 phút trước khi điều trị",
+        "Nên uống cà phê trước khi điều trị để tăng tác dụng giảm đau"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 61,
+      "text": "TENS tần số thấp kiểm soát đau chủ yếu theo cơ chế nào?",
+      "options": [
+        "Đóng cổng đau qua hoạt hóa sợi Aβ",
+        "Kích thích sản xuất và giải phóng endorphin, enkephalin",
+        "Làm nóng mô sâu",
+        "Gây co mạch, giảm phù nề"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 62,
+      "text": "Không nên áp dụng TENS tần số thấp lâu hơn bao nhiêu phút mỗi lần, vì có thể gây đau cơ khởi phát muộn?",
+      "options": [
+        "90 phút",
+        "15 phút",
+        "45 phút",
+        "2 giờ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 63,
+      "text": "TENS dạng xung bao (burst) có đặc điểm nào?",
+      "options": [
+        "Xung tần số cao (khoảng 70 – 100 Hz) được phát theo chuỗi ở tần số thấp (1 – 4 Hz)",
+        "Chỉ phát xung đơn tần số 100 – 150 Hz liên tục",
+        "Dòng một chiều liên tục không có xung",
+        "Dùng hai dòng trung tần 4000 Hz giao thoa nhau"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 64,
+      "text": "Với cùng một cường độ đầu ra, điện cực NHỎ so với điện cực lớn có đặc điểm gì?",
+      "options": [
+        "Mật độ dòng điện cao hơn, khó chịu hơn và kích thích mạnh hơn",
+        "Mật độ dòng điện thấp hơn, dễ chịu hơn",
+        "Kích thích yếu hơn nhưng khó chịu hơn",
+        "Mật độ dòng điện như nhau, chỉ khác diện tích"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 65,
+      "text": "Khi đặt điện cực TENS, các điện cực phải cách nhau tối thiểu bao nhiêu?",
+      "options": [
+        "0,5 cm",
+        "25 cm",
+        "2,5 cm",
+        "10 cm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 66,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của TENS?",
+      "options": [
+        "Đau sau zona",
+        "Đau chi ma",
+        "Đau sau phẫu thuật",
+        "Đặt điện cực trên vùng xoang động mạch cảnh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 67,
+      "text": "Không vận hành thiết bị kích thích điện trong phạm vi bao xa khi trong phòng có máy thấu nhiệt hoặc nguồn bức xạ điện từ khác?",
+      "options": [
+        "50 cm",
+        "1 m",
+        "20 m",
+        "5 m"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 68,
+      "text": "Tần số kích thích thường dùng của NMES là bao nhiêu?",
+      "options": [
+        "100 – 150 Hz",
+        "20 – 50 Hz",
+        "1 – 4 Hz",
+        "4000 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 69,
+      "text": "Khi kích thích điện thần kinh – cơ (NMES), tỷ lệ thời gian BẬT : TẮT phải được đặt như thế nào?",
+      "options": [
+        "Thời gian tắt bằng thời gian bật",
+        "Thời gian tắt bằng một nửa thời gian bật",
+        "Không cần thời gian tắt",
+        "Thời gian tắt gấp 3 lần thời gian bật"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 70,
+      "text": "Sợi cơ loại I có đặc điểm nào?",
+      "options": [
+        "Co nhanh – khỏe, màu trắng",
+        "Co chậm – bền, màu đỏ",
+        "Trung gian, màu xám",
+        "Co nhanh – bền, màu đỏ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 71,
+      "text": "Co cơ do kích thích điện khác co cơ sinh lý ở điểm nào?",
+      "options": [
+        "Huy động sợi cơ loại I co chậm trước, co cơ diễn ra trơn tru",
+        "Huy động sợi cơ loại II co nhanh, đường kính lớn trước, nhanh mỏi và gây cử động giật cục",
+        "Chỉ huy động sợi cơ loại I nên không gây mỏi",
+        "Huy động đồng thời mọi sợi cơ với lực thấp và chống mỏi"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 72,
+      "text": "Trường hợp nào sau đây là CHỈ định của NMES?",
+      "options": [
+        "Người bệnh mang máy tạo nhịp tim",
+        "Bệnh mạch máu ngoại vi",
+        "Vùng mô đang nhiễm trùng",
+        "Ngăn ngừa teo cơ ở người bệnh bất động"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 73,
+      "text": "Khi đặt điện cực NMES kiểu đơn cực cho cơ mục tiêu, điện cực được bố trí như thế nào?",
+      "options": [
+        "Cực dương (+) đặt trên điểm vận động, cực âm đặt trên khớp",
+        "Cực âm (–) đặt trên điểm vận động của cơ mục tiêu",
+        "Cả hai điện cực đặt trên khớp gần cơ",
+        "Cả hai điện cực đặt trên gân bám tận của cơ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 74,
+      "text": "Dr. Nemec áp dụng hiện tượng sóng giao thoa vào điều trị từ năm nào?",
+      "options": [
+        "2010",
+        "1950",
+        "1930",
+        "1965"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 75,
+      "text": "Vì sao dòng điện tần số trung bình trong IFC xuyên qua da dễ chịu hơn?",
+      "options": [
+        "Vì cường độ luôn dưới 1 mA",
+        "Vì chỉ kích thích sợi cơ loại I",
+        "Vì dòng điện không đi vào mô sâu",
+        "Vì liên quan đến điện trở da (trở kháng) thấp hơn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 76,
+      "text": "Tần số sóng mang (tần số nội tại) thường dùng của dòng giao thoa IFC là bao nhiêu?",
+      "options": [
+        "100 Hz",
+        "4000 Hz",
+        "50 Hz",
+        "1 MHz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 77,
+      "text": "Tần số nhịp (beat frequency) của dòng giao thoa nằm trong khoảng nào?",
+      "options": [
+        "4000 – 4150 Hz",
+        "1 – 150 Hz",
+        "0,01 – 0,5 Hz",
+        "200 – 500 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 78,
+      "text": "Hai dòng điện của IFC có tần số 4000 Hz và 4100 Hz. Tần số nhịp (beat frequency) tạo ra là bao nhiêu?",
+      "options": [
+        "4050 Hz",
+        "100 Hz",
+        "8100 Hz",
+        "4100 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 79,
+      "text": "Chế độ dạng sóng IFC nào rất nhẹ và dễ dung nạp nhất cho người bệnh giai đoạn cấp tính?",
+      "options": [
+        "Chế độ 3 – sóng tam giác, đạt từ gốc đến phổ trong 6 giây",
+        "Chế độ 1 – sóng hình chữ nhật, tần số duy trì 1 giây",
+        "Chế độ 4 – sóng sin, tần số duy trì 10 giây",
+        "Chế độ 2 – sóng hình thang, tần số duy trì 5 giây"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 80,
+      "text": "Trường hợp nào sau đây là CHỈ định của dòng giao thoa (IFC)?",
+      "options": [
+        "Không kiềm chế nước tiểu",
+        "Lao, nhiễm trùng, sốt",
+        "Trẻ em",
+        "Người có đặt máy tạo nhịp"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 81,
+      "text": "LASER là viết tắt của cụm từ nào?",
+      "options": [
+        "Light Amplification by Spontaneous Emission of Radiation",
+        "Light Absorption by Stimulated Emission of Radiation",
+        "Light Amplification by Stimulated Emission of Radiation",
+        "Low Amplitude Stimulation by Electrical Radiation"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 82,
+      "text": "Ánh sáng laser có những đặc điểm nào?",
+      "options": [
+        "Đa sắc, phân kỳ và không kết hợp",
+        "Đơn sắc, phân kỳ và không kết hợp",
+        "Đa sắc, chuẩn trực và kết hợp",
+        "Đơn sắc, chuẩn trực và kết hợp"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 83,
+      "text": "Liệu pháp laser cường độ thấp (LLLT) có đặc điểm nào?",
+      "options": [
+        "Công suất < 0,5 W (500 mW), còn gọi là \"laser lạnh\" vì không gây cảm giác nóng",
+        "Bước sóng > 1064 nm, công suất > 0,5 W",
+        "Laser loại IV ở Hoa Kỳ",
+        "Công suất > 0,5 W, tạo nhiệt trên bề mặt da"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 84,
+      "text": "Bước sóng của LLLT dùng trong điều trị các rối loạn cơ xương nằm trong khoảng nào?",
+      "options": [
+        "Khoảng 632 – 904 nm",
+        "100 – 200 nm",
+        "Trên 1064 nm",
+        "4000 – 4150 nm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 85,
+      "text": "Ở người bệnh động kinh nhạy cảm ánh sáng, ánh sáng nhìn thấy dạng xung tần số thấp dưới bao nhiêu có thể gây cơn động kinh?",
+      "options": [
+        "1000 Hz",
+        "30 Hz",
+        "100 Hz",
+        "4000 Hz"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 86,
+      "text": "Nhận định nào ĐÚNG về an toàn khi điều trị bằng laser?",
+      "options": [
+        "Laser cường độ thấp an toàn khi chiếu thẳng vào mắt",
+        "Nên đặt máy laser ở nơi nhiều người qua lại để dễ theo dõi",
+        "Dùng kính bảo hộ không đúng cách còn nguy hiểm hơn không dùng, vì tạo cảm giác an toàn sai lầm",
+        "Tia laser phản xạ từ bề mặt gương không gây hại"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 87,
+      "text": "Khi kéo cột sống cổ ở tư thế cổ gập, lực kéo tác động như thế nào?",
+      "options": [
+        "Lớn nhất lên mặt khớp và lỗ gian đốt sống, chủ yếu vùng cổ thấp C3 – C7",
+        "Chủ yếu tác động lên cột sống thắt lưng",
+        "Lớn nhất lên đĩa đệm, chủ yếu vùng cổ cao C1 – C2",
+        "Chỉ tác động lên cơ thang"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 88,
+      "text": "Khi kéo cột sống cổ, trọng lượng kéo bằng bao nhiêu phần trăm trọng lượng cơ thể được ghi nhận hiệu quả cao nhất trên lâm sàng?",
+      "options": [
+        "25%",
+        "10%",
+        "50%",
+        "75%"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 89,
+      "text": "Khi bắt đầu kéo cột sống cổ, cách tăng trọng lượng kéo nào là đúng?",
+      "options": [
+        "Bắt đầu 10 kg và giữ nguyên trong suốt liệu trình",
+        "Bắt đầu 5 kg, tăng 5 kg mỗi ngày",
+        "Bắt đầu 2,5 kg trong 30 phút, tăng 1 – 1,5 kg mỗi ngày đến khi đạt 1/10 trọng lượng cơ thể",
+        "Bắt đầu ngay với 50% trọng lượng cơ thể"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 90,
+      "text": "Vấn đề thoát vị đĩa đệm đáp ứng tốt hơn với chế độ kéo nào?",
+      "options": [
+        "Thời gian giữ ngắn (10s/10s)",
+        "Kéo liên tục với lực tối đa ngay từ đầu",
+        "Không đáp ứng với kéo cột sống",
+        "Thời gian giữ dài (60s/20s) hoặc kéo tĩnh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 91,
+      "text": "Hầu hết các tác giả khuyến cáo thời gian điều trị kéo cột sống trung bình là bao lâu?",
+      "options": [
+        "45 – 60 phút",
+        "90 phút",
+        "2 – 5 phút",
+        "15 – 30 phút"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 92,
+      "text": "Khi kéo cột sống cổ ở người bệnh có răng giả, cần lưu ý gì?",
+      "options": [
+        "Đặt răng giả đúng vị trí khi kéo để tránh lệch trục ảnh hưởng khớp thái dương hàm",
+        "Luôn tháo răng giả trước khi kéo",
+        "Tăng gấp đôi lực kéo để bù cho răng giả",
+        "Răng giả là chống chỉ định tuyệt đối của kéo cổ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 93,
+      "text": "Tư thế kéo cột sống thắt lưng nào được khuyên dùng cho người bệnh thoát vị đĩa đệm?",
+      "options": [
+        "Nằm nghiêng, co gối",
+        "Nằm sấp, lưng ưỡn nhẹ",
+        "Nằm ngửa, lưng thẳng",
+        "Ngồi, lưng gập"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 94,
+      "text": "Khi kéo cột sống thắt lưng, trọng lượng kéo tối thiểu để có hiệu quả lâm sàng là bao nhiêu?",
+      "options": [
+        "Khoảng 1/4 trọng lượng cơ thể (dưới 20% không hiệu quả)",
+        "Khoảng 10% trọng lượng cơ thể",
+        "Trên 75% trọng lượng cơ thể",
+        "Khoảng 5% trọng lượng cơ thể"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 95,
+      "text": "Lực kéo cột sống không được vượt quá bao nhiêu phần trăm trọng lượng cơ thể người bệnh?",
+      "options": [
+        "10%",
+        "100%",
+        "50%",
+        "25%"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 96,
+      "text": "Khi kéo cột sống thắt lưng, muốn tác động lên vùng thắt lưng dưới (L3 – L5) thì góc kéo là bao nhiêu?",
+      "options": [
+        "60 – 90°",
+        "30 – 50°",
+        "0 – 10°",
+        "15 – 30°"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 97,
+      "text": "Khi kéo cột sống ở chế độ ngắt đoạn, lực kéo tối thiểu nên được đặt như thế nào?",
+      "options": [
+        "Bằng đúng lực kéo tối đa",
+        "Đưa lực tối thiểu về 0 kg giữa các chu kỳ",
+        "Khoảng 50% lực kéo tối đa hoặc ít hơn, không đưa về 0 kg",
+        "Khoảng 90% lực kéo tối đa"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 98,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của kéo cột sống?",
+      "options": [
+        "Hẹp khoảng gian đốt sống",
+        "Gãy xương không vững hoặc chèn ép tủy",
+        "Co thắt cơ cạnh sống",
+        "Thoát vị đĩa đệm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 99,
+      "text": "Theo dõi huyết áp khi kéo cột sống cổ: trường hợp nào KHÔNG được phép tiếp tục điều trị?",
+      "options": [
+        "Huyết áp tâm thu và tâm trương tăng 10 mmHg hoặc nhịp tim tăng 10 nhịp/phút",
+        "Người bệnh có tăng huyết áp được kiểm soát tốt bằng thuốc",
+        "Huyết áp lúc nghỉ dưới 120/80 mmHg",
+        "Nhịp tim giảm 2 nhịp/phút sau khi kéo"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 100,
+      "text": "Vì sao kéo cột sống khó cải thiện triệu chứng ở người bệnh thoát vị đĩa đệm có mảnh rời?",
+      "options": [
+        "Mảnh rời làm lực kéo tăng gấp đôi",
+        "Mảnh rời luôn tự tiêu sau buổi kéo đầu tiên",
+        "Mảnh rời chỉ đáp ứng với kéo liên tục cường độ tối đa",
+        "Kéo cột sống không thể thay đổi vị trí của mảnh rời"
+      ],
+      "answer": 3
+    }
+  ]
+}

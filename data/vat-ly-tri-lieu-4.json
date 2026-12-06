@@ -1,0 +1,171 @@
+{
+  "title": "Phương Thức Điều Trị Bằng Vật Lý — Đề 4 (15 câu)",
+  "storageKey": "vatlytrilieu4_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Túi nhiệt ẩm (túi chứa cát) được ngâm trong thùng nước duy trì ở nhiệt độ nào?",
+      "options": [
+        "45°C (113°F)",
+        "77°C (170°F)",
+        "60°C (140°F)",
+        "100°C (212°F)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "text": "Chườm đá để giảm đau cấp được thực hiện trong bao lâu?",
+      "options": [
+        "30 phút, lặp lại sau 12 giờ",
+        "5 phút, lặp lại sau 30 phút",
+        "45 – 60 phút liên tục",
+        "15 – 20 phút, lặp lại sau 2 giờ nếu cần"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "text": "Liệu pháp lạnh nên được sử dụng càng sớm càng tốt trong giai đoạn cấp tính, tức khoảng thời gian nào sau chấn thương?",
+      "options": [
+        "Sau 2 tuần",
+        "Chỉ khi đã hết sưng hoàn toàn",
+        "24 – 48 giờ đầu",
+        "Sau 7 ngày"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "text": "Khi điều trị bàn tay bằng sáp parafin, kỹ thuật nào là đúng?",
+      "options": [
+        "Nhúng 1 lớp và cử động bàn tay liên tục trong sáp 10 phút",
+        "Nhúng 15 lớp, điều trị 60 phút",
+        "Nhúng khoảng 8 lớp, cuốn giấy dầu và bọc khăn giữ nhiệt, điều trị 20 – 30 phút",
+        "Nhúng 2 lớp rồi để hở, điều trị 5 phút"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "text": "Trong kỹ thuật điều trị siêu âm, đầu dò được di chuyển liên tục với tốc độ khoảng bao nhiêu?",
+      "options": [
+        "Khoảng 4 cm/giây",
+        "Giữ cố định đầu dò, không di chuyển",
+        "Khoảng 1 cm/giây",
+        "Khoảng 10 cm/giây"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "text": "Một đợt điều trị siêu âm thường không nên kéo dài quá bao lâu?",
+      "options": [
+        "3 ngày",
+        "2 tháng",
+        "6 tháng",
+        "2 tuần"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 7,
+      "text": "Trong phương pháp điện dung, khoảng cách giữa điện cực và da người bệnh nên như thế nào?",
+      "options": [
+        "Càng lớn càng tốt (trong giới hạn công suất máy) để đạt nhiệt sâu và hạn chế nóng bề mặt",
+        "Không ảnh hưởng đến sự phân bố nhiệt",
+        "Càng nhỏ càng tốt, áp sát điện cực lên da",
+        "Luôn cố định đúng 10 cm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "text": "Trường hợp nào sau đây là CHỐNG chỉ định của thấu nhiệt sóng ngắn?",
+      "options": [
+        "Chấn thương phần mềm bán cấp",
+        "Co thắt cơ mãn tính",
+        "Có bản nẹp, đinh, vít kim loại cấy ghép tại vùng điều trị",
+        "Co rút mô mềm cần kéo giãn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "text": "TENS tần số cao (TENS thông thường) sử dụng tần số nào?",
+      "options": [
+        "1 – 4 Hz",
+        "Dưới 10 Hz",
+        "4000 Hz",
+        "Trên 50 Hz (thường 100 – 150 Hz)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 10,
+      "text": "Khi đặt điện cực TENS, các điện cực phải cách nhau tối thiểu bao nhiêu?",
+      "options": [
+        "0,5 cm",
+        "25 cm",
+        "2,5 cm",
+        "10 cm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 11,
+      "text": "Khi đặt điện cực NMES kiểu đơn cực cho cơ mục tiêu, điện cực được bố trí như thế nào?",
+      "options": [
+        "Cực dương (+) đặt trên điểm vận động, cực âm đặt trên khớp",
+        "Cực âm (–) đặt trên điểm vận động của cơ mục tiêu",
+        "Cả hai điện cực đặt trên khớp gần cơ",
+        "Cả hai điện cực đặt trên gân bám tận của cơ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "text": "Chế độ dạng sóng IFC nào rất nhẹ và dễ dung nạp nhất cho người bệnh giai đoạn cấp tính?",
+      "options": [
+        "Chế độ 3 – sóng tam giác, đạt từ gốc đến phổ trong 6 giây",
+        "Chế độ 1 – sóng hình chữ nhật, tần số duy trì 1 giây",
+        "Chế độ 4 – sóng sin, tần số duy trì 10 giây",
+        "Chế độ 2 – sóng hình thang, tần số duy trì 5 giây"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 13,
+      "text": "Bước sóng của LLLT dùng trong điều trị các rối loạn cơ xương nằm trong khoảng nào?",
+      "options": [
+        "Khoảng 632 – 904 nm",
+        "100 – 200 nm",
+        "Trên 1064 nm",
+        "4000 – 4150 nm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "text": "Vấn đề thoát vị đĩa đệm đáp ứng tốt hơn với chế độ kéo nào?",
+      "options": [
+        "Thời gian giữ ngắn (10s/10s)",
+        "Kéo liên tục với lực tối đa ngay từ đầu",
+        "Không đáp ứng với kéo cột sống",
+        "Thời gian giữ dài (60s/20s) hoặc kéo tĩnh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "text": "Tư thế kéo cột sống thắt lưng nào được khuyên dùng cho người bệnh thoát vị đĩa đệm?",
+      "options": [
+        "Nằm nghiêng, co gối",
+        "Nằm sấp, lưng ưỡn nhẹ",
+        "Nằm ngửa, lưng thẳng",
+        "Ngồi, lưng gập"
+      ],
+      "answer": 1
+    }
+  ]
+}
