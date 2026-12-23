@@ -1,0 +1,726 @@
+{
+  "title": "Chẩn Đoán Hình Ảnh — Đề 1",
+  "storageKey": "chandoanhinhanh1_quiz_progress",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Trong ống phát tia X, tia X được tạo ra khi nào?",
+      "options": [
+        "Dược chất phóng xạ tập trung và phân rã tại mô đích",
+        "Tinh thể trong đầu dò bị nén và giãn theo dòng điện xoay chiều",
+        "Proton hydro trở về trạng thái cân bằng khi tắt sóng radio",
+        "Electron được gia tốc từ cathode va đập vào target ở anode"
+      ],
+      "answer": 3,
+      "explain": "Cathode nóng lên giải phóng electron, điện áp gia tốc electron đập vào target ở anode và sinh ra tia X. Ba đáp án còn lại lần lượt là nguyên lý của MRI, y học hạt nhân và siêu âm. (slide 33 · CLO1)"
+    },
+    {
+      "id": 2,
+      "text": "Thông số kV của ống X-quang quyết định điều gì?",
+      "options": [
+        "Năng lượng và khả năng xuyên thấu của tia X",
+        "Khoảng cách từ nguồn phát tia đến detector",
+        "Số lượng electron được giải phóng từ cathode",
+        "Kích thước vùng cơ thể được chiếu tia"
+      ],
+      "answer": 0,
+      "explain": "kV quyết định năng lượng và khả năng xuyên thấu. mA mới quyết định số lượng electron và số lượng tia X. Mẹo: kV là \"mạnh\", mA là \"nhiều\". (slide 33 · CLO1)"
+    },
+    {
+      "id": 3,
+      "text": "Điểm khác nhau cơ bản giữa ảnh CT và ảnh X-quang thường quy là gì?",
+      "options": [
+        "CT dùng từ trường và sóng radio, X-quang dùng tia X đi qua cơ thể",
+        "CT không dùng bức xạ ion hóa, X-quang có dùng bức xạ ion hóa",
+        "CT cho ảnh lát cắt tái tạo từ nhiều góc, X-quang cho ảnh 2D chồng lấp",
+        "CT cho ảnh 2D chồng lấp, X-quang cho ảnh lát cắt tái tạo từ nhiều góc"
+      ],
+      "answer": 2,
+      "explain": "Nguồn tia X của CT quay quanh cơ thể, máy tính tái tạo thành ảnh lát cắt, dựng được đa mặt phẳng và 3D. Cả CT và X-quang đều dùng tia X, tức là đều có bức xạ ion hóa. (slide 107 · CLO1)"
+    },
+    {
+      "id": 4,
+      "text": "MRI tạo ảnh chủ yếu dựa trên tín hiệu của thành phần nào trong cơ thể?",
+      "options": [
+        "Proton hydro trong nước và mỡ",
+        "Không khí trong phổi và trong ruột",
+        "Canxi trong vỏ xương và bè xương",
+        "Dược chất phóng xạ trong máu"
+      ],
+      "answer": 0,
+      "explain": "Từ trường mạnh và sóng radio tác động lên proton hydro, chủ yếu nằm trong nước và mỡ. Khi tắt sóng radio, proton phát tín hiệu để máy dựng hình. (slide 125, 126 · CLO1)"
+    },
+    {
+      "id": 5,
+      "text": "Trên chuỗi xung T2W của MRI, dịch và phù nề có đặc điểm gì?",
+      "options": [
+        "Bị xóa mất tín hiệu",
+        "Có tín hiệu sáng",
+        "Có tín hiệu giống vỏ xương",
+        "Có tín hiệu tối"
+      ],
+      "answer": 1,
+      "explain": "T2W nhạy với dịch: dịch và phù có tín hiệu sáng, nên dễ thấy viêm, phù tủy xương, tổn thương dây chằng và sụn. Trên T1W thì ngược lại, dịch tối và mỡ sáng. (slide 125 · CLO1)"
+    },
+    {
+      "id": 6,
+      "text": "Người bệnh nào cần thận trọng hoặc có thể chống chỉ định chụp MRI?",
+      "options": [
+        "Người nghi thoát vị đĩa đệm thắt lưng",
+        "Người đã chụp MRI nhiều lần trước đó",
+        "Người mang thiết bị kim loại trong cơ thể",
+        "Người cần khảo sát sụn chêm và dây chằng"
+      ],
+      "answer": 2,
+      "explain": "Bài giảng nêu hai điều cần thận trọng: thiết bị kim loại và sợ không gian kín. MRI không có bức xạ ion hóa nên chụp lặp lại được. Đĩa đệm, sụn chêm, dây chằng là chỉ định tốt của MRI. (slide 127 · CLO1)"
+    },
+    {
+      "id": 7,
+      "text": "Hình ảnh siêu âm được tạo ra nhờ hiện tượng nào?",
+      "options": [
+        "Proton hydro phát tín hiệu khi trở về trạng thái cân bằng trong từ trường",
+        "Dược chất phóng xạ tập trung chọn lọc tại mô theo đặc tính chuyển hóa",
+        "Sóng âm phản xạ tại mặt phân cách giữa các mô có trở kháng âm khác nhau",
+        "Tia X suy giảm khác nhau khi đi qua các mô có mật độ và độ dày khác nhau"
+      ],
+      "answer": 2,
+      "explain": "Đầu dò phát sóng âm tần số cao (5–15 MHz cho cơ xương khớp), sóng phản xạ tại mặt phân cách mô rồi được dựng hình theo thời gian thực. (slide 140 · CLO1)"
+    },
+    {
+      "id": 8,
+      "text": "Đâu là hạn chế của siêu âm cơ xương khớp?",
+      "options": [
+        "Không khảo sát được cấu trúc trong xương và vùng sâu bị xương che khuất",
+        "Chi phí cao hơn CT và MRI, thiết bị cồng kềnh nên khó di chuyển",
+        "Gây nhiễm xạ nên không thể theo dõi lặp lại nhiều lần trên một người bệnh",
+        "Không khảo sát được gân cơ trong lúc người bệnh đang cử động khớp"
+      ],
+      "answer": 0,
+      "explain": "Siêu âm còn hai hạn chế nữa: phụ thuộc kinh nghiệm người làm và trường quan sát hẹp. Ba đáp án kia nói ngược với ưu điểm của siêu âm: không nhiễm xạ, khảo sát động, chi phí thấp và gọn nhẹ. (slide 141 · CLO1)"
+    },
+    {
+      "id": 9,
+      "text": "Hình ảnh y học hạt nhân phản ánh chủ yếu điều gì?",
+      "options": [
+        "Hình thái giải phẫu chi tiết của mô",
+        "Độ dày và độ liên tục của vỏ xương",
+        "Chức năng và chuyển hóa của mô",
+        "Khả năng phản xạ sóng âm của mô"
+      ],
+      "answer": 2,
+      "explain": "Dược chất phóng xạ tập trung theo đặc tính chuyển hóa, SPECT hoặc PET thu bức xạ phát ra. Vì vậy ảnh cho biết chức năng hơn là hình thái. (slide 146 · CLO1)"
+    },
+    {
+      "id": 10,
+      "text": "So với MRI, ưu điểm của CT là gì?",
+      "options": [
+        "Khảo sát sụn khớp và dây chằng tốt hơn",
+        "Không dùng bức xạ ion hóa nên an toàn hơn",
+        "Khảo sát tủy sống và rễ thần kinh tốt hơn",
+        "Khảo sát vỏ xương chi tiết hơn và chụp nhanh hơn"
+      ],
+      "answer": 3,
+      "explain": "CT rất tốt cho xương và chụp nhanh. MRI chụp lâu hơn, thấy vỏ xương kém hơn, nhưng vượt trội về mô mềm, thần kinh và không có bức xạ ion hóa. (slide 127, 128 · CLO1)"
+    },
+    {
+      "id": 11,
+      "text": "Hai nguyên tắc cốt lõi của bảo vệ bức xạ mà WHO/IAEA nhấn mạnh là gì?",
+      "options": [
+        "Justification và repetition",
+        "Optimization và rotation",
+        "Justification và optimization",
+        "Collimation và magnification"
+      ],
+      "answer": 2,
+      "explain": "Justification là chỉ chụp khi có chỉ định hợp lý. Optimization là dùng liều thấp nhất mà vẫn đạt chất lượng chẩn đoán. (slide 26, 48 · CLO2)"
+    },
+    {
+      "id": 12,
+      "text": "Nguyên tắc ALARA trong an toàn bức xạ có nghĩa là gì?",
+      "options": [
+        "Dùng liều cao ngay lần đầu để ảnh rõ nhất và không phải chụp lại",
+        "Giữ liều thấp nhất ở mức hợp lý mà ảnh vẫn đủ chất lượng chẩn đoán",
+        "Giữ liều thấp nhất có thể, chấp nhận ảnh không đủ để chẩn đoán",
+        "Dùng một mức liều cố định cho mọi người bệnh và mọi vùng chụp"
+      ],
+      "answer": 1,
+      "explain": "ALARA là As Low As Reasonably Achievable. Chữ quan trọng là \"reasonably\": giảm liều nhưng ảnh vẫn phải dùng được để chẩn đoán. (slide 48 · CLO2)"
+    },
+    {
+      "id": 13,
+      "text": "Ba yếu tố thực hành giúp giảm phơi nhiễm bức xạ là gì?",
+      "options": [
+        "Tăng thời gian, giảm khoảng cách, tăng che chắn",
+        "Tăng thời gian, tăng khoảng cách, giảm che chắn",
+        "Giảm thời gian, giảm khoảng cách, tăng che chắn",
+        "Giảm thời gian, tăng khoảng cách, tăng che chắn"
+      ],
+      "answer": 3,
+      "explain": "Time giảm, Distance tăng, Shielding (che chắn). Mẹo: ở gần tia ít thôi, đứng xa ra, có vật chắn. (slide 48 · CLO2)"
+    },
+    {
+      "id": 14,
+      "text": "Giới hạn liều hiệu dụng toàn thân của nhân viên bức xạ, tính trung bình trong 5 năm, là bao nhiêu?",
+      "options": [
+        "50 mSv/năm",
+        "500 mSv/năm",
+        "20 mSv/năm",
+        "1 mSv/năm"
+      ],
+      "answer": 2,
+      "explain": "Trung bình 5 năm là 20 mSv/năm. 50 mSv là mức tối đa trong một năm bất kỳ, 1 mSv/năm là của công chúng, 500 mSv/năm là của da và bàn tay, bàn chân nhân viên. (slide 51 · CLO2)"
+    },
+    {
+      "id": 15,
+      "text": "Khu trú chùm tia (collimation) khi chụp X-quang nhằm mục đích gì?",
+      "options": [
+        "Đo lượng bức xạ mà nhân viên y tế tích lũy theo từng quý",
+        "Giới hạn chùm tia vừa vùng cần chụp, tránh chiếu vào vùng lành",
+        "Tăng năng lượng chùm tia để xuyên qua vùng cơ thể dày",
+        "Mở rộng chùm tia ra xung quanh để tránh bỏ sót tổn thương"
+      ],
+      "answer": 1,
+      "explain": "Kỹ thuật viên chỉnh chùm tia vừa vặn với vùng cần chụp. Khu trú kém làm tăng vùng chiếu xạ không cần thiết (slide 47). (slide 50 · CLO2)"
+    },
+    {
+      "id": 16,
+      "text": "Liều kế cá nhân (dosimeter) của nhân viên phòng X-quang dùng để làm gì?",
+      "options": [
+        "Báo hiệu cho người bên ngoài khi máy đang phát tia",
+        "Ngăn tia X chiếu vào tuyến giáp và mắt của nhân viên",
+        "Đo lượng bức xạ nhân viên tích lũy theo tháng hoặc quý",
+        "Điều chỉnh liều tia cho phù hợp với từng người bệnh"
+      ],
+      "answer": 2,
+      "explain": "Liều kế chỉ đo, không chắn tia. Chắn tia là áo chì, tấm che cổ giáp, kính chì. Báo hiệu khi máy phát tia là đèn đỏ ở cửa. (slide 49 · CLO2)"
+    },
+    {
+      "id": 17,
+      "text": "Người bệnh mang thai 8 tuần bị đau vai, không phải tình huống khẩn cấp, cần khảo sát hình ảnh. Theo bài giảng, cách xử trí nào phù hợp?",
+      "options": [
+        "Chụp xạ hình xương thay cho X-quang để tránh tia X",
+        "Báo bác sĩ để cân nhắc thay bằng siêu âm hoặc MRI",
+        "Chụp CT vai để có đủ thông tin trong một lần chụp",
+        "Chụp X-quang ngay vì liều tia của phim vai rất thấp"
+      ],
+      "answer": 1,
+      "explain": "Phụ nữ mang thai, đặc biệt 3 tháng đầu, cần báo ngay bác sĩ để thay bằng phương pháp không dùng bức xạ, trừ trường hợp khẩn cấp. CT và xạ hình xương đều có bức xạ ion hóa. (slide 50 · CLO2)"
+    },
+    {
+      "id": 18,
+      "text": "Trong các khảo sát sau, khảo sát nào có liều hiệu dụng ước tính cao nhất?",
+      "options": [
+        "X-quang cột sống thắt lưng",
+        "CT ngực",
+        "CT sọ não",
+        "PET/CT"
+      ],
+      "answer": 3,
+      "explain": "PET/CT khoảng 20–25 mSv hoặc cao hơn. CT ngực khoảng 6 mSv, CT sọ não khoảng 2 mSv, X-quang cột sống thắt lưng khoảng 1,5 mSv. (slide 52 · CLO2)"
+    },
+    {
+      "id": 19,
+      "text": "Yếu tố nào làm hình ảnh X-quang bị mờ nhòe?",
+      "options": [
+        "Phim thiếu marker bên phải, bên trái",
+        "Khu trú chùm tia kém (poor collimation)",
+        "Người bệnh cử động khi chụp (motion)",
+        "Người bệnh nằm xoay lệch (rotation)"
+      ],
+      "answer": 2,
+      "explain": "Motion gây mờ. Rotation làm thay đổi hình thái giải phẫu. Poor collimation làm tăng vùng chiếu xạ. Thiếu marker dễ đọc nhầm bên (slide 70). (slide 47 · CLO2)"
+    },
+    {
+      "id": 20,
+      "text": "Cần đánh giá trục chi và khe khớp gối khi chịu lực, nên chọn tư thế X-quang nào?",
+      "options": [
+        "Weight-bearing view",
+        "Stress view",
+        "Skyline view",
+        "Norgaard view"
+      ],
+      "answer": 0,
+      "explain": "Weight-bearing là chụp khi chịu lực. Stress view đánh giá mất vững khớp, skyline xem khớp bánh chè – đùi, Norgaard xem khớp bàn – ngón tay. (slide 44, 72 · CLO2)"
+    },
+    {
+      "id": 21,
+      "text": "Thứ tự năm mức đậm độ cơ bản trên phim X-quang, từ đen nhất đến trắng nhất, là gì?",
+      "options": [
+        "Kim loại – xương – mô mềm/nước – mỡ – khí",
+        "Khí – mỡ – mô mềm/nước – xương – kim loại",
+        "Mỡ – khí – mô mềm/nước – kim loại – xương",
+        "Khí – mô mềm/nước – mỡ – xương – kim loại"
+      ],
+      "answer": 1,
+      "explain": "Càng hấp thụ nhiều tia X thì càng trắng. Khí hấp thụ ít nhất nên đen nhất, kim loại hấp thụ nhiều nhất nên trắng sáng nhất. (slide 39 · CLO3)"
+    },
+    {
+      "id": 22,
+      "text": "Trên phim X-quang bụng, hơi trong lòng ruột có đậm độ như thế nào?",
+      "options": [
+        "Xám",
+        "Xám đậm",
+        "Trắng",
+        "Đen"
+      ],
+      "answer": 3,
+      "explain": "Khí trong ruột và trong phổi đều đen vì gần như không hấp thụ tia X. Xám đậm là mỡ, xám là mô mềm và nước, trắng là xương. (slide 39 · CLO3)"
+    },
+    {
+      "id": 23,
+      "text": "Trên CT, cấu trúc bình thường nào có chỉ số khoảng −100 đến −50 HU?",
+      "options": [
+        "Mô mềm",
+        "Mỡ",
+        "Không khí",
+        "Nước"
+      ],
+      "answer": 1,
+      "explain": "Không khí khoảng −1000, mỡ khoảng −100 đến −50, nước khoảng 0, mô mềm khoảng +20 đến +80, xương từ +300 trở lên. Mẹo: mỡ nổi trên nước nên mỡ mang số âm nhẹ. (slide 109 · CLO3)"
+    },
+    {
+      "id": 24,
+      "text": "Trên phim X-quang khớp gối nghiêng bình thường, xương nào nằm ở phía trước lồi cầu xương đùi?",
+      "options": [
+        "Xương bánh chè",
+        "Xương sên",
+        "Xương mác",
+        "Xương chày"
+      ],
+      "answer": 0,
+      "explain": "Phim nghiêng thấy xương bánh chè ở phía trước, giữa gân cơ tứ đầu và dây chằng bánh chè, cách xương đùi bởi khe khớp đùi – chè. (slide 77 · CLO3)"
+    },
+    {
+      "id": 25,
+      "text": "Trên phim X-quang khuỷu thẳng, đài quay của xương quay tiếp khớp với cấu trúc nào?",
+      "options": [
+        "Mỏm vẹt của xương trụ",
+        "Lồi cầu ngoài xương cánh tay",
+        "Lồi cầu trong xương cánh tay",
+        "Mỏm khuỷu của xương trụ"
+      ],
+      "answer": 1,
+      "explain": "Đài quay nằm phía ngoài, tiếp khớp với lồi cầu ngoài thành khớp cánh tay – quay. Phía trong là khớp cánh tay – trụ. (slide 76 · CLO3)"
+    },
+    {
+      "id": 26,
+      "text": "Trên phim X-quang cẳng chân thẳng, xương mảnh nằm phía ngoài và tạo nên mắt cá ngoài là xương nào?",
+      "options": [
+        "Xương mác",
+        "Xương gót",
+        "Xương sên",
+        "Xương chày"
+      ],
+      "answer": 0,
+      "explain": "Xương mác mảnh, ở ngoài, đầu dưới là mắt cá ngoài. Xương chày to hơn, ở trong, đầu dưới có mắt cá trong. (slide 76 · CLO3)"
+    },
+    {
+      "id": 27,
+      "text": "Trên phim X-quang cột sống thắt lưng, khoảng nằm giữa hai thân đốt sống liền kề tương ứng với cấu trúc nào?",
+      "options": [
+        "Lỗ liên hợp",
+        "Khớp mấu bên",
+        "Ống sống",
+        "Đĩa đệm"
+      ],
+      "answer": 3,
+      "explain": "Khoảng giữa hai thân đốt là chỗ của đĩa đệm. X-quang không thấy rõ đĩa đệm mà chỉ thấy khe đĩa, khe hẹp gợi ý thoái hóa (slide 96). (slide 91, 92 · CLO3)"
+    },
+    {
+      "id": 28,
+      "text": "Trên phim X-quang ngực, góc sườn hoành nằm ở đâu?",
+      "options": [
+        "Nơi cơ hoành gặp thành ngực, ở đáy phổi",
+        "Nơi khí quản chia đôi, ở trung thất",
+        "Nơi xương đòn bắt chéo, ở đỉnh phổi",
+        "Nơi mạch máu vào phổi, ở rốn phổi"
+      ],
+      "answer": 0,
+      "explain": "Góc sườn hoành (costophrenic angle) ở đáy phổi. Đây là một trong các vùng dễ bỏ sót cần xem lại khi đọc phim ngực. (slide 98, 101 · CLO3)"
+    },
+    {
+      "id": 29,
+      "text": "Trên MRI khớp gối, nhóm cấu trúc nào cần nhận diện?",
+      "options": [
+        "Sụn viền ổ cối, sụn khớp, gân cơ quanh khớp háng",
+        "Gân cơ chóp xoay, sụn viền ổ chảo, gân nhị đầu, bao khớp",
+        "Sụn chêm, dây chằng chéo, dây chằng bên, gân bánh chè",
+        "Nhân nhầy, vòng xơ, dây chằng dọc, rễ thần kinh"
+      ],
+      "answer": 2,
+      "explain": "Ba nhóm còn lại lần lượt thuộc khớp vai, cột sống và khớp háng. (slide 130 · CLO3)"
+    },
+    {
+      "id": 30,
+      "text": "Trên MRI cột sống, đĩa đệm bình thường gồm những phần nào?",
+      "options": [
+        "Tủy sống ở giữa, vòng xơ bao quanh",
+        "Nhân nhầy ở giữa, vòng xơ bao quanh",
+        "Vòng xơ ở giữa, nhân nhầy bao quanh",
+        "Nhân nhầy ở giữa, dây chằng dọc bao quanh"
+      ],
+      "answer": 1,
+      "explain": "Nhân nhầy nằm ở trung tâm, vòng xơ ở ngoài giữ nhân. Khi thoát vị, đĩa đệm lồi ra ngoài giới hạn thân đốt (slide 131). (slide 91, 130 · CLO3)"
+    },
+    {
+      "id": 31,
+      "text": "Dấu hiệu nào trên phim X-quang gợi ý gãy xương?",
+      "options": [
+        "Gián đoạn vỏ xương, mất liên tục bè xương",
+        "Hai diện khớp lệch nhau, vỏ xương còn liên tục",
+        "Giảm đậm độ xương, vỏ xương còn liên tục",
+        "Hẹp khe khớp, có gai xương ở bờ diện khớp"
+      ],
+      "answer": 0,
+      "explain": "Nguyên tắc là đi theo toàn bộ vỏ xương để tìm điểm gián đoạn. Ba đáp án còn lại lần lượt là thoái hóa khớp, loãng xương và trật khớp (slide 81). (slide 82 · CLO4)"
+    },
+    {
+      "id": 32,
+      "text": "Hình ảnh X-quang điển hình của gãy Colles là gì?",
+      "options": [
+        "Gãy đầu trên xương quay, kèm trật khớp khuỷu",
+        "Gãy đầu dưới xương quay, đoạn xa di lệch ra sau",
+        "Gãy 1/3 giữa xương trụ, đoạn xa di lệch vào trong",
+        "Gãy đầu dưới xương quay, đoạn xa di lệch ra trước"
+      ],
+      "answer": 1,
+      "explain": "Đoạn gãy xa di lệch ra sau và lên trên, tạo biến dạng \"lưng đĩa\". Hay gặp sau ngã chống tay. (slide 83 · CLO4)"
+    },
+    {
+      "id": 33,
+      "text": "Bốn dấu hiệu X-quang kinh điển của thoái hóa khớp là gì?",
+      "options": [
+        "Rộng khe khớp, gai xương, loãng xương và nang dưới sụn",
+        "Rộng khe khớp, đường gãy, mảnh xương rời, sưng mô mềm",
+        "Hẹp khe khớp, gai xương, xơ hóa và nang dưới sụn",
+        "Hẹp khe khớp, phá hủy xương, phản ứng màng xương, sưng"
+      ],
+      "answer": 2,
+      "explain": "Nhớ nhanh theo bài giảng: HẸP – GAI – XƠ – NANG. Phá hủy xương và phản ứng màng xương gợi ý viêm hoặc nhiễm trùng (slide 81). (slide 89 · CLO4)"
+    },
+    {
+      "id": 34,
+      "text": "Hình ảnh MRI nào gợi ý thoát vị đĩa đệm?",
+      "options": [
+        "Đĩa đệm lồi ra ngoài giới hạn thân đốt, có thể chèn ép rễ thần kinh",
+        "Thân đốt sống trượt ra trước so với thân đốt sống bên dưới",
+        "Thân đốt sống giảm chiều cao, có mảnh xương lồi vào ống sống",
+        "Đĩa đệm giảm tín hiệu T2 nhưng vẫn nằm trong giới hạn thân đốt"
+      ],
+      "answer": 0,
+      "explain": "Đĩa đệm chỉ giảm tín hiệu T2 là thoái hóa. Giảm chiều cao thân đốt là gãy lún. Thân đốt trượt là trượt đốt sống. (slide 131 · CLO4)"
+    },
+    {
+      "id": 35,
+      "text": "Hình ảnh MRI điển hình của nhồi máu não là gì?",
+      "options": [
+        "Tổn thương chất trắng dạng mảng rải rác",
+        "Tín hiệu thay đổi theo giai đoạn của máu tụ",
+        "Tăng T1, giảm T2 và DWI theo vùng cấp máu",
+        "Giảm T1, tăng T2 và DWI theo vùng cấp máu"
+      ],
+      "answer": 3,
+      "explain": "Nhồi máu não: T1 giảm, T2/DWI tăng, khu trú theo vùng động mạch nuôi. Tín hiệu đổi theo giai đoạn máu tụ là xuất huyết não, dạng mảng ở chất trắng là bệnh mất myelin. (slide 133 · CLO4)"
+    },
+    {
+      "id": 36,
+      "text": "Hình ảnh MRI nào thuộc nhóm tổn thương do chấn thương sọ não?",
+      "options": [
+        "Dập não, tụ máu ngoài hoặc dưới màng cứng",
+        "Phù tủy, đụng dập tủy hoặc đứt tủy sống",
+        "Tổn thương chất trắng dạng mảng",
+        "Hẹp ống sống cổ kèm chèn ép tủy"
+      ],
+      "answer": 0,
+      "explain": "Phù tủy, đụng dập, đứt tủy là chấn thương tủy sống. Chất trắng dạng mảng là bệnh mất myelin. Hẹp ống sống cổ gây bệnh lý tủy cổ. (slide 133 · CLO4)"
+    },
+    {
+      "id": 37,
+      "text": "Hình ảnh CT nào gợi ý gãy lún đốt sống?",
+      "options": [
+        "Hẹp khe đĩa đệm, có gai xương ở bờ trước các thân đốt",
+        "Giảm chiều cao thân đốt, có thể có mảnh xương lồi vào ống sống",
+        "Cột sống cong sang một bên, chiều cao thân đốt còn bình thường",
+        "Thân đốt trượt ra trước, chiều cao thân đốt còn bình thường"
+      ],
+      "answer": 1,
+      "explain": "Dấu hiệu chính là thân đốt mất chiều cao. Cần xem có mảnh xương lồi vào ống sống hay không vì liên quan chèn ép thần kinh. (slide 114 · CLO4)"
+    },
+    {
+      "id": 38,
+      "text": "Dấu hiệu X-quang ngực nào đi cùng với viêm phổi trong bài giảng?",
+      "options": [
+        "Bóng tim to (cardiomegaly)",
+        "Phổi căng phồng (hyperinflation)",
+        "Đông đặc phổi (consolidation)",
+        "Tràn khí màng phổi (pneumothorax)"
+      ],
+      "answer": 2,
+      "explain": "Bài giảng xếp chung \"Pneumonia/consolidation\". Phim minh họa ở slide 104 cho thấy vùng mờ ở phổi phải. (slide 103, 104 · CLO4)"
+    },
+    {
+      "id": 39,
+      "text": "Hình ảnh X-quang nào phù hợp với trật khớp vai ra trước kiểu dưới mỏm quạ?",
+      "options": [
+        "Chỏm xương cánh tay ra khỏi ổ chảo, nằm phía sau ổ chảo",
+        "Chỏm xương cánh tay trong ổ chảo, có gãy cổ phẫu thuật",
+        "Đầu ngoài xương đòn nhô cao so với mỏm cùng vai",
+        "Chỏm xương cánh tay ra khỏi ổ chảo, nằm dưới mỏm quạ"
+      ],
+      "answer": 3,
+      "explain": "Chỏm di lệch ra trước, xuống dưới, vào trong và nằm dưới mỏm quạ. Nằm phía sau ổ chảo là trật ra sau, đầu ngoài xương đòn nhô cao là tổn thương khớp cùng vai – đòn. (slide 88 · CLO4)"
+    },
+    {
+      "id": 40,
+      "text": "Hình ảnh MRI nào gợi ý đứt dây chằng chéo trước?",
+      "options": [
+        "Dây chằng mất liên tục, kèm phù nề",
+        "Sụn chêm tăng tín hiệu chạm mặt khớp",
+        "Sụn khớp mỏng dần, mất liên tục",
+        "Dây chằng liên tục, không phù nề"
+      ],
+      "answer": 0,
+      "explain": "Mất liên tục kèm phù nề là dấu hiệu đứt dây chằng chéo. Tăng tín hiệu chạm mặt khớp là rách sụn chêm, mỏng và mất liên tục sụn khớp là tổn thương sụn khớp. (slide 131 · CLO4)"
+    },
+    {
+      "id": 41,
+      "text": "Nam 45 tuổi đau thắt lưng 3 tháng, không yếu chân, không rối loạn cơ tròn. MRI thấy thoái hóa đĩa đệm L4–L5 và L5–S1. Nhận định nào đúng?",
+      "options": [
+        "MRI cho biết đủ mức độ hạn chế chức năng của người bệnh",
+        "MRI cho biết cấu trúc, chưa chứng minh được nguyên nhân gây đau",
+        "MRI đã chứng minh thoái hóa đĩa đệm là nguyên nhân gây đau",
+        "MRI bất thường nên phải ngừng mọi bài tập cho cột sống"
+      ],
+      "answer": 1,
+      "explain": "Cần thêm bệnh sử, khám thực thể, khám thần kinh và đánh giá chức năng. MRI giúp hiểu cấu trúc và hỗ trợ lập kế hoạch, không thay được khám lâm sàng. (slide 27 · CLO5)"
+    },
+    {
+      "id": 42,
+      "text": "Một người không hề đau lưng, chụp MRI thấy thoái hóa đĩa đệm. Phát hiện này nên được hiểu là gì?",
+      "options": [
+        "Bằng chứng chắc chắn người này sẽ sớm bị đau lưng",
+        "Phát hiện tình cờ, chưa có ý nghĩa giải thích triệu chứng",
+        "Nhiễu ảnh do cử động, cần chụp lại MRI để xác nhận",
+        "Âm tính giả, vì MRI đã bỏ sót tổn thương gây bệnh"
+      ],
+      "answer": 1,
+      "explain": "Đây là \"incidental finding\": hình ảnh có bất thường nhưng không phải nguyên nhân của triệu chứng. Tránh kiểu suy luận thấy gì trên phim cũng đổ cho triệu chứng. (slide 23 · CLO5)"
+    },
+    {
+      "id": 43,
+      "text": "MRI gối cho thấy đứt dây chằng chéo trước. Thông tin nào MRI KHÔNG cung cấp, phải đánh giá chức năng mới biết?",
+      "options": [
+        "Tủy xương có bị phù kèm theo hay không",
+        "Sụn chêm có bị rách kèm theo hay không",
+        "Dây chằng chéo trước còn liên tục hay không",
+        "Mức độ mất vững khi người bệnh đi cầu thang"
+      ],
+      "answer": 3,
+      "explain": "MRI cho biết cấu trúc. Dáng đi, mất vững chức năng, khả năng lên xuống cầu thang, mức độ sợ vận động phải khám và đánh giá chức năng. (slide 24 · CLO5)"
+    },
+    {
+      "id": 44,
+      "text": "Nữ 68 tuổi té ngã, đau lưng cấp, không yếu liệt chân. CT: xẹp thân đốt L1 khoảng 30%, không có mảnh xương vào ống sống, mật độ xương giảm. Hướng phục hồi chức năng ban đầu nào phù hợp?",
+      "options": [
+        "Tập gập cột sống hết tầm ngay để lấy lại tầm vận động sớm",
+        "Nghỉ ngơi, mang đai cột sống, tập nhẹ và tăng dần theo mức đau",
+        "Nằm bất động hoàn toàn cho đến khi mật độ xương trở về bình thường",
+        "Tập kháng trở nặng cho cơ lưng ngay từ đầu để tránh teo cơ"
+      ],
+      "answer": 1,
+      "explain": "Gãy lún do loãng xương không chèn ép thần kinh: nghỉ ngơi giai đoạn cấp, mang đai, vận động nhẹ, tập thăng bằng, phòng loãng xương, tăng dần theo dung nạp đau. (slide 119, 121 · CLO5)"
+    },
+    {
+      "id": 45,
+      "text": "CT cho thấy gãy mâm chày phạm khớp, gối sưng đau, xương chưa liền. Định hướng tập nào phù hợp?",
+      "options": [
+        "Gập gối tối đa ngay tuần đầu để tránh cứng khớp",
+        "Tập bật nhảy sớm để tăng sức cơ tứ đầu đùi",
+        "Tập gối có kiểm soát biên độ, chưa chịu lực sớm",
+        "Đứng chịu lực toàn phần sớm để xương mau liền"
+      ],
+      "answer": 2,
+      "explain": "Bất động theo chỉ định, tập gối có kiểm soát biên độ, tránh chịu lực sớm khi xương chưa liền, tập sức cơ tứ đầu đùi. (slide 119 · CLO5)"
+    },
+    {
+      "id": 46,
+      "text": "MRI thấy thoát vị đĩa đệm thắt lưng chèn ép rễ. Người bệnh đau lan xuống chân, tê bì. Định hướng phục hồi chức năng nào phù hợp?",
+      "options": [
+        "Giáo dục tư thế, tập cơ ổn định cột sống, theo dõi dấu hiệu thần kinh",
+        "Tập nâng tạ nặng sớm, gập lưng nhiều, không cần theo dõi thêm",
+        "Bảo vệ mảnh ghép, tập tầm vận động gối, rồi tập sức cơ đùi",
+        "Nằm bất động kéo dài, tránh mọi bài tập cho cơ vùng thân mình"
+      ],
+      "answer": 0,
+      "explain": "Triệu chứng đau lan theo rễ khớp với hình ảnh chèn ép rễ. Phải theo dõi dấu hiệu thần kinh vì có thể xuất hiện yếu cơ. Bảo vệ mảnh ghép là của dây chằng chéo trước. (slide 132 · CLO5)"
+    },
+    {
+      "id": 47,
+      "text": "MRI thấy nhồi máu vùng động mạch não giữa bên trái. Biểu hiện lâm sàng nào phù hợp nhất?",
+      "options": [
+        "Tê bì hai tay, vụng về bàn tay, dáng đi không vững",
+        "Liệt hai chân, mất cảm giác dưới mức tổn thương",
+        "Liệt nửa người phải, có thể rối loạn ngôn ngữ",
+        "Liệt nửa người trái, có thể rối loạn dáng đi"
+      ],
+      "answer": 2,
+      "explain": "Tổn thương não gây liệt nửa người đối bên: não trái thì liệt bên phải. Liệt hai chân kèm mất cảm giác dưới mức tổn thương là tủy sống, vụng về bàn tay kèm rối loạn dáng đi là bệnh lý tủy cổ. (slide 134 · CLO5)"
+    },
+    {
+      "id": 48,
+      "text": "MRI thấy đứt tủy sống. Người bệnh mất hoàn toàn vận động và cảm giác dưới mức tổn thương. Trọng tâm phục hồi chức năng là gì?",
+      "options": [
+        "Giảm cân, giảm tải khớp gối, tập mạnh cơ quanh khớp gối",
+        "Phục hồi thích nghi: dụng cụ trợ giúp, xe lăn, độc lập sinh hoạt",
+        "Bảo vệ mảnh ghép, lấy lại tầm vận động rồi trở lại thể thao",
+        "Tập tải trọng lệch tâm, kéo giãn gân, điều chỉnh mức hoạt động"
+      ],
+      "answer": 1,
+      "explain": "Chấn thương tủy sống hoàn toàn: hướng tới thích nghi và độc lập. Nếu không hoàn toàn thì đánh giá theo thang ASIA và tập tối đa phần chức năng còn lại. (slide 134 · CLO5)"
+    },
+    {
+      "id": 49,
+      "text": "Trình tự suy luận nào đúng khi đi từ hình ảnh đến kế hoạch phục hồi chức năng?",
+      "options": [
+        "Kế hoạch → hình ảnh → hạn chế hoạt động → khiếm khuyết → triệu chứng",
+        "Hình ảnh → kế hoạch → triệu chứng → khiếm khuyết → hạn chế hoạt động",
+        "Khiếm khuyết → kế hoạch → hình ảnh → triệu chứng → hạn chế hoạt động",
+        "Hình ảnh → triệu chứng → khiếm khuyết → hạn chế hoạt động → kế hoạch"
+      ],
+      "answer": 3,
+      "explain": "Chuỗi đầy đủ trong bài giảng còn có hạn chế tham gia (participation restriction) trước khi lập kế hoạch. Ý chính: không nhảy thẳng từ phim sang kế hoạch tập. (slide 65 · CLO5)"
+    },
+    {
+      "id": 50,
+      "text": "Người bệnh đang tập phục hồi chức năng thì sốt, ho. X-quang ngực thấy đông đặc phổi phải. Vấn đề chức năng nào cần lưu ý nhất khi điều chỉnh bài tập?",
+      "options": [
+        "Giảm vững khớp, giảm tầm vận động khớp vai",
+        "Giảm mật độ xương, tăng nguy cơ gãy xương",
+        "Chèn ép rễ thần kinh, giảm sức cơ một chi",
+        "Giảm trao đổi khí, giảm khả năng gắng sức"
+      ],
+      "answer": 3,
+      "explain": "Viêm phổi → tổn thương phổi → giảm trao đổi khí → giảm khả năng gắng sức → cần đánh giá và can thiệp hô hấp phù hợp. (slide 104 · CLO5)"
+    },
+    {
+      "id": 51,
+      "text": "Khi chọn phương pháp chẩn đoán hình ảnh cho một người bệnh, câu hỏi nào quan trọng nhất?",
+      "options": [
+        "Cần biết điều gì, và phương pháp nào trả lời tốt nhất?",
+        "Phương pháp nào mới và hiện đại nhất tại cơ sở?",
+        "Phương pháp nào được người bệnh yêu cầu nhiều nhất?",
+        "Phương pháp nào cho nhiều hình ảnh nhất mỗi lần chụp?"
+      ],
+      "answer": 0,
+      "explain": "Chọn theo câu hỏi lâm sàng cụ thể. Bài giảng nhấn mạnh không phải phương tiện nào \"hiện đại hơn\" cũng phù hợp hơn. (slide 21, 150 · CLO6)"
+    },
+    {
+      "id": 52,
+      "text": "Người bệnh đau thắt lưng lan xuống chân, yếu động tác gập mu bàn chân. Cần đánh giá đĩa đệm và rễ thần kinh. Phương pháp nào phù hợp nhất?",
+      "options": [
+        "X-quang cột sống thắt lưng",
+        "CT cột sống thắt lưng",
+        "Siêu âm vùng thắt lưng",
+        "MRI cột sống thắt lưng"
+      ],
+      "answer": 3,
+      "explain": "MRI ưu thế khi cần đánh giá tủy sống, rễ thần kinh, đĩa đệm và mô mềm. CT mạnh về cấu trúc xương, X-quang chỉ thấy gián tiếp qua khe đĩa đệm. (slide 111, 128 · CLO6)"
+    },
+    {
+      "id": 53,
+      "text": "X-quang thấy gãy mâm chày nhiều mảnh. Bác sĩ cần xem chi tiết các mảnh xương và mức di lệch. Phương pháp nào phù hợp nhất?",
+      "options": [
+        "MRI khớp gối",
+        "Siêu âm khớp gối",
+        "CT khớp gối",
+        "Xạ hình xương"
+      ],
+      "answer": 2,
+      "explain": "Với gãy phức tạp, bài giảng xếp CT \"rất tốt\", MRI \"có thể\", X-quang \"hạn chế\". CT còn dựng được đa mặt phẳng và 3D. (slide 110, 111 · CLO6)"
+    },
+    {
+      "id": 54,
+      "text": "Người bệnh gãy thân xương đùi đơn giản đã được cố định. Phương pháp nào phù hợp nhất để theo dõi liền xương định kỳ?",
+      "options": [
+        "PET/CT toàn thân",
+        "CT xương đùi",
+        "MRI xương đùi",
+        "X-quang xương đùi"
+      ],
+      "answer": 3,
+      "explain": "Chỉ định điển hình của X-quang trong phục hồi chức năng là sàng lọc và theo dõi liền xương: nhanh, chi phí thấp, liều thấp hơn CT. (slide 128 · CLO6)"
+    },
+    {
+      "id": 55,
+      "text": "Người bệnh nghi rách gân chóp xoay. Cần xem gân trong lúc vai đang cử động, chi phí thấp, không nhiễm xạ. Phương pháp nào phù hợp nhất?",
+      "options": [
+        "X-quang khớp vai",
+        "CT khớp vai",
+        "MRI khớp vai",
+        "Siêu âm khớp vai"
+      ],
+      "answer": 3,
+      "explain": "Siêu âm khảo sát động theo thời gian thực, không nhiễm xạ, chi phí thấp hơn CT và MRI. MRI thấy gân rất tốt nhưng chi phí cao và không đáp ứng yêu cầu xem lúc cử động. (slide 141, 142 · CLO6)"
+    },
+    {
+      "id": 56,
+      "text": "Người bệnh ung thư đau nhiều vị trí, nghi di căn xương. Cần khảo sát toàn bộ khung xương trong một lần. Phương pháp nào phù hợp nhất?",
+      "options": [
+        "Xạ hình xương",
+        "X-quang từng xương bị đau",
+        "Siêu âm cơ xương khớp",
+        "CT một vùng cột sống"
+      ],
+      "answer": 0,
+      "explain": "Y học hạt nhân khảo sát được toàn thân trong một lần. Di căn xương thường hiện thành nhiều ổ tăng hoạt tính phóng xạ rải rác. (slide 147, 148 · CLO6)"
+    },
+    {
+      "id": 57,
+      "text": "Người bệnh tai nạn giao thông, giảm tri giác, cần đánh giá sọ não thật nhanh. Phương pháp nào phù hợp nhất?",
+      "options": [
+        "PET/CT sọ não",
+        "MRI sọ não",
+        "X-quang sọ não",
+        "CT sọ não"
+      ],
+      "answer": 3,
+      "explain": "CT chụp rất nhanh, tốt cho não trong cấp cứu. MRI thấy não rất tốt nhưng lâu hơn, dễ nhiễu khi người bệnh cử động. (slide 110 · CLO6)"
+    },
+    {
+      "id": 58,
+      "text": "CT thấy gãy phạm khớp. Bạn chưa rõ người bệnh đã được phép chịu lực hay chưa. Cách làm nào phù hợp nhất?",
+      "options": [
+        "Cho chịu lực ngay vì CT đã xác định rõ được tổn thương",
+        "Ngừng toàn bộ phục hồi chức năng cho đến khi chụp CT lại",
+        "Hỏi bác sĩ điều trị về chống chỉ định vận động và chịu lực",
+        "Tự cho chịu lực tăng dần, dựa vào mức đau của người bệnh"
+      ],
+      "answer": 2,
+      "explain": "Phối hợp với bác sĩ điều trị để biết các chống chỉ định vận động, chẳng hạn chưa được chịu lực hoặc chưa được vận động khớp bị phạm. (slide 120 · CLO6)"
+    },
+    {
+      "id": 59,
+      "text": "Người bệnh đau lưng đã có MRI cách đây 1 tháng, triệu chứng không đổi, muốn chụp thêm CT và MRI \"cho chắc\". Đánh giá nào đúng?",
+      "options": [
+        "Hợp lý, vì cả CT và MRI đều không gây nhiễm xạ",
+        "Chưa hợp lý, vì chưa có câu hỏi lâm sàng mới cần trả lời",
+        "Hợp lý, vì càng nhiều hình ảnh thì chẩn đoán càng chính xác",
+        "Chưa hợp lý, vì nên thay bằng PET/CT để khảo sát toàn thân"
+      ],
+      "answer": 1,
+      "explain": "Không phải cứ nhiều hình ảnh hơn là tốt hơn. Phải có chỉ định hợp lý trước (justification). CT có bức xạ ion hóa, PET/CT liều còn cao hơn. (slide 26, 48 · CLO6)"
+    },
+    {
+      "id": 60,
+      "text": "Sau té ngã, X-quang cổ tay bình thường nhưng người bệnh vẫn đau khu trú, sưng, cầm nắm yếu. Cách làm nào phù hợp nhất?",
+      "options": [
+        "Chưa loại trừ tổn thương, trao đổi với bác sĩ để khảo sát thêm",
+        "Kết luận không có tổn thương, vì phim X-quang bình thường",
+        "Cho tập kháng trở ngay, vì X-quang đã loại trừ gãy xương",
+        "Bỏ qua phim X-quang, chỉ dựa vào mức đau để chọn bài tập"
+      ],
+      "answer": 0,
+      "explain": "Hình ảnh bình thường không có nghĩa là không có bệnh (âm tính giả). Luôn đối chiếu lâm sàng và hội chẩn khi hình ảnh không khớp triệu chứng. (slide 25 · CLO6)"
+    }
+  ]
+}

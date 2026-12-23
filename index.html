@@ -181,6 +181,17 @@ const TESTS = [
       { title: 'Tổng hợp', url: 'quiz.html?data=vat-ly-tri-lieu-tong-hop', dataUrl: 'data/vat-ly-tri-lieu-tong-hop.json', storageKey: 'vatlytrilieu_tonghop_quiz_progress' },
     ],
   },
+  {
+    title: 'Chẩn Đoán Hình Ảnh',
+    subtitle: 'X-quang, CT, MRI, siêu âm, y học hạt nhân · 2 đề × 60 câu theo 6 chuẩn đầu ra',
+    icon: 'medical_information',
+    accent: '#475569',
+    accentLight: '#f1f5f9',
+    sets: [
+      { title: 'Đề 1', url: 'quiz.html?data=chan-doan-hinh-anh-1', dataUrl: 'data/chan-doan-hinh-anh-1.json', storageKey: 'chandoanhinhanh1_quiz_progress' },
+      { title: 'Đề 2', url: 'quiz.html?data=chan-doan-hinh-anh-2', dataUrl: 'data/chan-doan-hinh-anh-2.json', storageKey: 'chandoanhinhanh2_quiz_progress' },
+    ],
+  },
 ];
 
 async function loadProgress(test) {
