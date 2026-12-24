@@ -2,6 +2,7 @@
 // Self-contained validator for the quiz app — no dependencies.
 // Checks every data/*.json question set for a valid schema and verifies
 // that index.html wires each set in (dataUrl + storageKey).
+// Sets with a "cases" map also get their case texts and pictures checked.
 // Run:  node test/validate-quizzes.mjs
 
 import { readFileSync, readdirSync } from 'node:fs';
@@ -14,6 +15,17 @@ const dataDir = join(root, 'data');
 let failures = 0;
 const fail = (msg) => { console.error('  ✗ ' + msg); failures++; };
 const ok = (msg) => console.log('  ✓ ' + msg);
+
+// Name-by-name lookup: GitHub Pages is case-sensitive, a Mac disk usually is not,
+// so existsSync() would pass a picture that is missing on the live site.
+const fileExists = (rel) => {
+  let dir = root;
+  for (const part of rel.split('/')) {
+    try { if (!readdirSync(dir).includes(part)) return false; } catch { return false; }
+    dir = join(dir, part);
+  }
+  return true;
+};
 
 const indexHtml = readFileSync(join(root, 'index.html'), 'utf8');
 const files = readdirSync(dataDir).filter((f) => f.endsWith('.json'));
@@ -58,6 +70,25 @@ for (const file of files) {
       fail(`${tag}: "answer" (${q.answer}) out of range 0..${q.options.length - 1}`); badQ++;
     }
   }
+
+  // cases: a shared vignette + picture that several questions point to
+  const cases = doc.cases ?? {};
+  const blocks = new Map();   // case key -> number of separate runs of questions
+  doc.questions.forEach((q, i) => {
+    if (!q || q.case === undefined) return;
+    if (!Object.hasOwn(cases, q.case)) { fail(`Q${q.id}: unknown case "${q.case}"`); badQ++; return; }
+    if (doc.questions[i - 1]?.case !== q.case) blocks.set(q.case, (blocks.get(q.case) ?? 0) + 1);
+  });
+  for (const [key, c] of Object.entries(cases)) {
+    const tag = `case "${key}"`;
+    if (!blocks.has(key)) { fail(`${tag}: no question uses it`); badQ++; }
+    else if (blocks.get(key) > 1) { fail(`${tag}: its questions are not next to each other`); badQ++; }
+    for (const f of ['title', 'text', 'image', 'alt']) {
+      if (typeof c?.[f] !== 'string' || !c[f].trim()) { fail(`${tag}: missing/empty "${f}"`); badQ++; }
+    }
+    if (typeof c?.image === 'string' && !fileExists(c.image)) { fail(`${tag}: picture not found: ${c.image}`); badQ++; }
+  }
+
   if (badQ === 0) ok(`${doc.questions.length} questions, schema valid`);
 
   // wiring: derive dataParam from filename and confirm index.html references it

@@ -45,6 +45,7 @@ Open the landing page, pick a quiz card, then answer. Features:
 index.html              Landing page — lists quizzes (the TESTS[] array)
 quiz.html               The quiz engine (shared by every quiz)
 data/<name>.json        One question set per file
+images/<subject>/       Pictures for film-reading cases
 test/validate-quizzes.mjs   Schema + wiring validator
 ```
 
@@ -65,6 +66,21 @@ test/validate-quizzes.mjs   Schema + wiring validator
    ```
 
    `answer` is the **0-based index** of the correct option (`0` = first option, not the letter "A"). Save as **UTF-8** to keep Vietnamese diacritics.
+
+   Several questions can share one vignette and picture: describe it once under `cases` and point to it.
+
+   ```json
+   {
+     "cases": {
+       "co-tay": { "title": "Tình huống 1 · Cổ tay phải", "text": "Người bệnh…", "image": "images/vidu/th-01.jpg", "alt": "Phim cổ tay phải", "source": "slide 83 của bài giảng" }
+     },
+     "questions": [
+       { "id": 1, "case": "co-tay", "text": "Câu hỏi?", "options": ["A", "B", "C", "D"], "answer": 0 }
+     ]
+   }
+   ```
+
+   Keep the questions of one case next to each other. Crop patient names, dates of birth and captions that give the answer away before adding a picture.
 
 2. Add a card to the `TESTS[]` array in `index.html` (keep `<name>` consistent across all three):
 

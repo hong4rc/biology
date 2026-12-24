@@ -62,6 +62,15 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 .q-warn .material-icons-round{font-size:13px}
 .q-text{font-size:15px;font-weight:600;line-height:1.65;color:var(--text)}
 
+/* ── Case (vignette + picture shared by several questions) ── */
+.case{margin-bottom:14px;padding:12px;border-radius:12px;background:var(--bg);border:1px solid var(--border)}
+.case-title{font-size:12px;font-weight:700;color:var(--primary-dark);margin-bottom:4px}
+.case-text{font-size:14px;line-height:1.6;color:var(--text)}
+.case a{display:block;margin-top:10px;border-radius:10px;overflow:hidden;background:#000}
+/* fixed height: every answer re-renders the card, and the page must not jump while the picture lays out */
+.case img{display:block;width:100%;height:min(42vh,340px);object-fit:contain}
+.case-source{margin-top:6px;font-size:11px;color:var(--text2);text-align:center}
+
 /* ── Options ── */
 .options{display:flex;flex-direction:column;gap:8px;margin-top:16px}
 .option{display:grid;grid-template-columns:36px 1fr;align-items:center;gap:12px;padding:12px 14px;border:1.5px solid var(--border);border-radius:12px;cursor:pointer;transition:all .18s;user-select:none;background:var(--surface)}
@@ -305,6 +314,8 @@ const params = new URLSearchParams(location.search);
 const dataParam = params.get('data') || 'hoasinh';
 
 let questions = [];
+let cases = {};             // optional: case key -> { title, text, image, alt, source }, used by q.case
+let shownCase;              // case key on screen, to notice when a new case starts
 let quizTitle = 'Trắc Nghiệm';
 let quizGuide = null;       // optional study-tips page linked from each explanation
 let STORAGE_KEY = dataParam + '_quiz_progress';
@@ -352,16 +363,31 @@ function letterList(qi, set) {
 let pending = {};          // qi -> array of toggled ORIGINAL option indices (multi, not yet submitted; not persisted)
 
 // Build the question-display order. Identity when shuffle is off,
-// a Fisher–Yates permutation of question indices when on.
+// a Fisher–Yates permutation when on. Questions of one case move as a block,
+// in their own order, because the later ones build on the earlier ones.
 function buildOrder(shuffle) {
-  const idx = questions.map((_, i) => i);
+  const blocks = [];
+  questions.forEach((q, i) => {
+    if (q.case !== undefined && i > 0 && questions[i - 1].case === q.case) blocks[blocks.length - 1].push(i);
+    else blocks.push([i]);
+  });
   if (shuffle) {
-    for (let i = idx.length - 1; i > 0; i--) {
+    for (let i = blocks.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
-      [idx[i], idx[j]] = [idx[j], idx[i]];
+      [blocks[i], blocks[j]] = [blocks[j], blocks[i]];
     }
   }
-  return idx;
+  return blocks.flat();
+}
+
+function caseHtml(c) {
+  return `
+      <div class="case">
+        <div class="case-title">${c.title}</div>
+        <div class="case-text">${fmt(c.text)}</div>
+        <a href="${c.image}" target="_blank" rel="noopener"><img src="${c.image}" alt="${c.alt}"></a>
+        <div class="case-source">${c.source ? `Hình: ${c.source} · ` : ''}Chạm vào hình để phóng to</div>
+      </div>`;
 }
 
 // Return the display-order permutation for question qi's options.
@@ -386,6 +412,7 @@ async function loadQuestions() {
   const res = await fetch('data/' + dataParam + '.json');
   const data = await res.json();
   questions = data.questions;
+  cases = data.cases || {};
   quizTitle = data.title || quizTitle;
   quizGuide = data.guide || null;
   STORAGE_KEY = data.storageKey || STORAGE_KEY;
@@ -524,6 +551,7 @@ function render() {
           <span class="material-icons-round">${flags[qi] ? 'bookmark' : 'bookmark_border'}</span>
         </button>
       </div>
+      ${q.case ? caseHtml(cases[q.case]) : ''}
       <div class="q-text">${fmt(q.text)}</div>
       <div class="options">${optionsHtml}</div>
       ${answered && q.explain ? `
@@ -533,6 +561,9 @@ function render() {
       </div>` : ''}
       ${multi && !answered ? `<button class="btn-submit" id="btn-submit" onclick="submitMulti()" ${sel.length ? '' : 'disabled'}>Kiểm tra</button>` : ''}
     </div>`;
+
+  // A new case has to be read from its first line, so bring the top back into view.
+  if (q.case !== shownCase) { shownCase = q.case; window.scrollTo(0, 0); }
 
   const answeredCount = Object.keys(answers).length;
   let correct = 0, wrong = 0;
@@ -666,6 +697,7 @@ function exportJSON() {
       return {
         position: order.indexOf(i) + 1,   // slot shown in the app (Câu N), reflects shuffle
         question: q.id, text: q.text,
+        ...(q.case ? {case: cases[q.case].title} : {}),
         selected: answers[i] !== undefined ? letterList(i, givenSet(answers[i])) : null,   // "A" or "A, C"
         correct: letterList(i, answerSet(q)),
         isCorrect: isCorrect(q, answers[i]),
