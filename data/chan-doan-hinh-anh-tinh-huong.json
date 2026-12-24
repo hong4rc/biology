@@ -1,0 +1,1016 @@
+{
+  "title": "Chẩn Đoán Hình Ảnh — Tình huống đọc phim",
+  "storageKey": "chandoanhinhanh_docphim_quiz_progress",
+  "cases": {
+    "co-tay": {
+      "title": "Tình huống 1 · Cổ tay phải",
+      "text": "Người bệnh nữ, 62 tuổi, trượt chân, ngã chống bàn tay phải xuống đất cách đây 2 giờ. Người bệnh được chụp phim cổ tay phải như hình.",
+      "image": "images/chan-doan-hinh-anh/th-01.jpg",
+      "alt": "Phim chụp cổ tay phải của người bệnh",
+      "source": "slide 83 của bài giảng"
+    },
+    "vai-phai": {
+      "title": "Tình huống 2 · Vai phải sau ngã xe",
+      "text": "Người bệnh nam, 25 tuổi, ngã xe máy, đập vai phải xuống đường, đến khám ngay sau tai nạn. Phim chụp vùng vai phải như hình.",
+      "image": "images/chan-doan-hinh-anh/th-02.jpg",
+      "alt": "Phim chụp vùng vai phải của người bệnh",
+      "source": "slide 85 của bài giảng"
+    },
+    "vai-trai": {
+      "title": "Tình huống 3 · Vai trái sau té ngã",
+      "text": "Người bệnh nam, 30 tuổi, ngã chống tay khi vai trái đang dạng và xoay ngoài. Sau ngã, người bệnh không cử động được vai trái. Phim chụp như hình.",
+      "image": "images/chan-doan-hinh-anh/th-03.jpg",
+      "alt": "Phim chụp khớp vai trái của người bệnh",
+      "source": "slide 88 của bài giảng"
+    },
+    "goi-phai": {
+      "title": "Tình huống 4 · Đau gối lâu năm",
+      "text": "Người bệnh nữ, 66 tuổi, thừa cân, đau gối phải tăng dần 5 năm nay, không có chấn thương. Hình bên trái là một gối bình thường để so sánh, hình bên phải là gối của người bệnh.",
+      "image": "images/chan-doan-hinh-anh/th-04.jpg",
+      "alt": "Hai phim khớp gối: bên trái là gối bình thường, bên phải là gối của người bệnh",
+      "source": "slide 89 của bài giảng"
+    },
+    "that-lung": {
+      "title": "Tình huống 5 · Đau thắt lưng khi đứng lâu",
+      "text": "Người bệnh nữ, 55 tuổi, đau thắt lưng 2 năm nay, tăng khi đứng lâu và khi ưỡn lưng. Phim chụp nghiêng cột sống thắt lưng như hình, vùng bất thường được khoanh đỏ.",
+      "image": "images/chan-doan-hinh-anh/th-05.jpg",
+      "alt": "Phim chụp nghiêng cột sống thắt lưng, vùng bất thường được khoanh đỏ",
+      "source": "slide 97 của bài giảng"
+    },
+    "lech-lung": {
+      "title": "Tình huống 6 · Lưng lệch ở tuổi đang lớn",
+      "text": "Người bệnh nữ, 14 tuổi, được phát hiện lưng lệch khi khám sức khỏe ở trường, không đau. Phim chụp toàn bộ cột sống như hình; số đo ghi trên phim giữa đốt T5 và T12 là 44°.",
+      "image": "images/chan-doan-hinh-anh/th-06.jpg",
+      "alt": "Phim chụp thẳng toàn bộ cột sống của người bệnh, có các đường đo góc",
+      "source": "slide 97 của bài giảng"
+    },
+    "kho-tho": {
+      "title": "Tình huống 7 · Khó thở, mời khám hô hấp",
+      "text": "Người bệnh nữ, 58 tuổi, đang nằm viện, được mời khám phục hồi chức năng hô hấp. Phim ngực thẳng chụp sáng nay như hình.",
+      "image": "images/chan-doan-hinh-anh/th-07.jpg",
+      "alt": "Phim chụp ngực thẳng của người bệnh",
+      "source": "slide 103 của bài giảng"
+    },
+    "ngay-thu-ba": {
+      "title": "Tình huống 8 · Nằm viện ngày thứ ba",
+      "text": "Người bệnh nam, 70 tuổi, nằm viện ngày thứ 3, được mời phục hồi chức năng hô hấp. Phim ngực như hình, mũi tên đỏ chỉ vùng bất thường.",
+      "image": "images/chan-doan-hinh-anh/th-08.jpg",
+      "alt": "Phim chụp ngực thẳng của người bệnh, mũi tên đỏ chỉ vùng bất thường",
+      "source": "slide 104 của bài giảng"
+    },
+    "te-trong-nha": {
+      "title": "Tình huống 9 · Đau lưng cấp sau té trong nhà",
+      "text": "Người bệnh nữ, 68 tuổi, té trong nhà, đau lưng cấp. Bác sĩ ghi thêm: không có mảnh xương lồi vào ống sống, mật độ xương giảm. Mũi tên chỉ đốt sống tổn thương.",
+      "image": "images/chan-doan-hinh-anh/th-09.jpg",
+      "alt": "Hai hình cột sống của người bệnh, mũi tên chỉ đốt sống tổn thương",
+      "source": "slide 115 của bài giảng"
+    },
+    "nga-cao": {
+      "title": "Tình huống 10 · Ngã từ trên cao",
+      "text": "Người bệnh nam, 45 tuổi, ngã từ mái nhà cao 4 mét, đau dữ dội vùng giữa lưng. Hình CT cột sống ngực có ghi vị trí đốt T5, T8 và T9. Bác sĩ kết luận: tổn thương mất vững.",
+      "image": "images/chan-doan-hinh-anh/th-10.jpg",
+      "alt": "Hình cột sống ngực của người bệnh, có ghi vị trí đốt T5, T8 và T9",
+      "source": "slide 114 của bài giảng"
+    },
+    "da-bong": {
+      "title": "Tình huống 11 · Chấn thương gối khi đá bóng",
+      "text": "Người bệnh nam, 24 tuổi, đá bóng, gối xoay vặn khi bàn chân đang trụ, nghe tiếng “rắc”, gối sưng nhanh. Sáu tuần sau, người bệnh được chụp như hình; mũi tên chỉ vùng tổn thương.",
+      "image": "images/chan-doan-hinh-anh/th-11.jpg",
+      "alt": "Hình khớp gối của người bệnh, mũi tên trắng chỉ vùng tổn thương",
+      "source": "slide 132 của bài giảng"
+    },
+    "boc-vac": {
+      "title": "Tình huống 12 · Đau lưng sau nâng vật nặng",
+      "text": "Người bệnh nam, 40 tuổi, làm nghề bốc vác, đau thắt lưng 2 tháng nay sau khi nâng vật nặng. Hình MRI cột sống thắt lưng có mũi tên chỉ đĩa đệm L5–S1.",
+      "image": "images/chan-doan-hinh-anh/th-12.jpg",
+      "alt": "Hình cột sống thắt lưng của người bệnh, mũi tên chỉ đĩa đệm L5–S1",
+      "source": "slide 133 của bài giảng"
+    },
+    "tho-son": {
+      "title": "Tình huống 13 · Đau vai ở thợ sơn",
+      "text": "Người bệnh nam, 50 tuổi, thợ sơn trần nhà, đau vai phải 4 tháng nay, không có chấn thương. Hình phía trên là gân cơ trên gai bình thường để so sánh, hình phía dưới là gân của người bệnh.",
+      "image": "images/chan-doan-hinh-anh/th-13.jpg",
+      "alt": "Hai hình gân cơ trên gai: phía trên bình thường, phía dưới là gân của người bệnh",
+      "source": "slide 143 của bài giảng"
+    },
+    "met-moi": {
+      "title": "Tình huống 14 · Mệt và giảm sức bền",
+      "text": "Người bệnh nữ, 52 tuổi, được chuyển đến phục hồi chức năng vì mệt và giảm sức bền. Trước buổi tập đầu tiên, bạn xem kết quả chụp như hình: A, B, C là cùng một lát cắt ngang ngực, D là toàn thân. Chưa có chẩn đoán xác định.",
+      "image": "images/chan-doan-hinh-anh/th-14.jpg",
+      "alt": "Bốn hình: A, B, C là lát cắt ngang ngực, D là toàn thân",
+      "source": "slide 148 của bài giảng"
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "case": "co-tay",
+      "text": "Khi khám cổ tay phải, dấu hiệu nào phù hợp nhất với tổn thương trên hình?",
+      "options": [
+        "Cổ tay sưng đau, gồ lên phía mu tay giống hình lưng chiếc nĩa",
+        "Đau bờ ngoài cổ tay khi dạng ngón cái, cổ tay không biến dạng",
+        "Tê ngón cái, trỏ và giữa về đêm, vẩy tay thì đỡ, không biến dạng",
+        "Bàn tay rũ xuống, không duỗi được cổ tay, không sưng, không đau"
+      ],
+      "answer": 0,
+      "explain": "Cổ tay sưng và gồ lên phía mu tay, nhìn nghiêng giống lưng chiếc nĩa, khớp với biến dạng thấy trên phim. Ba đáp án còn lại lần lượt gợi ý liệt thần kinh quay, hội chứng ống cổ tay và viêm bao gân ngón cái. (slide 83)"
+    },
+    {
+      "id": 2,
+      "case": "co-tay",
+      "text": "Hình trên được chụp bằng phương pháp nào và ở tư thế nào?",
+      "options": [
+        "X-quang, tư thế thẳng",
+        "CT, lát cắt đứng dọc",
+        "X-quang, tư thế nghiêng",
+        "MRI, lát cắt đứng dọc"
+      ],
+      "answer": 2,
+      "explain": "Các xương chồng lên nhau trên một mặt phẳng nên đây là X-quang; CT và MRI cho lát cắt, xương không chồng hình. Xương quay và xương trụ gần như trùng nhau nên đây là tư thế nghiêng. (slide 82, 107)"
+    },
+    {
+      "id": 3,
+      "case": "co-tay",
+      "text": "Đi theo đường viền vỏ xương trên hình, chỗ gãy nằm ở đâu?",
+      "options": [
+        "Nền các xương bàn tay, ngay dưới khối xương cổ tay",
+        "Đầu dưới xương quay, ngay phía trên khớp cổ tay",
+        "Khối xương cổ tay, đường gãy đi qua xương thuyền",
+        "Thân xương quay, ở khoảng 1/3 giữa của cẳng tay"
+      ],
+      "answer": 1,
+      "explain": "Vỏ xương mất liên tục ở đầu dưới xương quay, cách mặt khớp khoảng 2 cm và không phạm khớp. Đoạn gãy xa lệch ra phía mu tay: đây là gãy Colles. Cách tìm: dùng mắt đi theo toàn bộ vỏ xương đến chỗ gián đoạn. (slide 60, 82, 83)"
+    },
+    {
+      "id": 4,
+      "case": "co-tay",
+      "text": "Chỉ có tấm phim này thì chưa đủ để đánh giá ổ gãy. Cần thêm gì trước tiên?",
+      "options": [
+        "Phim nghiêng cổ tay trái để so hai bên",
+        "Xạ hình xương để biết gãy mới hay cũ",
+        "MRI cổ tay để nhìn đường gãy rõ hơn",
+        "Phim cổ tay thẳng, vuông góc với phim này"
+      ],
+      "answer": 3,
+      "explain": "Gãy xương cần ít nhất hai tư thế vuông góc: thẳng và nghiêng. Một phim có thể bỏ sót đường gãy hoặc không thấy hết hướng di lệch. (slide 70, 72, 82)"
+    },
+    {
+      "id": 5,
+      "case": "co-tay",
+      "text": "Cổ tay đã được nắn và bó bột 1 tuần. Phim kiểm tra thấy trục xương tốt, chưa có can xương. Hướng phục hồi chức năng nào phù hợp nhất lúc này?",
+      "options": [
+        "Tháo bột sớm để tập gấp duỗi cổ tay hết tầm vận động",
+        "Tập chống bàn tay lên bàn để kích thích xương mau liền",
+        "Tập ngón tay, khuỷu và vai; chưa chịu lực qua cổ tay",
+        "Giữ yên cả ngón tay, khuỷu và vai cho đến khi tháo bột"
+      ],
+      "answer": 2,
+      "explain": "Trục xương tốt nhưng xương chưa liền, nên giai đoạn này ưu tiên bảo vệ ổ gãy và chưa chịu lực. Các khớp không bị bó vẫn cần tập để tránh cứng. Trình tự: giảm đau và bảo vệ, rồi tầm vận động, sức cơ, chức năng. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 84, 120)"
+    },
+    {
+      "id": 6,
+      "case": "vai-phai",
+      "text": "Biểu hiện nào phù hợp nhất với tổn thương trên hình?",
+      "options": [
+        "Vai phải mất độ tròn, sờ thấy hõm khớp rỗng dưới mỏm cùng vai",
+        "Tay trái đỡ tay phải, ấn dọc xương đòn đau chói và thấy gồ",
+        "Đau âm ỉ khi giơ tay quá đầu, vai không sưng và không biến dạng",
+        "Khuỷu phải sưng to, không gấp duỗi được, vai cử động bình thường"
+      ],
+      "answer": 1,
+      "explain": "Người bệnh gãy xương vùng này thường lấy tay lành đỡ tay đau, ấn đau chói và thấy gồ ngay chỗ gãy. Hõm khớp rỗng dưới mỏm cùng vai là dấu hiệu trật khớp vai, không khớp với phim. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 85)"
+    },
+    {
+      "id": 7,
+      "case": "vai-phai",
+      "text": "Mô tả nào đúng nhất với hình?",
+      "options": [
+        "Gãy 1/3 giữa xương đòn, đoạn gần lệch lên trên, chồng ngắn",
+        "Gãy 1/3 ngoài xương đòn, hai đầu gãy thẳng trục, không lệch",
+        "Trật khớp cùng – đòn, xương đòn còn nguyên suốt chiều dài",
+        "Gãy cổ xương cánh tay, xương đòn còn nguyên suốt chiều dài"
+      ],
+      "answer": 0,
+      "explain": "Mô tả gãy xương theo vị trí, hướng, di lệch, góc, mảnh rời và khớp. Ở đây: 1/3 giữa xương đòn phải, đoạn gần lệch lên trên, đoạn xa lệch xuống dưới, hai đầu chồng ngắn khoảng 2 cm; khớp cùng – đòn bình thường. (slide 84, 85)"
+    },
+    {
+      "id": 8,
+      "case": "vai-phai",
+      "text": "Vì sao X-quang là lựa chọn đầu tiên cho người bệnh này?",
+      "options": [
+        "Không dùng tia X nên chụp lại bao nhiêu cũng được",
+        "Cho ảnh lát cắt nên thấy mảnh gãy theo ba chiều",
+        "Nhanh, dễ thực hiện và thấy rõ đường gãy xương",
+        "Thấy rõ dây chằng và gân quanh vai hơn cả MRI"
+      ],
+      "answer": 2,
+      "explain": "X-quang nhanh, đơn giản và tốt cho xương. Nó vẫn dùng tia X, chỉ cho hình chiếu hai chiều và hạn chế ở mô mềm. (slide 110, 128)"
+    },
+    {
+      "id": 9,
+      "case": "vai-phai",
+      "text": "Đã thấy ổ gãy rồi, còn cần xem thêm vùng nào có trên phim này để khỏi bỏ sót tổn thương đi kèm?",
+      "options": [
+        "Khớp khuỷu và khớp cổ tay phải, vì cùng một cánh tay",
+        "Cột sống thắt lưng và khung chậu, vì hay gãy cùng lúc",
+        "Không cần xem thêm, vì tổn thương chính đã quá rõ",
+        "Khớp cùng – đòn, các xương sườn và phổi bên phải"
+      ],
+      "answer": 3,
+      "explain": "Thấy một tổn thương rõ thì mô tả nó trước, nhưng không dừng ở đó mà đọc tiếp toàn bộ phim. Ngã đập vai có thể kèm trật khớp cùng – đòn, gãy sườn hoặc tràn khí màng phổi. (slide 85, 100)"
+    },
+    {
+      "id": 10,
+      "case": "vai-phai",
+      "text": "Bác sĩ chọn điều trị bằng đai treo tay. Vì ổ gãy còn lệch và chưa liền, hoạt động nào cần tránh nhất trong những tuần đầu?",
+      "options": [
+        "Gấp duỗi khuỷu phải khi cánh tay áp sát thân",
+        "Cử động các ngón tay và bàn tay bên phải",
+        "Nâng tay phải quá đầu và mang vác vật nặng",
+        "Đi bộ trong nhà khi đang mang đai treo tay"
+      ],
+      "answer": 2,
+      "explain": "Nâng tay quá đầu và mang nặng làm xương đòn xoay và chịu lực, dễ khiến ổ gãy lệch thêm. Ngón tay, bàn tay, khuỷu và việc đi lại vẫn nên duy trì. Mốc được nâng tay do bác sĩ quyết định theo phim kiểm tra. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 84, 120)"
+    },
+    {
+      "id": 11,
+      "case": "vai-trai",
+      "text": "Khi khám vai trái, dấu hiệu nào phù hợp nhất với hình?",
+      "options": [
+        "Vai tròn đều, chỉ đau nhẹ khi dạng tay ngang vai",
+        "Gồ xương ở giữa xương đòn, vai vẫn xoay dễ dàng",
+        "Cánh tay liệt mềm, không đau, cử động thụ động dễ",
+        "Vai mất độ tròn, đau nhiều, cử động vai bị cản lại"
+      ],
+      "answer": 3,
+      "explain": "Đau nhiều, vai mất độ tròn bình thường và vận động bị cản là bộ ba điển hình sau kiểu ngã này. Ba đáp án còn lại gợi ý bệnh gân chóp xoay, gãy xương đòn và liệt thần kinh. (slide 88, 119)"
+    },
+    {
+      "id": 12,
+      "case": "vai-trai",
+      "text": "Trên hình, chỏm xương cánh tay nằm ở đâu so với vị trí bình thường?",
+      "options": [
+        "Lệch xuống dưới và vào trong, nằm dưới mỏm quạ",
+        "Vẫn nằm trong ổ chảo, hai diện khớp khớp với nhau",
+        "Vẫn nằm trong ổ chảo, nhưng cổ xương cánh tay gãy",
+        "Lệch lên trên và ra ngoài, nằm trên mỏm cùng vai"
+      ],
+      "answer": 0,
+      "explain": "Chỏm nằm dưới mỏm quạ, đây là trật khớp vai ra trước, thể hay gặp nhất. Phim thẳng cho thấy chỏm xuống dưới và vào trong; muốn khẳng định hướng ra trước cần thêm phim ở tư thế khác. (slide 86, 88)"
+    },
+    {
+      "id": 13,
+      "case": "vai-trai",
+      "text": "Dấu hiệu nào trên phim cho thấy đây là trật khớp chứ không phải gãy xương?",
+      "options": [
+        "Chỏm nằm trong ổ chảo, vỏ xương bị đứt đoạn",
+        "Chỏm rời khỏi ổ chảo, vỏ xương vẫn liền mạch",
+        "Xương giảm đậm độ, thân xương có ổ khuyết",
+        "Khe khớp hẹp đều, bờ khớp có nhiều gai xương"
+      ],
+      "answer": 1,
+      "explain": "Trật khớp là mất tương hợp giữa hai diện khớp. Gãy xương là mất liên tục vỏ xương. Trên phim này không thấy đường gãy ở xương cánh tay, xương đòn và xương bả vai. (slide 82, 86, 88)"
+    },
+    {
+      "id": 14,
+      "case": "vai-trai",
+      "text": "Khi đọc phim trật khớp vai kiểu này, cần tìm thêm tổn thương nào hay đi kèm?",
+      "options": [
+        "Gai xương mỏm cùng và vôi hóa dây chằng",
+        "Xẹp đốt sống cổ và hẹp khe đĩa đệm C5–C6",
+        "Gãy mỏm khuỷu và trật khớp quay – trụ",
+        "Lún bờ sau trên chỏm và vỡ viền ổ chảo"
+      ],
+      "answer": 3,
+      "explain": "Lún bờ sau trên chỏm là dấu hiệu Hill-Sachs, sứt viền ổ chảo là dấu hiệu Bankart. Có hai tổn thương này thì vai dễ trật lại hơn, nên chương trình tập phải thận trọng hơn. (slide 86, 88)"
+    },
+    {
+      "id": 15,
+      "case": "vai-trai",
+      "text": "Vai đã được nắn, phim kiểm tra thấy chỏm về đúng ổ chảo. Kế hoạch phục hồi chức năng nào phù hợp nhất?",
+      "options": [
+        "Bất động ngắn hạn, rồi tập tầm vận động và sức cơ tăng dần",
+        "Không cần tập, vì phim cho thấy khớp đã về đúng vị trí",
+        "Bất động vai liên tục 3 tháng để chắc chắn không trật lại",
+        "Tập dạng kèm xoay ngoài hết tầm ngay trong ngày đầu sau nắn"
+      ],
+      "answer": 0,
+      "explain": "Sau nắn: bất động ngắn hạn, sau đó phục hồi tầm vận động và sức cơ vai để ngừa trật tái diễn. Dạng kèm xoay ngoài là tư thế dễ trật lại nên phải tránh sớm. Phim đẹp chưa có nghĩa là khớp đã vững. (slide 87, 119)"
+    },
+    {
+      "id": 16,
+      "case": "goi-phai",
+      "text": "Nhóm triệu chứng nào phù hợp nhất với gối của người bệnh?",
+      "options": [
+        "Đau lan từ thắt lưng xuống bàn chân, kèm tê mu bàn chân",
+        "Đau khi đi lại, nghỉ thì đỡ, cứng khớp ngắn vào buổi sáng",
+        "Sưng nóng đỏ đột ngột trong vài giờ, kèm sốt cao, rét run",
+        "Lỏng gối, khuỵu gối đột ngột ngay sau một lần vặn gối"
+      ],
+      "answer": 1,
+      "explain": "Đau kiểu cơ học: tăng khi đi lại, nghỉ thì đỡ, cứng khớp ngắn buổi sáng, hạn chế đi đường dài. Ba đáp án còn lại lần lượt gợi ý viêm khớp nhiễm trùng, đau rễ thần kinh và tổn thương dây chằng. (slide 119)"
+    },
+    {
+      "id": 17,
+      "case": "goi-phai",
+      "text": "So với gối bình thường, gối của người bệnh có thay đổi nào?",
+      "options": [
+        "Khe khớp hẹp, có gai xương ở bờ khớp",
+        "Khe khớp bình thường, có gãy mâm chày",
+        "Khe khớp bình thường, có hủy vỏ xương",
+        "Khe khớp rộng, có mảnh rời trong khớp"
+      ],
+      "answer": 0,
+      "explain": "Bốn dấu hiệu X-quang của thoái hóa khớp: hẹp – gai – xơ – nang (hẹp khe khớp, gai xương, xơ hóa xương dưới sụn, nang dưới sụn). (slide 89)"
+    },
+    {
+      "id": 18,
+      "case": "goi-phai",
+      "text": "Theo bảng phân loại từ 0 đến IV trong bài giảng, gối của người bệnh ở giai đoạn nào?",
+      "options": [
+        "Giai đoạn II: khe hẹp nhẹ, gai nhỏ, đầu xương chưa biến dạng",
+        "Giai đoạn IV: khe hẹp nhiều, gai lớn, đầu xương biến dạng",
+        "Giai đoạn I: khe bình thường, mới nghi ngờ có gai xương nhỏ",
+        "Giai đoạn 0: khe bình thường, không thấy gai xương nào cả"
+      ],
+      "answer": 1,
+      "explain": "Khe khớp hẹp nhiều, gai xương lớn, đặc xương dưới sụn và biến dạng rõ đầu xương là giai đoạn IV. Giai đoạn trên phim không luôn đi cùng mức đau, nên vẫn phải khám chức năng. (slide 89, 118)"
+    },
+    {
+      "id": 19,
+      "case": "goi-phai",
+      "text": "Muốn đánh giá đúng độ hẹp của khe khớp gối, nên chụp thế nào?",
+      "options": [
+        "Chụp khi nằm, gối thả lỏng và xoay ngoài",
+        "Chụp khi ngồi, hai cẳng chân buông thõng",
+        "Chụp khi quỳ, gối gập hết tầm vận động",
+        "Chụp khi đứng chịu lực, gối không xoay"
+      ],
+      "answer": 3,
+      "explain": "Phim chịu lực giúp đánh giá trục, khe khớp và biến dạng. Khi nằm, khe khớp có thể trông rộng hơn thực tế; khi gối xoay, khe khớp bị biến dạng giả. (slide 72, 73)"
+    },
+    {
+      "id": 20,
+      "case": "goi-phai",
+      "text": "Chương trình phục hồi chức năng nào phù hợp nhất với người bệnh này?",
+      "options": [
+        "Tập chạy và nhảy cường độ cao để kích thích sụn khớp mọc lại",
+        "Mang nẹp duỗi gối liên tục cả ngày cho đến khi hết đau hẳn",
+        "Tăng sức cơ quanh gối, giảm cân, dùng dụng cụ giảm tải khớp",
+        "Nghỉ tại giường, hạn chế đi lại để giữ phần sụn khớp còn lại"
+      ],
+      "answer": 2,
+      "explain": "Định hướng cho thoái hóa khớp gối: tăng sức cơ quanh khớp, giảm tải khớp (giảm cân, dụng cụ hỗ trợ), vật lý trị liệu giảm đau và hướng dẫn vận động phù hợp. Nghỉ hoàn toàn làm cơ yếu đi và gối đau hơn. (slide 119)"
+    },
+    {
+      "id": 21,
+      "case": "that-lung",
+      "text": "Ngoài đau thắt lưng, triệu chứng nào liên quan trực tiếp nhất đến tổn thương trên hình và cần hỏi thêm?",
+      "options": [
+        "Đau vùng bẹn khi xoay khớp háng, đi khập khiễng một bên",
+        "Đau lan xuống mông và chân, kèm tê bì khi đứng hoặc đi lâu",
+        "Tê hai bàn tay, cầm nắm vụng về, tăng lên khi cúi gập cổ",
+        "Đau hông lưng từng cơn lan xuống bẹn, kèm tiểu buốt, tiểu máu"
+      ],
+      "answer": 1,
+      "explain": "Tổn thương vùng này có thể làm hẹp ống sống và lỗ liên hợp, chèn ép rễ thần kinh: đau lan theo rễ, tê bì, có thể yếu cơ chân. Ba đáp án còn lại gợi ý bệnh ở cột sống cổ, khớp háng và đường tiểu. (slide 97, 119)"
+    },
+    {
+      "id": 22,
+      "case": "that-lung",
+      "text": "Vùng khoanh đỏ cho thấy bất thường nào?",
+      "options": [
+        "Hai thân đốt dính liền nhau, không còn khe đĩa đệm",
+        "Thân đốt trên trượt ra sau so với thân đốt dưới",
+        "Thân đốt trên trượt ra trước so với thân đốt dưới",
+        "Thân đốt dưới xẹp hình chêm, mất nửa chiều cao"
+      ],
+      "answer": 2,
+      "explain": "Đây là trượt đốt sống (spondylolisthesis). Trên phim này, mỏm gai nằm bên trái hình nên bên trái là phía sau, bên phải là phía trước. Bờ của thân đốt trên lệch sang phải, tức là ra trước. (slide 97)"
+    },
+    {
+      "id": 23,
+      "case": "that-lung",
+      "text": "Đường nào trên phim nghiêng giúp phát hiện tổn thương này nhanh nhất?",
+      "options": [
+        "Đường nối đầu các mỏm gai, bị lệch hẳn sang một bên",
+        "Đường giữa các cuống sống, bị giãn rộng ở một tầng",
+        "Đường viền vỏ quanh một thân đốt, bị đứt thành hai mảnh",
+        "Đường nối bờ sau các thân đốt, bị gãy thành bậc thang"
+      ],
+      "answer": 3,
+      "explain": "Bình thường bờ sau các thân đốt nối thành một đường cong đều. Có bậc thang nghĩa là mất thẳng hàng. Mỏm gai lệch bên và khoảng cách cuống sống phải xem trên phim thẳng. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 95, 97)"
+    },
+    {
+      "id": 24,
+      "case": "that-lung",
+      "text": "Vì sao phim nghiêng phù hợp hơn phim thẳng để thấy tổn thương này?",
+      "options": [
+        "Vì thấy được hai đốt lệch nhau theo hướng trước – sau",
+        "Vì thấy được cột sống cong sang bên phải hay bên trái",
+        "Vì thấy được rễ thần kinh bị đĩa đệm chèn ép trực tiếp",
+        "Vì thấy được hai khớp cùng – chậu cân đối hay lệch nhau"
+      ],
+      "answer": 0,
+      "explain": "Phim nghiêng cho thấy quan hệ trước – sau, phim thẳng cho thấy quan hệ phải – trái. X-quang không thấy rễ thần kinh; muốn xem rễ và đĩa đệm thì cần MRI. (slide 72, 111)"
+    },
+    {
+      "id": 25,
+      "case": "that-lung",
+      "text": "Hiện người bệnh không yếu chân, tiểu tiện bình thường. Hướng phục hồi chức năng nào phù hợp nhất?",
+      "options": [
+        "Nắn chỉnh bằng lực mạnh để đưa đốt sống trượt về vị trí ban đầu",
+        "Tập ưỡn lưng tối đa nhiều lần mỗi ngày để tăng độ cong thắt lưng",
+        "Nằm bất động hoàn toàn 2 tháng, sau đó mới bắt đầu tập cơ lưng",
+        "Tập cơ ổn định cột sống, tránh ưỡn quá mức, theo dõi thần kinh"
+      ],
+      "answer": 3,
+      "explain": "Người bệnh đau tăng khi ưỡn, nên tránh ưỡn quá mức và tập cơ ổn định cột sống, kèm giáo dục tư thế. Nếu xuất hiện yếu chân hoặc rối loạn tiểu tiện thì báo bác sĩ ngay. Slide chỉ nêu tên bệnh; hướng tập được suy từ bảng hẹp ống sống và nguyên tắc chung. (slide 97, 118, 119)"
+    },
+    {
+      "id": 26,
+      "case": "lech-lung",
+      "text": "Dấu hiệu nào dễ thấy nhất khi khám người bệnh này?",
+      "options": [
+        "Lưng gù tròn đều hai bên, nhìn từ phía sau cột sống vẫn thẳng",
+        "Yếu hai chân tăng dần, dáng đi cứng, phản xạ gối tăng mạnh",
+        "Một bên lưng gồ cao khi cúi ra trước, hai bên eo không cân",
+        "Đau lưng dữ dội về đêm, sốt kéo dài, ấn đau chói một đốt sống"
+      ],
+      "answer": 2,
+      "explain": "Cột sống vẹo sang bên kèm xoay đốt sống, nên khi cúi người một bên lưng gồ cao hơn. Người bệnh không đau nên câu này hỏi dấu hiệu khám thay cho triệu chứng. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 97)"
+    },
+    {
+      "id": 27,
+      "case": "lech-lung",
+      "text": "Số đo 44° trên phim cho biết điều gì?",
+      "options": [
+        "Độ gù của cột sống ngực, đo trên phim chụp nghiêng",
+        "Độ trượt ra trước của đốt T5 so với đốt T12 ở dưới",
+        "Độ nghiêng của khung chậu so với đường nằm ngang",
+        "Độ lớn của đường cong vẹo sang bên, đo từ T5 đến T12"
+      ],
+      "answer": 3,
+      "explain": "Đây là góc Cobb, đo độ vẹo trên phim thẳng. Độ gù phải đo trên phim nghiêng. Từ 10° trở lên được gọi là vẹo cột sống. Slide chỉ có hình và chữ “Scoliosis”; phần giải thích góc Cobb là kiến thức chung. (slide 97)"
+    },
+    {
+      "id": 28,
+      "case": "lech-lung",
+      "text": "Phim này đặt theo chiều nhìn từ sau lưng: bên phải hình là bên phải người bệnh. Đường cong chính nằm ở đâu và lồi về bên nào?",
+      "options": [
+        "Đoạn ngực, lồi sang bên phải",
+        "Đoạn cổ, lồi sang bên phải",
+        "Đoạn thắt lưng, lồi sang trái",
+        "Đoạn ngực, lồi sang bên trái"
+      ],
+      "answer": 0,
+      "explain": "Các thân đốt ngực cong về phía bên phải hình, tức là lồi sang phải. Tên đường cong gọi theo bên lồi. Biết chiều đặt phim nhờ bóng tim và bóng hơi dạ dày đều ở bên trái hình. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 97)"
+    },
+    {
+      "id": 29,
+      "case": "lech-lung",
+      "text": "Vì sao phải chụp toàn bộ cột sống và thấy cả khung chậu, thay vì chỉ chụp đoạn bị cong?",
+      "options": [
+        "Để giảm liều tia X cho người bệnh so với chụp một đoạn ngắn",
+        "Để thấy hết các đường cong và khung chậu có nghiêng không",
+        "Để nhìn rõ đĩa đệm và rễ thần kinh ở tất cả các tầng đốt sống",
+        "Để thay cho phim nghiêng khi cần đánh giá độ gù của cột sống"
+      ],
+      "answer": 1,
+      "explain": "Phim đạt chuẩn phải bao phủ toàn bộ cấu trúc cần đánh giá. Vẹo có thể có thêm đường cong bù trừ ở đoạn khác, và khung chậu nghiêng cũng làm cột sống lệch. Chụp dài tốn tia nhiều hơn, nên chỉ chụp khi có chỉ định. (slide 70, 97)"
+    },
+    {
+      "id": 30,
+      "case": "lech-lung",
+      "text": "Với góc 44° ở người bệnh còn đang lớn, hướng xử trí nào phù hợp nhất?",
+      "options": [
+        "Chỉ tập bơi hằng tuần, không cần theo dõi vì người bệnh không đau",
+        "Tự kéo giãn cột sống tại nhà mỗi ngày thay cho việc đi khám bác sĩ",
+        "Chuyển bác sĩ cột sống đánh giá sớm, kết hợp bài tập riêng cho vẹo",
+        "Chờ đến khi người bệnh hết tuổi lớn rồi mới chụp phim đánh giá lại"
+      ],
+      "answer": 2,
+      "explain": "Góc 44° là vẹo mức độ vừa đến nặng và còn có thể tăng khi đang lớn, nên cần bác sĩ cột sống cân nhắc áo nẹp hoặc phẫu thuật. Bài tập đi kèm, không thay thế. Không đau không có nghĩa là nhẹ. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 97)"
+    },
+    {
+      "id": 31,
+      "case": "kho-tho",
+      "text": "Biểu hiện nào phù hợp nhất với hình?",
+      "options": [
+        "Khó thở khi gắng sức, tiếng thở giảm ở đáy phổi trái",
+        "Khó thở khi gắng sức, tiếng thở giảm ở đáy phổi phải",
+        "Khó thở từng cơn, nghe tiếng khò khè ở cả hai phổi",
+        "Đau ngực đột ngột, gõ nghe vang ở đỉnh phổi bên phải"
+      ],
+      "answer": 1,
+      "explain": "Vùng phổi bị che mờ thông khí kém nên tiếng thở giảm ở đúng bên đó, gây khó thở và giảm khả năng gắng sức. Khò khè hai bên gợi ý hen; gõ vang và đau đột ngột gợi ý tràn khí màng phổi. (slide 103)"
+    },
+    {
+      "id": 32,
+      "case": "kho-tho",
+      "text": "Phim không có chữ R hay L. Dựa vào đâu để biết bên trái hình là bên phải của người bệnh?",
+      "options": [
+        "Bóng tim và bóng hơi dạ dày đều nằm ở bên phải hình",
+        "Vùng mờ luôn nằm ở phổi phải khi người bệnh khó thở",
+        "Phổi phải luôn hiện sáng trắng hơn phổi trái trên phim",
+        "Xương đòn bên trái hình nằm cao hơn xương đòn kia"
+      ],
+      "answer": 0,
+      "explain": "Tim lệch trái và dạ dày nằm bên trái, nên bên có hai bóng này là bên trái người bệnh. Trên phim ngực thẳng, ta nhìn như đang đứng đối diện người bệnh. Khi có chữ R hoặc L thì vẫn phải kiểm tra trước tiên. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 99, 103)"
+    },
+    {
+      "id": 33,
+      "case": "kho-tho",
+      "text": "Mô tả nào đúng nhất với hình?",
+      "options": [
+        "Nhiều nốt mờ tròn nhỏ, rải rác đều khắp cả hai phổi",
+        "Mờ đồng nhất phần dưới phổi trái, mất góc sườn hoành",
+        "Tăng sáng phần dưới phổi phải, không còn thấy vân phổi",
+        "Mờ đồng nhất phần dưới phổi phải, mất góc sườn hoành"
+      ],
+      "answer": 3,
+      "explain": "Mờ đồng nhất đáy phổi phải và lấp góc sườn hoành là hình ảnh tràn dịch màng phổi: dịch đọng ở chỗ thấp nhất. Tăng sáng mất vân phổi thì hướng tới tràn khí màng phổi. Nguyên tắc: mô tả trước, gọi tên bệnh sau. (slide 102, 103)"
+    },
+    {
+      "id": 34,
+      "case": "kho-tho",
+      "text": "Đặc điểm nào của bờ trên vùng mờ gợi ý đây là dịch trong khoang màng phổi?",
+      "options": [
+        "Bờ cong, cao dần lên về phía thành ngực",
+        "Bờ tròn khép kín, nằm giữa phế trường",
+        "Bờ lởm chởm, tỏa tia ra mọi phía của phổi",
+        "Bờ thẳng đứng, chạy dọc theo cột sống"
+      ],
+      "answer": 0,
+      "explain": "Dịch tự do dâng cao hơn ở sát thành ngực, tạo đường cong đặc trưng. Bờ tròn khép kín hoặc bờ tua gai gợi ý khối trong phổi. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 101, 103)"
+    },
+    {
+      "id": 35,
+      "case": "kho-tho",
+      "text": "Kết quả này ảnh hưởng thế nào đến kế hoạch phục hồi chức năng?",
+      "options": [
+        "Ngừng mọi vận động cho đến khi phim ngực hết hẳn vùng mờ",
+        "Tập gắng sức cường độ cao ngay để dịch tự hấp thu nhanh",
+        "Phối hợp bác sĩ xử trí dịch, tập thở và vận động theo sức",
+        "Vỗ rung mạnh đáy phổi phải để đẩy dịch ra theo đường ho"
+      ],
+      "answer": 2,
+      "explain": "Dịch nằm trong khoang màng phổi, ngoài đường thở, nên vỗ rung và ho không đẩy ra được. Lượng dịch nhiều cần bác sĩ xử trí nguyên nhân hoặc dẫn lưu; người bệnh vẫn tập thở và vận động nhẹ theo dung nạp. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 103)"
+    },
+    {
+      "id": 36,
+      "case": "ngay-thu-ba",
+      "text": "Nhóm triệu chứng nào phù hợp nhất với vùng bất thường trên hình?",
+      "options": [
+        "Đau ngực dữ dội đột ngột sau ho mạnh, không sốt",
+        "Khó thở khi nằm, phù hai chân, không sốt, không ho",
+        "Khó thở từng cơn, khò khè, ngoài cơn thì bình thường",
+        "Sốt, ho khạc đờm, mệt và khó thở khi gắng sức"
+      ],
+      "answer": 3,
+      "explain": "Đám mờ khu trú ở một vùng phổi, đi cùng sốt và ho đờm, gợi ý viêm phổi. Viêm phổi làm giảm trao đổi khí nên người bệnh mệt và giảm khả năng gắng sức. Ba đáp án còn lại gợi ý tràn khí màng phổi, suy tim và hen. (slide 104)"
+    },
+    {
+      "id": 37,
+      "case": "ngay-thu-ba",
+      "text": "Vùng mũi tên chỉ có đặc điểm nào?",
+      "options": [
+        "Vùng sáng ở phần trên phổi phải, mất vân phổi",
+        "Vùng mờ ở đáy phổi phải, mất góc sườn hoành",
+        "Đám mờ ở phần trên phổi phải, bờ không rõ",
+        "Đám mờ ở phần trên phổi trái, bờ không rõ"
+      ],
+      "answer": 2,
+      "explain": "Bên trái hình là phổi phải của người bệnh. Đám mờ nằm ở phần trên, bờ không rõ, phù hợp với đông đặc do viêm phổi. Khi mô tả cần nêu đủ: bên nào, vị trí, tăng hay giảm đậm độ, bờ. (slide 102, 104)"
+    },
+    {
+      "id": 38,
+      "case": "ngay-thu-ba",
+      "text": "Dấu hiệu nào trên phim cho thấy phổi phải không có tràn dịch màng phổi lượng nhiều?",
+      "options": [
+        "Góc sườn hoành phải còn nhọn, đáy phổi phải còn sáng",
+        "Vùng mờ nằm cùng bên với bóng tim và che mất bờ tim",
+        "Vòm hoành phải bị xóa mờ, đáy phổi phải trắng đồng nhất",
+        "Khí quản bị đẩy lệch hẳn sang trái, bóng tim nhỏ lại"
+      ],
+      "answer": 0,
+      "explain": "Dịch đọng ở chỗ thấp nên sẽ lấp góc sườn hoành trước. Ở đây góc còn nhọn và đáy phổi còn sáng, vùng mờ lại nằm ở phần trên. So với tình huống trước để thấy sự khác nhau. (slide 101, 103, 104)"
+    },
+    {
+      "id": 39,
+      "case": "ngay-thu-ba",
+      "text": "Muốn biết vùng mờ đang tốt lên hay xấu đi, cần gì nhất?",
+      "options": [
+        "MRI ngực, vì MRI thấy nhu mô phổi rõ hơn X-quang",
+        "Phim ngực trước đó của chính người bệnh để so sánh",
+        "Siêu âm bụng, vì vùng mờ nằm gần vòm cơ hoành phải",
+        "Phim ngực của một người khỏe cùng tuổi để so sánh"
+      ],
+      "answer": 1,
+      "explain": "Luôn so với phim cũ nếu có, và chú ý hai phim chụp cùng kiểu (tư thế, mức hít vào, độ xuyên tia) thì so sánh mới đúng. (slide 99, 102)"
+    },
+    {
+      "id": 40,
+      "case": "ngay-thu-ba",
+      "text": "Đang tập, người bệnh mệt nhiều, SpO₂ giảm từ 95% xuống 87%. Cách xử trí nào phù hợp nhất?",
+      "options": [
+        "Tập tiếp cho đủ thời gian để giữ được khả năng gắng sức",
+        "Tăng cường độ để người bệnh thở sâu và khạc đờm tốt hơn",
+        "Dừng tập, cho nghỉ ở tư thế dễ thở, theo dõi và báo bác sĩ",
+        "Cho nằm ngửa nghỉ một phút, rồi tập lại đúng mức vừa rồi"
+      ],
+      "answer": 2,
+      "explain": "Phổi tổn thương làm giảm trao đổi khí và giảm sức chịu đựng khi tập. SpO₂ tụt rõ là dấu hiệu phải dừng, đánh giá lại và báo bác sĩ. Con số SpO₂ là kiến thức chung, file không nêu ngưỡng. (slide 104)"
+    },
+    {
+      "id": 41,
+      "case": "te-trong-nha",
+      "text": "Biểu hiện nào phù hợp nhất với hình và ghi chú của bác sĩ?",
+      "options": [
+        "Đau lưng, hai chân yếu tăng dần, bí tiểu, tê vùng quanh hậu môn",
+        "Đau lưng ít, đau nhiều dọc một chân, tăng lên khi ho hoặc hắt hơi",
+        "Không đau lưng, nhưng yếu tay và chân cùng một bên của cơ thể",
+        "Đau lưng, cử động cột sống hạn chế, hai chân không yếu, không tê"
+      ],
+      "answer": 3,
+      "explain": "Không có mảnh xương lồi vào ống sống nên thường không có dấu hiệu thần kinh: người bệnh đau lưng cấp và hạn chế vận động cột sống. Nếu có yếu chân hoặc bí tiểu thì hình ảnh và lâm sàng không khớp, phải báo bác sĩ ngay. (slide 119, 121)"
+    },
+    {
+      "id": 42,
+      "case": "te-trong-nha",
+      "text": "Hình trên được chụp bằng phương pháp nào, vì sao nhận ra?",
+      "options": [
+        "CT, vì là ảnh lát cắt và vỏ xương hiện sáng trắng, rõ nét",
+        "MRI, vì dịch trong ống sống hiện sáng trắng hơn xương",
+        "Siêu âm, vì có bóng lưng tối ở phía sau thân đốt sống",
+        "X-quang, vì các cấu trúc trước và sau chồng lên nhau"
+      ],
+      "answer": 0,
+      "explain": "Đây là lát cắt, không bị chồng hình như X-quang. Vỏ xương sáng nhất là đặc điểm của CT; trên MRI vỏ xương tối. CT đánh giá xương rất tốt nên hợp để tìm tổn thương thân đốt sống. (slide 107, 109, 112)"
+    },
+    {
+      "id": 43,
+      "case": "te-trong-nha",
+      "text": "Hai hình này là hai mặt cắt nào?",
+      "options": [
+        "Trái: đứng dọc; phải: đứng ngang",
+        "Trái: đứng ngang; phải: đứng dọc",
+        "Trái: đứng ngang; phải: cắt ngang",
+        "Trái: cắt ngang; phải: đứng dọc"
+      ],
+      "answer": 1,
+      "explain": "Hình trái nhìn từ phía trước, thấy các thân đốt xếp chồng và mô mềm hai bên: đứng ngang (coronal). Hình phải nhìn từ bên, thấy thân đốt, ống sống rồi mỏm gai: đứng dọc (sagittal). (slide 112)"
+    },
+    {
+      "id": 44,
+      "case": "te-trong-nha",
+      "text": "Mũi tên chỉ bất thường gì?",
+      "options": [
+        "Mặt trên thân đốt bị lún xuống, thân đốt thấp đi",
+        "Khe đĩa đệm biến mất, hai thân đốt dính vào nhau",
+        "Gai xương lớn bắc cầu, chiều cao thân đốt bình thường",
+        "Thân đốt trượt ra trước so với thân đốt nằm dưới"
+      ],
+      "answer": 0,
+      "explain": "Gãy lún đốt sống làm giảm chiều cao thân đốt. Kèm mật độ xương giảm thì hướng tới gãy do loãng xương: chỉ một cú té nhẹ cũng đủ gây gãy. (slide 114, 115)"
+    },
+    {
+      "id": 45,
+      "case": "te-trong-nha",
+      "text": "Bác sĩ kết luận tổn thương vững. Kế hoạch nào phù hợp nhất trong 2 tuần đầu?",
+      "options": [
+        "Kéo giãn cột sống bằng lực mạnh để thân đốt cao lại như trước",
+        "Nằm yên tại giường đủ 2 tuần, chưa vận động cho tới khi hết đau",
+        "Tập gập người và nâng tạ sớm để tăng nhanh sức cơ lưng và bụng",
+        "Mang đai cột sống, vận động nhẹ theo mức đau, tập thăng bằng"
+      ],
+      "answer": 3,
+      "explain": "Gãy lún do loãng xương, không chèn ép thần kinh: nghỉ ngơi giai đoạn cấp, mang đai, tập nhẹ nhàng tăng dần theo mức đau, tập thăng bằng để ngừa té lại, phòng ngừa loãng xương. Gập người có tải làm thân đốt dễ lún thêm. (slide 119, 121)"
+    },
+    {
+      "id": 46,
+      "case": "nga-cao",
+      "text": "Triệu chứng nào cần kiểm tra và báo bác sĩ ngay, vì tổn thương này có thể ảnh hưởng tủy sống?",
+      "options": [
+        "Đau lưng tăng lên khi trở mình",
+        "Bầm tím ngoài da vùng giữa lưng",
+        "Tê hoặc yếu hai chân, bí tiểu",
+        "Co cứng cơ hai bên cột sống"
+      ],
+      "answer": 2,
+      "explain": "Cả bốn đều có thể gặp sau ngã cao, nhưng tê yếu hai chân và bí tiểu gợi ý tổn thương tủy, là tình trạng khẩn cấp. Vì vậy câu này hỏi triệu chứng nguy hiểm nhất, không hỏi triệu chứng hay gặp nhất. (slide 114, 118, 134)"
+    },
+    {
+      "id": 47,
+      "case": "nga-cao",
+      "text": "Dấu hiệu nào trên hình cho thấy đốt T8 và T9 bị gãy xẹp?",
+      "options": [
+        "Thân đốt trượt hẳn ra trước, chiều cao vẫn bình thường",
+        "Thân đốt thấp hơn và biến dạng so với các đốt lân cận",
+        "Thân đốt còn nguyên hình dạng, chỉ có gai xương ở bờ",
+        "Thân đốt cao hơn và sáng đều so với các đốt lân cận"
+      ],
+      "answer": 1,
+      "explain": "Gãy lún đốt sống: giảm chiều cao thân đốt, có thể kèm mảnh xương lồi vào ống sống. Cách nhìn: so chiều cao từng thân đốt với đốt ngay trên và ngay dưới. (slide 114)"
+    },
+    {
+      "id": 48,
+      "case": "nga-cao",
+      "text": "Khi xem hình này, cần nhìn kỹ nhất vùng nào ngay phía sau các thân đốt bị xẹp?",
+      "options": [
+        "Ống sống, xem có mảnh xương lồi vào không",
+        "Khớp sườn – đốt sống, xem có gai xương không",
+        "Xương ức, xem có đường gãy kèm theo không",
+        "Khí quản, xem có bị đẩy lệch sang bên không"
+      ],
+      "answer": 0,
+      "explain": "Gãy lún có thể kèm mảnh xương lồi vào ống sống, là nơi chứa tủy sống. Trên lát cắt đứng dọc này, bên trái hình là phía trước (có xương ức), bên phải là phía sau. (slide 112, 114)"
+    },
+    {
+      "id": 49,
+      "case": "nga-cao",
+      "text": "CT đã thấy rõ xương. Muốn biết tủy sống có bị tổn thương không, cần thêm phương pháp nào?",
+      "options": [
+        "CT lần hai với liều cao hơn để thấy tủy",
+        "MRI, vì thấy rõ tủy sống và vùng phù nề",
+        "Siêu âm, vì sóng âm đi xuyên qua xương",
+        "X-quang nghiêng, vì thấy tủy rõ hơn CT"
+      ],
+      "answer": 1,
+      "explain": "CT mạnh về xương, thẳng hàng và gãy phức tạp. MRI ưu thế hơn khi cần xem tủy sống, rễ thần kinh, đĩa đệm và mô mềm. (slide 111, 133)"
+    },
+    {
+      "id": 50,
+      "case": "nga-cao",
+      "text": "Người bệnh chưa được cố định cột sống. Người làm phục hồi chức năng nên làm gì?",
+      "options": [
+        "Giữ thẳng trục cột sống, hỏi bác sĩ trước khi cho ngồi dậy",
+        "Cho ngồi dậy và tập đi ngay ngày đầu để phòng huyết khối",
+        "Chưa làm gì cả, kể cả tập thở và cử động cổ chân tại giường",
+        "Tập gập và xoay thân nhẹ nhàng để cột sống khỏi bị cứng"
+      ],
+      "answer": 0,
+      "explain": "Cột sống mất vững: ngồi dậy, gập hoặc xoay thân đều có thể làm tổn thương tủy. Phải biết chống chỉ định vận động từ bác sĩ trước. Tập thở và cử động cổ chân tại giường thường vẫn làm được khi bác sĩ đồng ý. So với ca té trong nhà: cùng là xẹp đốt sống, nhưng vững hay mất vững thì hướng tập khác hẳn. (slide 118, 120)"
+    },
+    {
+      "id": 51,
+      "case": "da-bong",
+      "text": "Biểu hiện nào phù hợp nhất với tổn thương trên hình ở thời điểm này?",
+      "options": [
+        "Đau sau gót, không nhón được gót chân bên tổn thương",
+        "Lỏng gối, dễ khuỵu khi xoay người, cơ tứ đầu đùi teo",
+        "Căng tức vùng khoeo, có khối mềm nổi rõ khi duỗi gối",
+        "Đau trước gối khi ngồi xổm, gối vững, cơ đùi không teo"
+      ],
+      "answer": 1,
+      "explain": "Kiểu chấn thương xoay vặn khi chân trụ, có tiếng “rắc” và sưng nhanh thường làm gối mất vững. Lâu ngày cơ tứ đầu đùi teo dần. Ba đáp án còn lại gợi ý đau bánh chè – đùi, đứt gân gót và kén Baker. (slide 132)"
+    },
+    {
+      "id": 52,
+      "case": "da-bong",
+      "text": "Hình trên được chụp bằng phương pháp nào, vì sao hợp với tổn thương này?",
+      "options": [
+        "Siêu âm, vì thấy rõ cấu trúc nằm sâu trong khớp",
+        "CT, vì thấy dây chằng rõ hơn mọi phương pháp",
+        "MRI, vì thấy rõ dây chằng, sụn chêm và phù nề",
+        "X-quang, vì thấy được dây chằng và sụn chêm"
+      ],
+      "answer": 2,
+      "explain": "MRI có độ phân giải mô mềm vượt trội: sụn, dây chằng, gân, đĩa đệm, thần kinh. Trên hình, vỏ xương tối và mô mềm hiện nhiều sắc độ, khác với CT. Siêu âm không xem được vùng sâu bị xương che. (slide 127, 128, 141)"
+    },
+    {
+      "id": 53,
+      "case": "da-bong",
+      "text": "Xương bánh chè nằm ở bên trái hình. Vậy đây là mặt cắt nào, và bên trái hình là phía nào của gối?",
+      "options": [
+        "Cắt ngang; bên trái hình là phía trước gối",
+        "Đứng ngang; bên trái hình là phía trong gối",
+        "Đứng dọc; bên trái hình là phía sau gối",
+        "Đứng dọc; bên trái hình là phía trước gối"
+      ],
+      "answer": 3,
+      "explain": "Thấy xương đùi ở trên, xương chày ở dưới và xương bánh chè ở một bên thì là lát cắt đứng dọc, nhìn từ bên. Bánh chè nằm phía trước gối, nên bên trái hình là phía trước. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 130, 132)"
+    },
+    {
+      "id": 54,
+      "case": "da-bong",
+      "text": "Mũi tên chỉ cấu trúc nào, và cấu trúc đó bị gì?",
+      "options": [
+        "Dây chằng chéo trước, sợi không còn liên tục",
+        "Dây chằng bên trong, sợi còn liên tục nhưng dày",
+        "Gân bánh chè, đứt ở chỗ bám vào xương chày",
+        "Gân cơ tứ đầu đùi, đứt ngay phía trên bánh chè"
+      ],
+      "answer": 0,
+      "explain": "Dây chằng chéo trước nằm giữa khớp, giữ cho xương chày không trượt ra trước. Dấu hiệu đứt trên MRI: mất liên tục và phù nề. (slide 131, 132)"
+    },
+    {
+      "id": 55,
+      "case": "da-bong",
+      "text": "Người bệnh vừa mổ tái tạo dây chằng chéo trước. Thứ tự phục hồi chức năng nào phù hợp nhất?",
+      "options": [
+        "Tầm vận động → chức năng → sức cơ → bảo vệ mảnh ghép",
+        "Sức cơ → chức năng → tầm vận động → bảo vệ mảnh ghép",
+        "Chức năng → sức cơ → bảo vệ mảnh ghép → tầm vận động",
+        "Bảo vệ mảnh ghép → tầm vận động → sức cơ → chức năng"
+      ],
+      "answer": 3,
+      "explain": "Mảnh ghép còn yếu trong giai đoạn đầu nên phải bảo vệ trước, sau đó mới tăng dần tầm vận động, sức cơ và chức năng. (slide 132)"
+    },
+    {
+      "id": 56,
+      "case": "boc-vac",
+      "text": "Triệu chứng nào phù hợp nhất nếu tổn thương này chèn ép rễ thần kinh?",
+      "options": [
+        "Đau mặt trước đùi, tê mặt trong gối, yếu cơ duỗi gối",
+        "Đau lan từ mông xuống sau cẳng chân, tê bờ ngoài bàn chân",
+        "Đau lan từ cổ xuống cánh tay, tê ngón cái và ngón trỏ",
+        "Đau vùng bẹn khi xoay khớp háng, không tê ở bàn chân"
+      ],
+      "answer": 1,
+      "explain": "Chèn ép rễ gây đau lan theo rễ, tê bì, có thể yếu cơ. Ở mức L5–S1, rễ hay bị chèn là S1: sau cẳng chân và bờ ngoài bàn chân. Vùng da chi tiết của từng rễ là kiến thức chung. (slide 132, 133)"
+    },
+    {
+      "id": 57,
+      "case": "boc-vac",
+      "text": "Dịch trong ống sống trên hình có màu sáng trắng. Đây là chuỗi xung nào?",
+      "options": [
+        "T2W, vì dịch có tín hiệu tối",
+        "T1W, vì dịch có tín hiệu sáng",
+        "T1W, vì mỡ có tín hiệu tối",
+        "T2W, vì dịch có tín hiệu sáng"
+      ],
+      "answer": 3,
+      "explain": "T1W: mỡ sáng, dịch tối. T2W: dịch và phù nề sáng. Dịch não tủy sáng trắng nên đây là T2W. (slide 125)"
+    },
+    {
+      "id": 58,
+      "case": "boc-vac",
+      "text": "Khối tối màu ở đầu mũi tên, nằm trước dải dịch sáng, là gì?",
+      "options": [
+        "Mảnh xương vỡ của thân đốt S1 bật ra sau",
+        "Đoạn cuối của tủy sống bị phù và to ra",
+        "Phần đĩa đệm lồi ra sau, vào trong ống sống",
+        "Khối máu tụ nằm trong cơ cạnh cột sống"
+      ],
+      "answer": 2,
+      "explain": "Thoát vị là phần đĩa đệm lồi ra ngoài giới hạn thân đốt và có thể chèn ép rễ thần kinh. Khối này liền với đĩa L5–S1 và đẩy vào dải dịch sáng. Tủy sống đã kết thúc cao hơn, khoảng L1–L2, nên không thể nằm ở đây. (slide 131, 133)"
+    },
+    {
+      "id": 59,
+      "case": "boc-vac",
+      "text": "Vì sao ở người bệnh này MRI phù hợp hơn CT?",
+      "options": [
+        "Chụp được cho mọi người, kể cả khi có máy tạo nhịp",
+        "Chụp nhanh hơn, hợp với người bệnh cần cấp cứu",
+        "Thấy vỏ xương chi tiết hơn, hợp để tìm đường gãy",
+        "Thấy rõ đĩa đệm và rễ thần kinh, không dùng tia X"
+      ],
+      "answer": 3,
+      "explain": "MRI vượt trội về mô mềm và thần kinh, không nhiễm xạ. Bù lại: chụp lâu hơn, thấy vỏ xương kém hơn CT, phải thận trọng với thiết bị kim loại và người sợ không gian kín. (slide 127, 128)"
+    },
+    {
+      "id": 60,
+      "case": "boc-vac",
+      "text": "Người bệnh đau lan xuống chân, chưa yếu cơ. Kế hoạch nào phù hợp nhất?",
+      "options": [
+        "Chỉ chườm nóng tại nhà, không cần khám lại dù chân yếu dần",
+        "Dạy tư thế đúng, tập cơ ổn định cột sống, theo dõi thần kinh",
+        "Nằm nghỉ tại giường 6 tuần, chưa tập cho đến khi hết đau hẳn",
+        "Tập gập lưng nâng tạ nặng để cơ lưng quen với việc bốc vác"
+      ],
+      "answer": 1,
+      "explain": "Định hướng cho thoát vị đĩa đệm thắt lưng chèn ép rễ: giáo dục tư thế, tập cơ ổn định cột sống, theo dõi dấu hiệu thần kinh. Chân yếu dần, bí tiểu hoặc tê vùng quanh hậu môn thì phải đi khám ngay. (slide 132)"
+    },
+    {
+      "id": 61,
+      "case": "tho-son",
+      "text": "Triệu chứng nào phù hợp nhất với hình?",
+      "options": [
+        "Đau ở vai, tăng khi giơ tay quá đầu để làm việc",
+        "Vai cứng, mất cả cử động chủ động và thụ động",
+        "Vai biến dạng, không cử động được sau một cú ngã",
+        "Đau từ cổ lan xuống bàn tay, tê ngón cái và trỏ"
+      ],
+      "answer": 0,
+      "explain": "Đau vai tăng khi vận động gắng sức, nhất là khi giơ tay cao, là kiểu đau của gân chóp xoay. Ba đáp án còn lại gợi ý đông cứng khớp vai, trật khớp vai và chèn ép rễ cổ. (slide 144)"
+    },
+    {
+      "id": 62,
+      "case": "tho-son",
+      "text": "Hình trên được chụp bằng phương pháp nào, và ưu điểm chính ở ca này là gì?",
+      "options": [
+        "CT; thấy rõ sợi gân nhất trong các phương pháp",
+        "Siêu âm; xem được gân ngay khi vai cử động",
+        "MRI; xem được gân ngay khi vai cử động",
+        "X-quang; thấy rõ độ dày gân và dịch quanh gân"
+      ],
+      "answer": 1,
+      "explain": "Siêu âm khảo sát gân nông theo thời gian thực, không nhiễm xạ, dễ làm lại để theo dõi. Hạn chế: phụ thuộc người làm, trường nhìn hẹp. (slide 140, 141)"
+    },
+    {
+      "id": 63,
+      "case": "tho-son",
+      "text": "Đường cong sáng trắng có trên cả hai hình là gì?",
+      "options": [
+        "Lớp dịch trong bao hoạt dịch",
+        "Toàn bộ bề dày gân cơ trên gai",
+        "Bề mặt xương của chỏm cánh tay",
+        "Lớp mỡ nằm ngay dưới da vai"
+      ],
+      "answer": 2,
+      "explain": "Sóng âm gặp xương thì phản xạ gần hết, tạo đường sáng trắng; phía dưới tối vì siêu âm không khảo sát được bên trong xương. Dịch thì ngược lại, hiện màu đen. Gân nằm ngay phía trên đường sáng này. (slide 140, 141, 143)"
+    },
+    {
+      "id": 64,
+      "case": "tho-son",
+      "text": "So với gân bình thường, gân của người bệnh thay đổi thế nào?",
+      "options": [
+        "Gân dày lên, sợi không đều, vẫn còn liên tục",
+        "Gân đứt hẳn, hai đầu gân co rút cách xa nhau",
+        "Gân giữ nguyên bề dày, sợi đều và sáng như cũ",
+        "Gân mỏng đi, có vùng dịch đen xuyên hết bề dày"
+      ],
+      "answer": 0,
+      "explain": "Gân dày lên và cấu trúc sợi không đều là thoái hóa gân (tendinosis), mức vừa theo chú thích của slide. Rách toàn phần thì gân mất liên tục hoàn toàn, có thể co rút đầu gân. (slide 142, 143)"
+    },
+    {
+      "id": 65,
+      "case": "tho-son",
+      "text": "Kế hoạch phục hồi chức năng nào phù hợp nhất với người bệnh này?",
+      "options": [
+        "Làm việc như cũ, tập thêm nâng tạ nặng quá đầu mỗi ngày",
+        "Bất động vai bằng đai 6 tuần cho hết viêm rồi mới tập",
+        "Giảm giơ tay quá đầu, tập tải lệch tâm, tăng sức cơ dần",
+        "Chuyển mổ khâu gân ngay, vì gân đã đứt rời hoàn toàn"
+      ],
+      "answer": 2,
+      "explain": "Định hướng: điều chỉnh mức hoạt động, tập tải trọng lệch tâm (cơ vừa gồng vừa dài ra), kéo giãn và tăng sức cơ. Gân còn liên tục nên không phải rách toàn phần. (slide 143, 144)"
+    },
+    {
+      "id": 66,
+      "case": "met-moi",
+      "text": "Nhóm triệu chứng nào là dấu hiệu cảnh báo, cần hỏi và báo bác sĩ trước khi tập?",
+      "options": [
+        "Khát nước và đổ nhiều mồ hôi khi đi bộ dưới trời nóng",
+        "Mỏi cơ đùi sau khi leo cầu thang, nghỉ một ngày thì hết",
+        "Đau nhẹ bắp chân sau buổi tập, giảm dần trong hai ngày",
+        "Sụt cân không chủ ý, sốt kéo dài, vã mồ hôi ban đêm"
+      ],
+      "answer": 3,
+      "explain": "Sụt cân, sốt kéo dài và vã mồ hôi đêm gợi ý bệnh toàn thân, phải tìm nguyên nhân trước khi tập. Ba đáp án còn lại là phản ứng bình thường khi vận động. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 148)"
+    },
+    {
+      "id": 67,
+      "case": "met-moi",
+      "text": "Hình C là hình A được chồng thêm màu từ hình B. Đây là phương pháp nào, vùng màu nóng cho biết điều gì?",
+      "options": [
+        "PET/CT; nơi dược chất phóng xạ tập trung nhiều",
+        "MRI khuếch tán; nơi nước trong mô khó di chuyển",
+        "CT tiêm thuốc; nơi mạch máu ngấm thuốc nhiều",
+        "Siêu âm Doppler; nơi dòng máu chảy nhanh nhất"
+      ],
+      "answer": 0,
+      "explain": "Người bệnh được tiêm dược chất phóng xạ; vùng màu nóng là nơi chất này tập trung nhiều. Y học hạt nhân phản ánh chức năng và chuyển hóa nhiều hơn hình thái. (slide 146)"
+    },
+    {
+      "id": 68,
+      "case": "met-moi",
+      "text": "Vì sao phải ghép hình B với hình A?",
+      "options": [
+        "A cho biết chỗ hoạt động mạnh, B cho biết đó là chỗ nào",
+        "Ghép lại thì thấy được đường gãy xương nhỏ mà CT bỏ sót",
+        "B cho biết chỗ hoạt động mạnh, A cho biết đó là chỗ nào",
+        "Ghép lại thì người bệnh nhận ít phóng xạ hơn khi chụp riêng"
+      ],
+      "answer": 2,
+      "explain": "B là PET, cho biết chuyển hóa nhưng hình mờ, khó định vị. A là CT, cho thấy giải phẫu rõ. Y học hạt nhân có độ phân giải không gian thấp nên thường phải kết hợp với CT hoặc MRI. (slide 147)"
+    },
+    {
+      "id": 69,
+      "case": "met-moi",
+      "text": "Trên hình D, vùng nào hiện đậm nhưng thường là bình thường?",
+      "options": [
+        "Vùng giữa ngực, quanh rốn phổi",
+        "Các ổ rải rác dọc giữa bụng",
+        "Hai bên cổ và hố thượng đòn",
+        "Não và bàng quang"
+      ],
+      "answer": 3,
+      "explain": "Não dùng nhiều đường nên bắt chất đánh dấu mạnh; bàng quang đậm vì chất này thải qua nước tiểu. Các ổ ở cổ, giữa ngực và dọc bụng mới là bất thường, cần bác sĩ tìm nguyên nhân. Phần này dùng thêm kiến thức chung, file không nêu riêng cho ca này. (slide 148)"
+    },
+    {
+      "id": 70,
+      "case": "met-moi",
+      "text": "Bước nào phù hợp nhất với người làm phục hồi chức năng lúc này?",
+      "options": [
+        "Tập cường độ cao ngay, vì trên hình không thấy gãy xương",
+        "Trao đổi với bác sĩ trước, được phép thì tập nhẹ theo sức",
+        "Báo cho người bệnh biết đây là ung thư để họ sớm chuẩn bị",
+        "Kết luận ung thư di căn xương và từ chối nhận người bệnh"
+      ],
+      "answer": 1,
+      "explain": "Ổ tăng hoạt tính không đồng nghĩa với ung thư: viêm cũng có thể gây ra, và độ đặc hiệu của phương pháp chưa cao nên phải kết hợp lâm sàng và hình ảnh khác. Báo chẩn đoán là việc của bác sĩ. (slide 147, 150)"
+    }
+  ]
+}
